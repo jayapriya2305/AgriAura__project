@@ -121,7 +121,7 @@ export function AppRoutes() {
           <Route path="/password-updated" element={<PasswordUpdatedPage />} />
         </Route>
 
-        {/* Frontend-protected routes (UX guard only; PHP backend does not verify sessions/tokens) */}
+        {/* Protected routes (UX guard on client; user-scoped PHP APIs enforce Bearer JWT auth) */}
         <Route element={<ProtectedRoute />}>
           <Route element={<AppShell />}>
             <Route path="/" element={<Navigate to="/dashboard" replace />} />

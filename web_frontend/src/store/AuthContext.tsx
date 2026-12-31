@@ -28,12 +28,12 @@ export interface AuthContextValue {
 export const AuthContext = createContext<AuthContextValue | null>(null);
 
 /**
- * Client-side authentication state backed strictly by the existing PHP endpoints.
+ * Client-side authentication state backed by the PHP JWT endpoints.
  *
- * Security limitation:
- * - login.php returns only a user profile JSON object (no JWT, API token, or PHP session cookie).
- * - Existing write endpoints trust `user_id` supplied in the JSON body.
- * - Frontend ProtectedRoute guards improve UX only; they do NOT enforce backend authorization.
+ * - login.php returns a signed HS256 JWT token alongside the user profile.
+ * - apiClient attaches `Authorization: Bearer <token>` on outgoing requests, and
+ *   user-scoped PHP endpoints enforce ownership via `require_auth_user(...)`.
+ * - ProtectedRoute guards handle client UX; backend JWT checks enforce authorization.
  */
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<AuthUser | null>(() => getStoredUser());

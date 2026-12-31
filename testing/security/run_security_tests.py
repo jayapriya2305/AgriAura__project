@@ -218,9 +218,13 @@ def run_android_security():
     add_result("Android", "No MANAGE_EXTERNAL_STORAGE permission",
                "Passed" if "MANAGE_EXTERNAL_STORAGE" not in text else "Failed",
                "Not declared", "Scoped storage compliant", "High", "PlayStore")
-    add_result("Android", "Uses EncryptedSharedPreferences for session prefs",
-               "Passed" if "EncryptedSharedPreferences" in read_text(ANDROID_ROOT / "app" / "build.gradle.kts") else "Failed",
-               "Plain SharedPreferences (AgriAuraPrefs)", "EncryptedSharedPreferences", "Medium", "PlayStore")
+    secure_store = ANDROID_ROOT / "app" / "src" / "main" / "java" / "com" / "priya" / "agriaura" / "utils" / "SecureTokenStore.kt"
+    has_keystore = secure_store.exists() and "AndroidKeyStore" in read_text(secure_store) and "AES/GCM/NoPadding" in read_text(secure_store)
+    has_enc_sp = "EncryptedSharedPreferences" in read_text(ANDROID_ROOT / "app" / "build.gradle.kts")
+    add_result("Android", "Token stored encrypted at rest (AndroidKeyStore AES-GCM / EncryptedSharedPreferences)",
+               "Passed" if (has_keystore or has_enc_sp) else "Failed",
+               "AndroidKeyStore AES-256-GCM via SecureTokenStore.kt" if has_keystore else ("EncryptedSharedPreferences" if has_enc_sp else "Plain SharedPreferences (AgriAuraPrefs)"),
+               "Encrypted token storage at rest", "Medium", "PlayStore")
 
 
 def run_web_and_npm_security():

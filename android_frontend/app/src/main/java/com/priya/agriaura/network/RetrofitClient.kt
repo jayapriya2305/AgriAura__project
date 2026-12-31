@@ -1,6 +1,7 @@
 package com.priya.agriaura.network
 
 import android.content.Context
+import com.priya.agriaura.utils.SecureTokenStore
 import okhttp3.Interceptor
 import okhttp3.OkHttpClient
 import retrofit2.Retrofit
@@ -9,24 +10,28 @@ import retrofit2.converter.gson.GsonConverterFactory
 object RetrofitClient {
 
     private const val BASE_URL = "http://10.0.2.2/agriaura_api/"
-    private const val PREFS_NAME = "AgriAuraPrefs"
-    private const val KEY_JWT = "jwt_token"
 
     @Volatile
     private var authToken: String? = null
 
     fun init(context: Context) {
-        authToken = context.applicationContext
-            .getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-            .getString(KEY_JWT, null)
+        authToken = SecureTokenStore.loadToken(context)
+    }
+
+    fun saveToken(context: Context, token: String?) {
+        authToken = token?.takeIf { it.isNotBlank() }
+        SecureTokenStore.saveToken(context, authToken)
     }
 
     fun setToken(token: String?) {
         authToken = token?.takeIf { it.isNotBlank() }
     }
 
-    fun clearToken() {
+    fun clearToken(context: Context? = null) {
         authToken = null
+        if (context != null) {
+            SecureTokenStore.clearToken(context)
+        }
     }
 
     private val authInterceptor = Interceptor { chain ->

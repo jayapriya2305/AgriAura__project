@@ -1,7 +1,7 @@
 {
   "suite": "Website Testing",
-  "timestamp": "2026-12-31T17:40:06.036943",
-  "duration_s": 76.91,
+  "timestamp": "2026-12-31T20:58:11.098093",
+  "duration_s": 73.93,
   "target_url": "http://127.0.0.1:5173",
   "web_root": "C:\\xampp\\htdocs\\AgriAura_web",
   "total": 300,
@@ -16,7 +16,7 @@
       "title": "Vite dev server responds HTTP 200",
       "expected": "HTTP 200",
       "actual": "HTTP 200",
-      "duration_ms": 16.0,
+      "duration_ms": 32.8,
       "status": "Passed",
       "severity": "Critical"
     },
@@ -27,7 +27,7 @@
       "title": "Headless Chrome launched via Selenium + webdriver-manager",
       "expected": "Chrome session active",
       "actual": "Chrome version=159.0.8154.113",
-      "duration_ms": 4274.6,
+      "duration_ms": 1917.8,
       "status": "Passed",
       "severity": "Critical"
     },
@@ -38,7 +38,7 @@
       "title": "Route loads & mounts React: /login",
       "expected": "Non-empty DOM",
       "actual": "518 chars rendered",
-      "duration_ms": 1542.0,
+      "duration_ms": 833.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -71,7 +71,7 @@
       "title": "Route loads & mounts React: /register",
       "expected": "Non-empty DOM",
       "actual": "533 chars rendered",
-      "duration_ms": 751.5,
+      "duration_ms": 592.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -104,7 +104,7 @@
       "title": "Route loads & mounts React: /forgot-password",
       "expected": "Non-empty DOM",
       "actual": "503 chars rendered",
-      "duration_ms": 653.5,
+      "duration_ms": 504.2,
       "status": "Passed",
       "severity": "High"
     },
@@ -137,7 +137,7 @@
       "title": "Route loads & mounts React: /verify-otp",
       "expected": "Non-empty DOM",
       "actual": "591 chars rendered",
-      "duration_ms": 725.0,
+      "duration_ms": 513.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -170,7 +170,7 @@
       "title": "Route loads & mounts React: /reset-password",
       "expected": "Non-empty DOM",
       "actual": "547 chars rendered",
-      "duration_ms": 593.1,
+      "duration_ms": 520.2,
       "status": "Passed",
       "severity": "High"
     },
@@ -203,7 +203,7 @@
       "title": "Route loads & mounts React: /password-updated",
       "expected": "Non-empty DOM",
       "actual": "499 chars rendered",
-      "duration_ms": 636.4,
+      "duration_ms": 574.2,
       "status": "Passed",
       "severity": "High"
     },
@@ -236,7 +236,7 @@
       "title": "Unauthenticated /dashboard redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 863.1,
+      "duration_ms": 855.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -247,7 +247,7 @@
       "title": "Unauthenticated /my-garden redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 814.4,
+      "duration_ms": 841.7,
       "status": "Passed",
       "severity": "High"
     },
@@ -258,7 +258,7 @@
       "title": "Unauthenticated /profile redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 817.4,
+      "duration_ms": 831.7,
       "status": "Passed",
       "severity": "High"
     },
@@ -269,7 +269,7 @@
       "title": "Unauthenticated /calendar redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 800.1,
+      "duration_ms": 823.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -280,7 +280,7 @@
       "title": "Unauthenticated /crops redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 800.3,
+      "duration_ms": 824.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -291,7 +291,7 @@
       "title": "Unauthenticated /soil-analysis redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 797.8,
+      "duration_ms": 832.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -302,7 +302,7 @@
       "title": "Unauthenticated /garden/planner redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 594.3,
+      "duration_ms": 833.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -313,7 +313,7 @@
       "title": "Unauthenticated /settings/delete-account redirects to /login",
       "expected": "Redirects to /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 800.7,
+      "duration_ms": 852.2,
       "status": "Passed",
       "severity": "High"
     },
@@ -324,7 +324,7 @@
       "title": "Login submit button present",
       "expected": ">= 1 submit button",
       "actual": "1 submit button(s)",
-      "duration_ms": 513.7,
+      "duration_ms": 544.3,
       "status": "Passed",
       "severity": "High"
     },
@@ -335,7 +335,7 @@
       "title": "Empty login stays on /login",
       "expected": "Remains on /login",
       "actual": "URL=http://127.0.0.1:5173/login",
-      "duration_ms": 463.2,
+      "duration_ms": 475.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -346,7 +346,7 @@
       "title": "Vite /api/get_profile.php proxy returns user 16 with JWT",
       "expected": "status=success",
       "actual": "Authenticated profile loaded",
-      "duration_ms": 35.7,
+      "duration_ms": 34.8,
       "status": "Passed",
       "severity": "Critical"
     },
@@ -357,7 +357,7 @@
       "title": "/dashboard renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "2397 chars",
-      "duration_ms": 960.0,
+      "duration_ms": 982.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -412,7 +412,7 @@
       "title": "/my-garden renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "1473 chars",
-      "duration_ms": 865.9,
+      "duration_ms": 887.2,
       "status": "Passed",
       "severity": "High"
     },
@@ -467,7 +467,7 @@
       "title": "/garden/planner renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "874 chars",
-      "duration_ms": 878.3,
+      "duration_ms": 865.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -522,7 +522,7 @@
       "title": "/garden/planner/space renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "840 chars",
-      "duration_ms": 878.5,
+      "duration_ms": 878.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -577,7 +577,7 @@
       "title": "/garden/planner/dimensions/Terrace renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "846 chars",
-      "duration_ms": 858.3,
+      "duration_ms": 875.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -632,7 +632,7 @@
       "title": "/garden/planner/containers renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "979 chars",
-      "duration_ms": 867.7,
+      "duration_ms": 894.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -687,7 +687,7 @@
       "title": "/garden/planner/categories renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "700 chars",
-      "duration_ms": 869.8,
+      "duration_ms": 903.3,
       "status": "Passed",
       "severity": "High"
     },
@@ -742,7 +742,7 @@
       "title": "/garden/planner/recommendations renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "714 chars",
-      "duration_ms": 887.6,
+      "duration_ms": 871.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -797,7 +797,7 @@
       "title": "/garden/add-plant renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "424 chars",
-      "duration_ms": 871.4,
+      "duration_ms": 878.8,
       "status": "Passed",
       "severity": "High"
     },
@@ -852,7 +852,7 @@
       "title": "/soil-analysis renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "813 chars",
-      "duration_ms": 873.5,
+      "duration_ms": 874.7,
       "status": "Passed",
       "severity": "High"
     },
@@ -907,7 +907,7 @@
       "title": "/soil-analysis/results renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "710 chars",
-      "duration_ms": 873.6,
+      "duration_ms": 865.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -962,7 +962,7 @@
       "title": "/crops renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "475 chars",
-      "duration_ms": 902.2,
+      "duration_ms": 866.7,
       "status": "Passed",
       "severity": "High"
     },
@@ -1017,7 +1017,7 @@
       "title": "/crops/Tomato renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "586 chars",
-      "duration_ms": 887.5,
+      "duration_ms": 869.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -1072,7 +1072,7 @@
       "title": "/disease-detection renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "1349 chars",
-      "duration_ms": 883.9,
+      "duration_ms": 892.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1127,7 +1127,7 @@
       "title": "/calendar renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "1056 chars",
-      "duration_ms": 872.4,
+      "duration_ms": 884.9,
       "status": "Passed",
       "severity": "High"
     },
@@ -1182,7 +1182,7 @@
       "title": "/tips renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "699 chars",
-      "duration_ms": 872.3,
+      "duration_ms": 892.2,
       "status": "Passed",
       "severity": "High"
     },
@@ -1237,7 +1237,7 @@
       "title": "/tips/getting-started renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "797 chars",
-      "duration_ms": 870.4,
+      "duration_ms": 883.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -1292,7 +1292,7 @@
       "title": "/profile renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "524 chars",
-      "duration_ms": 866.6,
+      "duration_ms": 869.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -1347,7 +1347,7 @@
       "title": "/settings/delete-account renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "612 chars",
-      "duration_ms": 882.7,
+      "duration_ms": 885.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -1402,7 +1402,7 @@
       "title": "/design-system renders non-empty DOM (Desktop 1440x900)",
       "expected": "> 15 chars",
       "actual": "2179 chars",
-      "duration_ms": 897.1,
+      "duration_ms": 892.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -1457,7 +1457,7 @@
       "title": "/dashboard renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "2152 chars",
-      "duration_ms": 879.9,
+      "duration_ms": 925.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -1479,7 +1479,7 @@
       "title": "/my-garden renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "1228 chars",
-      "duration_ms": 869.9,
+      "duration_ms": 916.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1501,7 +1501,7 @@
       "title": "/garden/planner renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "629 chars",
-      "duration_ms": 866.6,
+      "duration_ms": 887.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1523,7 +1523,7 @@
       "title": "/garden/planner/space renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "595 chars",
-      "duration_ms": 878.2,
+      "duration_ms": 881.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -1545,7 +1545,7 @@
       "title": "/garden/planner/dimensions/Terrace renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "601 chars",
-      "duration_ms": 866.2,
+      "duration_ms": 871.8,
       "status": "Passed",
       "severity": "High"
     },
@@ -1567,7 +1567,7 @@
       "title": "/garden/planner/containers renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "734 chars",
-      "duration_ms": 879.6,
+      "duration_ms": 873.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -1589,7 +1589,7 @@
       "title": "/garden/planner/categories renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "455 chars",
-      "duration_ms": 884.3,
+      "duration_ms": 864.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1611,7 +1611,7 @@
       "title": "/garden/planner/recommendations renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "469 chars",
-      "duration_ms": 893.7,
+      "duration_ms": 893.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -1633,7 +1633,7 @@
       "title": "/garden/add-plant renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "179 chars",
-      "duration_ms": 887.6,
+      "duration_ms": 892.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -1655,7 +1655,7 @@
       "title": "/soil-analysis renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "568 chars",
-      "duration_ms": 894.5,
+      "duration_ms": 886.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -1677,7 +1677,7 @@
       "title": "/soil-analysis/results renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "465 chars",
-      "duration_ms": 883.6,
+      "duration_ms": 874.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -1699,7 +1699,7 @@
       "title": "/crops renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "230 chars",
-      "duration_ms": 879.5,
+      "duration_ms": 869.9,
       "status": "Passed",
       "severity": "High"
     },
@@ -1721,7 +1721,7 @@
       "title": "/crops/Tomato renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "341 chars",
-      "duration_ms": 860.4,
+      "duration_ms": 870.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1743,7 +1743,7 @@
       "title": "/disease-detection renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "1104 chars",
-      "duration_ms": 878.7,
+      "duration_ms": 880.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -1765,7 +1765,7 @@
       "title": "/calendar renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "811 chars",
-      "duration_ms": 905.4,
+      "duration_ms": 875.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1787,7 +1787,7 @@
       "title": "/tips renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "454 chars",
-      "duration_ms": 898.9,
+      "duration_ms": 872.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -1809,7 +1809,7 @@
       "title": "/tips/getting-started renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "552 chars",
-      "duration_ms": 891.5,
+      "duration_ms": 904.9,
       "status": "Passed",
       "severity": "High"
     },
@@ -1831,7 +1831,7 @@
       "title": "/profile renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "279 chars",
-      "duration_ms": 888.7,
+      "duration_ms": 891.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -1853,7 +1853,7 @@
       "title": "/settings/delete-account renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "367 chars",
-      "duration_ms": 878.9,
+      "duration_ms": 872.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1875,7 +1875,7 @@
       "title": "/design-system renders non-empty DOM (Tablet 768x1024)",
       "expected": "> 15 chars",
       "actual": "1934 chars",
-      "duration_ms": 891.5,
+      "duration_ms": 888.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -1896,8 +1896,8 @@
       "category": "Mobile 390x844",
       "title": "/dashboard renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
-      "actual": "2086 chars",
-      "duration_ms": 936.6,
+      "actual": "2085 chars",
+      "duration_ms": 890.9,
       "status": "Passed",
       "severity": "High"
     },
@@ -1919,7 +1919,7 @@
       "title": "/my-garden renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "1221 chars",
-      "duration_ms": 889.6,
+      "duration_ms": 877.9,
       "status": "Passed",
       "severity": "High"
     },
@@ -1941,7 +1941,7 @@
       "title": "/garden/planner renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "622 chars",
-      "duration_ms": 897.0,
+      "duration_ms": 922.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -1963,7 +1963,7 @@
       "title": "/garden/planner/space renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "588 chars",
-      "duration_ms": 875.5,
+      "duration_ms": 909.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -1985,7 +1985,7 @@
       "title": "/garden/planner/dimensions/Terrace renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "594 chars",
-      "duration_ms": 866.1,
+      "duration_ms": 873.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -2007,7 +2007,7 @@
       "title": "/garden/planner/containers renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "727 chars",
-      "duration_ms": 870.2,
+      "duration_ms": 886.1,
       "status": "Passed",
       "severity": "High"
     },
@@ -2029,7 +2029,7 @@
       "title": "/garden/planner/categories renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "448 chars",
-      "duration_ms": 863.4,
+      "duration_ms": 894.7,
       "status": "Passed",
       "severity": "High"
     },
@@ -2051,7 +2051,7 @@
       "title": "/garden/planner/recommendations renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "462 chars",
-      "duration_ms": 882.5,
+      "duration_ms": 875.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -2073,7 +2073,7 @@
       "title": "/garden/add-plant renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "172 chars",
-      "duration_ms": 884.0,
+      "duration_ms": 878.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -2095,7 +2095,7 @@
       "title": "/soil-analysis renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "561 chars",
-      "duration_ms": 882.2,
+      "duration_ms": 917.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -2117,7 +2117,7 @@
       "title": "/soil-analysis/results renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "458 chars",
-      "duration_ms": 864.1,
+      "duration_ms": 894.8,
       "status": "Passed",
       "severity": "High"
     },
@@ -2139,7 +2139,7 @@
       "title": "/crops renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "223 chars",
-      "duration_ms": 863.2,
+      "duration_ms": 897.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -2161,7 +2161,7 @@
       "title": "/crops/Tomato renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "334 chars",
-      "duration_ms": 876.8,
+      "duration_ms": 887.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -2183,7 +2183,7 @@
       "title": "/disease-detection renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "1097 chars",
-      "duration_ms": 870.4,
+      "duration_ms": 880.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -2205,7 +2205,7 @@
       "title": "/calendar renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "804 chars",
-      "duration_ms": 908.3,
+      "duration_ms": 873.6,
       "status": "Passed",
       "severity": "High"
     },
@@ -2227,7 +2227,7 @@
       "title": "/tips renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "447 chars",
-      "duration_ms": 902.4,
+      "duration_ms": 880.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -2249,7 +2249,7 @@
       "title": "/tips/getting-started renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "545 chars",
-      "duration_ms": 899.4,
+      "duration_ms": 914.7,
       "status": "Passed",
       "severity": "High"
     },
@@ -2271,7 +2271,7 @@
       "title": "/profile renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "272 chars",
-      "duration_ms": 878.6,
+      "duration_ms": 897.9,
       "status": "Passed",
       "severity": "High"
     },
@@ -2293,7 +2293,7 @@
       "title": "/settings/delete-account renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "360 chars",
-      "duration_ms": 870.0,
+      "duration_ms": 879.5,
       "status": "Passed",
       "severity": "High"
     },
@@ -2315,7 +2315,7 @@
       "title": "/design-system renders non-empty DOM (Mobile 390x844)",
       "expected": "> 15 chars",
       "actual": "1888 chars",
-      "duration_ms": 875.3,
+      "duration_ms": 892.0,
       "status": "Passed",
       "severity": "High"
     },
@@ -2337,7 +2337,7 @@
       "title": "Browser fetch('/api/get_profile.php?user_id=16') returns HTTP 200 JSON",
       "expected": "HTTP 200 valid JSON",
       "actual": "HTTP 200",
-      "duration_ms": 19.5,
+      "duration_ms": 34.9,
       "status": "Passed",
       "severity": "High"
     },
@@ -2348,7 +2348,7 @@
       "title": "Browser fetch('/api/get_my_garden.php?user_id=16') returns HTTP 200 JSON",
       "expected": "HTTP 200 valid JSON",
       "actual": "HTTP 200",
-      "duration_ms": 32.6,
+      "duration_ms": 32.8,
       "status": "Passed",
       "severity": "High"
     },
@@ -2359,7 +2359,7 @@
       "title": "Browser fetch('/api/get_calendar_events.php?user_id=16') returns HTTP 200 JSON",
       "expected": "HTTP 200 valid JSON",
       "actual": "HTTP 200",
-      "duration_ms": 33.7,
+      "duration_ms": 31.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -2370,7 +2370,7 @@
       "title": "Browser fetch('/api/get_recommended_crops.php?ph=6.5&texture=Loamy') returns HTTP 200 JSON",
       "expected": "HTTP 200 valid JSON",
       "actual": "HTTP 200",
-      "duration_ms": 28.1,
+      "duration_ms": 14.4,
       "status": "Passed",
       "severity": "High"
     },
@@ -2381,7 +2381,7 @@
       "title": "Browser fetch('/api/get_crop_details.php?crop_name=Tomato') returns HTTP 200 JSON",
       "expected": "HTTP 200 valid JSON",
       "actual": "HTTP 200",
-      "duration_ms": 13.0,
+      "duration_ms": 32.8,
       "status": "Passed",
       "severity": "High"
     },
@@ -2392,7 +2392,7 @@
       "title": "Profile page shows live Save Changes form",
       "expected": "Editable profile form",
       "actual": "Save Changes visible",
-      "duration_ms": 1147.2,
+      "duration_ms": 1137.7,
       "status": "Passed",
       "severity": "High"
     },
@@ -2403,7 +2403,7 @@
       "title": "Calendar page shows live Save Event form",
       "expected": "Live calendar reminder form",
       "actual": "Save Event visible",
-      "duration_ms": 1155.1,
+      "duration_ms": 1146.2,
       "status": "Passed",
       "severity": "High"
     },
@@ -2414,7 +2414,7 @@
       "title": "Dashboard displays real KPIs (no stale placeholder labels)",
       "expected": "No 'No Read API' / 'Not Connected'",
       "actual": "Live KPIs rendered",
-      "duration_ms": 1396.0,
+      "duration_ms": 1394.6,
       "status": "Passed",
       "severity": "High"
     },

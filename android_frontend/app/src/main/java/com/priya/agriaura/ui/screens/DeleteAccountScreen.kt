@@ -128,7 +128,7 @@ fun DeleteAccountScreen(navController: NavController) {
                         isDeleting = false
                         if (response?.status == "success") {
                             prefs.edit().clear().apply()
-                            RetrofitClient.clearToken()
+                            RetrofitClient.clearToken(context)
                             Toast.makeText(
                                 context,
                                 "Account deleted successfully",

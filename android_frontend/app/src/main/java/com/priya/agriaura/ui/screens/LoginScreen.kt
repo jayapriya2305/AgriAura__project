@@ -15,6 +15,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
@@ -116,6 +117,7 @@ fun LoginScreen(navController: NavHostController) {
                 onValueChange = { password = it },
                 placeholder = { Text("Password", color = Color.Gray) },
                 singleLine = true,
+                visualTransformation = PasswordVisualTransformation(),
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(14.dp),
                 colors = TextFieldDefaults.colors(
@@ -179,10 +181,9 @@ fun LoginScreen(navController: NavHostController) {
                                         .putString("user_username", user.username)
                                         .putString("user_email", user.email)
                                         .putString("user_phone", user.phone)
-                                        .putString("jwt_token", response.token ?: "")
                                         .apply()
 
-                                    RetrofitClient.setToken(response.token)
+                                    RetrofitClient.saveToken(context, response.token)
                                     navController.navigate("home")
                                 } else {
                                     errorMsg = "User ID not received. Please try again."

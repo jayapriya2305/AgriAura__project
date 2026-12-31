@@ -1,15 +1,14 @@
 {
   "suite": "Security Testing",
-  "timestamp": "2026-12-31T17:38:26.092165",
+  "timestamp": "2026-12-31T20:56:55.013601",
   "total": 300,
   "summary": {
-    "Passed": 299,
-    "Failed": 1
+    "Passed": 300
   },
   "failed_by_severity": {
     "Critical": 0,
     "High": 0,
-    "Medium": 1,
+    "Medium": 0,
     "Low": 0
   },
   "results": [
@@ -1807,10 +1806,10 @@
       "id": "SEC-180",
       "module": "PlayStore",
       "category": "Android",
-      "title": "Uses EncryptedSharedPreferences for session prefs",
-      "expected": "EncryptedSharedPreferences",
-      "actual": "Plain SharedPreferences (AgriAuraPrefs)",
-      "status": "Failed",
+      "title": "Token stored encrypted at rest (AndroidKeyStore AES-GCM / EncryptedSharedPreferences)",
+      "expected": "Encrypted token storage at rest",
+      "actual": "AndroidKeyStore AES-256-GCM via SecureTokenStore.kt",
+      "status": "Passed",
       "severity": "Medium"
     },
     {

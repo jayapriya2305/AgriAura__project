@@ -2,6 +2,7 @@ package com.priya.agriaura.ui.screens
 
 import android.content.Context
 import android.widget.Toast
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -10,6 +11,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -23,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
+import com.priya.agriaura.network.RetrofitClient
 import com.priya.agriaura.network.UpdateProfileRequest
 import com.priya.agriaura.viewmodel.AuthViewModel
 
@@ -44,6 +47,7 @@ fun ProfileDetailsScreen(navController: NavController) {
     var phoneNumber by remember { mutableStateOf(prefs.getString("user_phone", "") ?: "") }
     var isSaving by remember { mutableStateOf(false) }
     var isLoading by remember { mutableStateOf(false) }
+    var showLogoutDialog by remember { mutableStateOf(false) }
 
     LaunchedEffect(userId) {
         if (userId > 0) {
@@ -250,6 +254,74 @@ fun ProfileDetailsScreen(navController: NavController) {
                     fontSize = 16.sp
                 )
             }
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            // Log Out Button
+            OutlinedButton(
+                onClick = { showLogoutDialog = true },
+                enabled = !isSaving,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(52.dp),
+                shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.5.dp, Color(0xFFD32F2F)),
+                colors = ButtonDefaults.outlinedButtonColors(
+                    containerColor = Color(0xFFFFEBEE),
+                    contentColor = Color(0xFFD32F2F)
+                )
+            ) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Filled.Logout,
+                    contentDescription = "Log Out"
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(
+                    text = "Log Out",
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 16.sp
+                )
+            }
+
+            Spacer(modifier = Modifier.height(24.dp))
+        }
+
+        if (showLogoutDialog) {
+            AlertDialog(
+                onDismissRequest = { showLogoutDialog = false },
+                title = { Text("Log Out", fontWeight = FontWeight.Bold) },
+                text = { Text("Are you sure you want to log out of your AgriAura account?") },
+                confirmButton = {
+                    TextButton(
+                        onClick = {
+                            showLogoutDialog = false
+                            prefs.edit()
+                                .remove("user_id")
+                                .remove("user_name")
+                                .remove("user_username")
+                                .remove("user_email")
+                                .remove("user_phone")
+                                .apply()
+                            RetrofitClient.clearToken(context)
+                            navController.navigate("login") {
+                                popUpTo(0) { inclusive = true }
+                                launchSingleTop = true
+                            }
+                        }
+                    ) {
+                        Text(
+                            text = "Log Out",
+                            color = Color(0xFFD32F2F),
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                },
+                dismissButton = {
+                    TextButton(onClick = { showLogoutDialog = false }) {
+                        Text("Cancel", color = Color.Black)
+                    }
+                }
+            )
         }
     }
 }

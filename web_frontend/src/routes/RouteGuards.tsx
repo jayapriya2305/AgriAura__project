@@ -3,8 +3,8 @@ import { useAuth } from '../hooks/useAuth';
 
 /**
  * Frontend route guard for UX navigation.
- * Note: This does NOT provide backend authorization because the existing PHP APIs
- * do not issue or verify session cookies or bearer tokens.
+ * User-scoped PHP API endpoints independently enforce Bearer JWT authorization
+ * via `require_auth_user(...)`.
  */
 export function ProtectedRoute() {
   const { isAuthenticated } = useAuth();

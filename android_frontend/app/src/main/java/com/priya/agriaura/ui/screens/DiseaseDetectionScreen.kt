@@ -36,10 +36,10 @@ fun DiseaseDetectionScreen(navController: NavController) {
     var selectedBitmap by remember { mutableStateOf<Bitmap?>(null) }
 
     // UI state
-    var prediction by remember { mutableStateOf("No prediction yet") }
-    var symptoms by remember { mutableStateOf("No symptoms yet") }
-    var treatment by remember { mutableStateOf("No treatment yet") }
-    var prevention by remember { mutableStateOf("No prevention yet") }
+    var prediction by remember { mutableStateOf("Disease detection unavailable") }
+    var symptoms by remember { mutableStateOf("Automated image diagnosis is not supported in this release.") }
+    var treatment by remember { mutableStateOf("Consult a local agricultural extension officer for accurate diagnosis.") }
+    var prevention by remember { mutableStateOf("Inspect leaves regularly, maintain proper spacing, and avoid overhead watering.") }
 
     // 📷 Image Picker Launcher
     val imagePickerLauncher = rememberLauncherForActivityResult(
@@ -130,11 +130,10 @@ fun DiseaseDetectionScreen(navController: NavController) {
                             return@Button
                         }
 
-                        // TEMP DEMO RESULT (replace with model later)
-                        prediction = "Apple___Cedar_apple_rust"
-                        symptoms = "Orange spots on leaves and fruit"
-                        treatment = "Apply fungicide, remove infected leaves"
-                        prevention = "Plant resistant varieties, avoid cedar trees"
+                        prediction = "Automated disease detection is currently unavailable"
+                        symptoms = "No automated prediction was generated because AI/ML inference is disabled in this release."
+                        treatment = "Please consult a local agricultural specialist before applying treatments."
+                        prevention = "Monitor foliage weekly and keep good airflow around plants."
                     },
                     modifier = Modifier.weight(1f),
                     colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF4CAF50))

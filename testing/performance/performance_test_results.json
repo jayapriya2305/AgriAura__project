@@ -1,0 +1,3010 @@
+{
+  "suite": "Load and Performance Testing",
+  "timestamp": "2026-12-31T17:18:08.159792",
+  "total": 300,
+  "summary": {
+    "Passed": 300
+  },
+  "results": [
+    {
+      "id": "PERF-001",
+      "module": "Profile GET",
+      "category": "Load 1 VUs",
+      "title": "Profile GET: 0% error rate @ 1 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=1/1, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-002",
+      "module": "Profile GET",
+      "category": "Load 1 VUs",
+      "title": "Profile GET: Avg latency < 1500ms @ 1 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=7.7ms, rps=102.3",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-003",
+      "module": "Profile GET",
+      "category": "Load 1 VUs",
+      "title": "Profile GET: P95 latency < 2500ms @ 1 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=7.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-004",
+      "module": "Profile GET",
+      "category": "Load 1 VUs",
+      "title": "Profile GET: Throughput > 1 RPS @ 1 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "102.3 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-005",
+      "module": "Profile GET",
+      "category": "Load 5 VUs",
+      "title": "Profile GET: 0% error rate @ 5 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=5/5, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-006",
+      "module": "Profile GET",
+      "category": "Load 5 VUs",
+      "title": "Profile GET: Avg latency < 1500ms @ 5 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=15.5ms, rps=179.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-007",
+      "module": "Profile GET",
+      "category": "Load 5 VUs",
+      "title": "Profile GET: P95 latency < 2500ms @ 5 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=26.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-008",
+      "module": "Profile GET",
+      "category": "Load 5 VUs",
+      "title": "Profile GET: Throughput > 1 RPS @ 5 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "179.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-009",
+      "module": "Profile GET",
+      "category": "Load 10 VUs",
+      "title": "Profile GET: 0% error rate @ 10 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=10/10, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-010",
+      "module": "Profile GET",
+      "category": "Load 10 VUs",
+      "title": "Profile GET: Avg latency < 1500ms @ 10 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=23.3ms, rps=215.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-011",
+      "module": "Profile GET",
+      "category": "Load 10 VUs",
+      "title": "Profile GET: P95 latency < 2500ms @ 10 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=42.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-012",
+      "module": "Profile GET",
+      "category": "Load 10 VUs",
+      "title": "Profile GET: Throughput > 1 RPS @ 10 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "215.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-013",
+      "module": "Profile GET",
+      "category": "Load 20 VUs",
+      "title": "Profile GET: 0% error rate @ 20 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=20/20, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-014",
+      "module": "Profile GET",
+      "category": "Load 20 VUs",
+      "title": "Profile GET: Avg latency < 1500ms @ 20 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=35.6ms, rps=253.5",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-015",
+      "module": "Profile GET",
+      "category": "Load 20 VUs",
+      "title": "Profile GET: P95 latency < 2500ms @ 20 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=51.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-016",
+      "module": "Profile GET",
+      "category": "Load 20 VUs",
+      "title": "Profile GET: Throughput > 1 RPS @ 20 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "253.5 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-017",
+      "module": "My Garden GET",
+      "category": "Load 1 VUs",
+      "title": "My Garden GET: 0% error rate @ 1 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=1/1, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-018",
+      "module": "My Garden GET",
+      "category": "Load 1 VUs",
+      "title": "My Garden GET: Avg latency < 1500ms @ 1 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=44.6ms, rps=22.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-019",
+      "module": "My Garden GET",
+      "category": "Load 1 VUs",
+      "title": "My Garden GET: P95 latency < 2500ms @ 1 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=44.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-020",
+      "module": "My Garden GET",
+      "category": "Load 1 VUs",
+      "title": "My Garden GET: Throughput > 1 RPS @ 1 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "22.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-021",
+      "module": "My Garden GET",
+      "category": "Load 5 VUs",
+      "title": "My Garden GET: 0% error rate @ 5 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=5/5, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-022",
+      "module": "My Garden GET",
+      "category": "Load 5 VUs",
+      "title": "My Garden GET: Avg latency < 1500ms @ 5 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=21.4ms, rps=106.7",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-023",
+      "module": "My Garden GET",
+      "category": "Load 5 VUs",
+      "title": "My Garden GET: P95 latency < 2500ms @ 5 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=41.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-024",
+      "module": "My Garden GET",
+      "category": "Load 5 VUs",
+      "title": "My Garden GET: Throughput > 1 RPS @ 5 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "106.7 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-025",
+      "module": "My Garden GET",
+      "category": "Load 10 VUs",
+      "title": "My Garden GET: 0% error rate @ 10 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=10/10, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-026",
+      "module": "My Garden GET",
+      "category": "Load 10 VUs",
+      "title": "My Garden GET: Avg latency < 1500ms @ 10 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=25.0ms, rps=280.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-027",
+      "module": "My Garden GET",
+      "category": "Load 10 VUs",
+      "title": "My Garden GET: P95 latency < 2500ms @ 10 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=30.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-028",
+      "module": "My Garden GET",
+      "category": "Load 10 VUs",
+      "title": "My Garden GET: Throughput > 1 RPS @ 10 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "280.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-029",
+      "module": "My Garden GET",
+      "category": "Load 20 VUs",
+      "title": "My Garden GET: 0% error rate @ 20 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=20/20, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-030",
+      "module": "My Garden GET",
+      "category": "Load 20 VUs",
+      "title": "My Garden GET: Avg latency < 1500ms @ 20 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=17.8ms, rps=431.3",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-031",
+      "module": "My Garden GET",
+      "category": "Load 20 VUs",
+      "title": "My Garden GET: P95 latency < 2500ms @ 20 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=36.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-032",
+      "module": "My Garden GET",
+      "category": "Load 20 VUs",
+      "title": "My Garden GET: Throughput > 1 RPS @ 20 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "431.3 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-033",
+      "module": "Calendar Events GET",
+      "category": "Load 1 VUs",
+      "title": "Calendar Events GET: 0% error rate @ 1 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=1/1, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-034",
+      "module": "Calendar Events GET",
+      "category": "Load 1 VUs",
+      "title": "Calendar Events GET: Avg latency < 1500ms @ 1 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=58.3ms, rps=16.9",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-035",
+      "module": "Calendar Events GET",
+      "category": "Load 1 VUs",
+      "title": "Calendar Events GET: P95 latency < 2500ms @ 1 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=58.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-036",
+      "module": "Calendar Events GET",
+      "category": "Load 1 VUs",
+      "title": "Calendar Events GET: Throughput > 1 RPS @ 1 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "16.9 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-037",
+      "module": "Calendar Events GET",
+      "category": "Load 5 VUs",
+      "title": "Calendar Events GET: 0% error rate @ 5 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=5/5, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-038",
+      "module": "Calendar Events GET",
+      "category": "Load 5 VUs",
+      "title": "Calendar Events GET: Avg latency < 1500ms @ 5 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=34.6ms, rps=80.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-039",
+      "module": "Calendar Events GET",
+      "category": "Load 5 VUs",
+      "title": "Calendar Events GET: P95 latency < 2500ms @ 5 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=59.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-040",
+      "module": "Calendar Events GET",
+      "category": "Load 5 VUs",
+      "title": "Calendar Events GET: Throughput > 1 RPS @ 5 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "80.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-041",
+      "module": "Calendar Events GET",
+      "category": "Load 10 VUs",
+      "title": "Calendar Events GET: 0% error rate @ 10 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=10/10, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-042",
+      "module": "Calendar Events GET",
+      "category": "Load 10 VUs",
+      "title": "Calendar Events GET: Avg latency < 1500ms @ 10 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=23.5ms, rps=159.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-043",
+      "module": "Calendar Events GET",
+      "category": "Load 10 VUs",
+      "title": "Calendar Events GET: P95 latency < 2500ms @ 10 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=47.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-044",
+      "module": "Calendar Events GET",
+      "category": "Load 10 VUs",
+      "title": "Calendar Events GET: Throughput > 1 RPS @ 10 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "159.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-045",
+      "module": "Calendar Events GET",
+      "category": "Load 20 VUs",
+      "title": "Calendar Events GET: 0% error rate @ 20 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=20/20, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-046",
+      "module": "Calendar Events GET",
+      "category": "Load 20 VUs",
+      "title": "Calendar Events GET: Avg latency < 1500ms @ 20 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=25.9ms, rps=258.9",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-047",
+      "module": "Calendar Events GET",
+      "category": "Load 20 VUs",
+      "title": "Calendar Events GET: P95 latency < 2500ms @ 20 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=38.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-048",
+      "module": "Calendar Events GET",
+      "category": "Load 20 VUs",
+      "title": "Calendar Events GET: Throughput > 1 RPS @ 20 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "258.9 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-049",
+      "module": "Recommended Crops GET",
+      "category": "Load 1 VUs",
+      "title": "Recommended Crops GET: 0% error rate @ 1 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=1/1, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-050",
+      "module": "Recommended Crops GET",
+      "category": "Load 1 VUs",
+      "title": "Recommended Crops GET: Avg latency < 1500ms @ 1 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=44.5ms, rps=21.8",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-051",
+      "module": "Recommended Crops GET",
+      "category": "Load 1 VUs",
+      "title": "Recommended Crops GET: P95 latency < 2500ms @ 1 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=44.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-052",
+      "module": "Recommended Crops GET",
+      "category": "Load 1 VUs",
+      "title": "Recommended Crops GET: Throughput > 1 RPS @ 1 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "21.8 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-053",
+      "module": "Recommended Crops GET",
+      "category": "Load 5 VUs",
+      "title": "Recommended Crops GET: 0% error rate @ 5 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=5/5, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-054",
+      "module": "Recommended Crops GET",
+      "category": "Load 5 VUs",
+      "title": "Recommended Crops GET: Avg latency < 1500ms @ 5 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=33.4ms, rps=108.1",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-055",
+      "module": "Recommended Crops GET",
+      "category": "Load 5 VUs",
+      "title": "Recommended Crops GET: P95 latency < 2500ms @ 5 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=39.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-056",
+      "module": "Recommended Crops GET",
+      "category": "Load 5 VUs",
+      "title": "Recommended Crops GET: Throughput > 1 RPS @ 5 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "108.1 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-057",
+      "module": "Recommended Crops GET",
+      "category": "Load 10 VUs",
+      "title": "Recommended Crops GET: 0% error rate @ 10 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=10/10, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-058",
+      "module": "Recommended Crops GET",
+      "category": "Load 10 VUs",
+      "title": "Recommended Crops GET: Avg latency < 1500ms @ 10 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=27.1ms, rps=269.7",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-059",
+      "module": "Recommended Crops GET",
+      "category": "Load 10 VUs",
+      "title": "Recommended Crops GET: P95 latency < 2500ms @ 10 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=36.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-060",
+      "module": "Recommended Crops GET",
+      "category": "Load 10 VUs",
+      "title": "Recommended Crops GET: Throughput > 1 RPS @ 10 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "269.7 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-061",
+      "module": "Recommended Crops GET",
+      "category": "Load 20 VUs",
+      "title": "Recommended Crops GET: 0% error rate @ 20 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=20/20, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-062",
+      "module": "Recommended Crops GET",
+      "category": "Load 20 VUs",
+      "title": "Recommended Crops GET: Avg latency < 1500ms @ 20 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=21.9ms, rps=344.7",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-063",
+      "module": "Recommended Crops GET",
+      "category": "Load 20 VUs",
+      "title": "Recommended Crops GET: P95 latency < 2500ms @ 20 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=40.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-064",
+      "module": "Recommended Crops GET",
+      "category": "Load 20 VUs",
+      "title": "Recommended Crops GET: Throughput > 1 RPS @ 20 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "344.7 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-065",
+      "module": "Crop Details GET",
+      "category": "Load 1 VUs",
+      "title": "Crop Details GET: 0% error rate @ 1 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=1/1, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-066",
+      "module": "Crop Details GET",
+      "category": "Load 1 VUs",
+      "title": "Crop Details GET: Avg latency < 1500ms @ 1 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=45.8ms, rps=21.4",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-067",
+      "module": "Crop Details GET",
+      "category": "Load 1 VUs",
+      "title": "Crop Details GET: P95 latency < 2500ms @ 1 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=45.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-068",
+      "module": "Crop Details GET",
+      "category": "Load 1 VUs",
+      "title": "Crop Details GET: Throughput > 1 RPS @ 1 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "21.4 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-069",
+      "module": "Crop Details GET",
+      "category": "Load 5 VUs",
+      "title": "Crop Details GET: 0% error rate @ 5 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=5/5, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-070",
+      "module": "Crop Details GET",
+      "category": "Load 5 VUs",
+      "title": "Crop Details GET: Avg latency < 1500ms @ 5 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=19.7ms, rps=157.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-071",
+      "module": "Crop Details GET",
+      "category": "Load 5 VUs",
+      "title": "Crop Details GET: P95 latency < 2500ms @ 5 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=30.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-072",
+      "module": "Crop Details GET",
+      "category": "Load 5 VUs",
+      "title": "Crop Details GET: Throughput > 1 RPS @ 5 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "157.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-073",
+      "module": "Crop Details GET",
+      "category": "Load 10 VUs",
+      "title": "Crop Details GET: 0% error rate @ 10 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=10/10, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-074",
+      "module": "Crop Details GET",
+      "category": "Load 10 VUs",
+      "title": "Crop Details GET: Avg latency < 1500ms @ 10 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=24.9ms, rps=166.0",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-075",
+      "module": "Crop Details GET",
+      "category": "Load 10 VUs",
+      "title": "Crop Details GET: P95 latency < 2500ms @ 10 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=44.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-076",
+      "module": "Crop Details GET",
+      "category": "Load 10 VUs",
+      "title": "Crop Details GET: Throughput > 1 RPS @ 10 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "166.0 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-077",
+      "module": "Crop Details GET",
+      "category": "Load 20 VUs",
+      "title": "Crop Details GET: 0% error rate @ 20 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=20/20, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-078",
+      "module": "Crop Details GET",
+      "category": "Load 20 VUs",
+      "title": "Crop Details GET: Avg latency < 1500ms @ 20 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=31.2ms, rps=254.2",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-079",
+      "module": "Crop Details GET",
+      "category": "Load 20 VUs",
+      "title": "Crop Details GET: P95 latency < 2500ms @ 20 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=46.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-080",
+      "module": "Crop Details GET",
+      "category": "Load 20 VUs",
+      "title": "Crop Details GET: Throughput > 1 RPS @ 20 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "254.2 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-081",
+      "module": "Plant Recommendations POST",
+      "category": "Load 1 VUs",
+      "title": "Plant Recommendations POST: 0% error rate @ 1 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=1/1, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-082",
+      "module": "Plant Recommendations POST",
+      "category": "Load 1 VUs",
+      "title": "Plant Recommendations POST: Avg latency < 1500ms @ 1 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=32.9ms, rps=29.4",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-083",
+      "module": "Plant Recommendations POST",
+      "category": "Load 1 VUs",
+      "title": "Plant Recommendations POST: P95 latency < 2500ms @ 1 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=32.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-084",
+      "module": "Plant Recommendations POST",
+      "category": "Load 1 VUs",
+      "title": "Plant Recommendations POST: Throughput > 1 RPS @ 1 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "29.4 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-085",
+      "module": "Plant Recommendations POST",
+      "category": "Load 5 VUs",
+      "title": "Plant Recommendations POST: 0% error rate @ 5 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=5/5, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-086",
+      "module": "Plant Recommendations POST",
+      "category": "Load 5 VUs",
+      "title": "Plant Recommendations POST: Avg latency < 1500ms @ 5 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=18.9ms, rps=168.4",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-087",
+      "module": "Plant Recommendations POST",
+      "category": "Load 5 VUs",
+      "title": "Plant Recommendations POST: P95 latency < 2500ms @ 5 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=26.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-088",
+      "module": "Plant Recommendations POST",
+      "category": "Load 5 VUs",
+      "title": "Plant Recommendations POST: Throughput > 1 RPS @ 5 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "168.4 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-089",
+      "module": "Plant Recommendations POST",
+      "category": "Load 10 VUs",
+      "title": "Plant Recommendations POST: 0% error rate @ 10 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=10/10, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-090",
+      "module": "Plant Recommendations POST",
+      "category": "Load 10 VUs",
+      "title": "Plant Recommendations POST: Avg latency < 1500ms @ 10 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=31.1ms, rps=160.1",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-091",
+      "module": "Plant Recommendations POST",
+      "category": "Load 10 VUs",
+      "title": "Plant Recommendations POST: P95 latency < 2500ms @ 10 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=43.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-092",
+      "module": "Plant Recommendations POST",
+      "category": "Load 10 VUs",
+      "title": "Plant Recommendations POST: Throughput > 1 RPS @ 10 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "160.1 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-093",
+      "module": "Plant Recommendations POST",
+      "category": "Load 20 VUs",
+      "title": "Plant Recommendations POST: 0% error rate @ 20 VUs",
+      "expected": "0% error rate",
+      "actual": "ok=20/20, err=0.0%",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "PERF-094",
+      "module": "Plant Recommendations POST",
+      "category": "Load 20 VUs",
+      "title": "Plant Recommendations POST: Avg latency < 1500ms @ 20 VUs",
+      "expected": "< 1500ms",
+      "actual": "avg=23.6ms, rps=324.1",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-095",
+      "module": "Plant Recommendations POST",
+      "category": "Load 20 VUs",
+      "title": "Plant Recommendations POST: P95 latency < 2500ms @ 20 VUs",
+      "expected": "< 2500ms",
+      "actual": "p95=39.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-096",
+      "module": "Plant Recommendations POST",
+      "category": "Load 20 VUs",
+      "title": "Plant Recommendations POST: Throughput > 1 RPS @ 20 VUs",
+      "expected": "> 1.0 RPS",
+      "actual": "324.1 RPS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-097",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #1: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 45.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-098",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #1: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-099",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #1: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-100",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #1: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-101",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #1: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 9.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-102",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #1: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 38.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-103",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #2: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-104",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #2: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-105",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #2: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 18.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-106",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #2: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 44.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-107",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #2: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 15.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-108",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #2: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-109",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #3: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-110",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #3: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-111",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #3: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-112",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #3: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-113",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #3: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-114",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #3: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-115",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #4: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 4.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-116",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #4: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 41.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-117",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #4: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 16.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-118",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #4: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 19.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-119",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #4: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 27.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-120",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #4: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-121",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #5: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 18.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-122",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #5: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 45.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-123",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #5: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-124",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #5: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 45.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-125",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #5: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-126",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #5: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 5.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-127",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #6: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 42.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-128",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #6: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 45.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-129",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #6: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 4.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-130",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #6: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 40.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-131",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #6: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 14.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-132",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #6: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 19.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-133",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #7: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-134",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #7: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-135",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #7: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-136",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #7: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-137",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #7: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 18.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-138",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #7: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 27.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-139",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #8: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-140",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #8: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-141",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #8: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 45.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-142",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #8: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-143",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #8: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 46.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-144",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #8: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-145",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #9: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-146",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #9: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-147",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #9: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 15.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-148",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #9: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-149",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #9: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 18.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-150",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #9: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-151",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #10: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 44.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-152",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #10: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 18.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-153",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #10: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-154",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #10: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 35.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-155",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #10: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 42.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-156",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #10: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 46.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-157",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #11: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 45.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-158",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #11: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-159",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #11: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-160",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #11: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-161",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #11: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 46.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-162",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #11: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 44.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-163",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #12: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 5.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-164",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #12: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-165",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #12: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-166",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #12: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-167",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #12: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-168",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #12: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-169",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #13: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-170",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #13: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 17.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-171",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #13: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-172",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #13: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-173",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #13: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 17.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-174",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #13: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-175",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #14: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-176",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #14: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-177",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #14: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-178",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #14: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 48.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-179",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #14: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 44.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-180",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #14: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 15.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-181",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #15: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-182",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #15: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-183",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #15: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 16.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-184",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #15: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-185",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #15: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 16.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-186",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #15: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-187",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #16: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 33.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-188",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #16: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 34.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-189",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #16: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-190",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #16: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 8.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-191",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #16: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 37.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-192",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #16: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 17.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-193",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #17: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 28.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-194",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #17: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-195",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #17: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 46.6ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-196",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #17: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 33.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-197",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #17: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 28.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-198",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #17: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-199",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #18: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 28.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-200",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #18: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-201",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #18: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 18.3ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-202",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #18: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-203",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #18: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 42.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-204",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #18: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 48.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-205",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #19: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-206",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #19: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 15.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-207",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #19: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-208",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #19: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-209",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #19: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.9ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-210",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #19: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-211",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #20: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.7ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-212",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #20: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 29.8ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-213",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #20: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.4ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-214",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #20: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 31.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-215",
+      "module": "Crop Details GET",
+      "category": "Latency Baseline",
+      "title": "Crop Details GET sample #20: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 15.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-216",
+      "module": "Plant Recommendations POST",
+      "category": "Latency Baseline",
+      "title": "Plant Recommendations POST sample #20: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 15.0ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-217",
+      "module": "Profile GET",
+      "category": "Latency Baseline",
+      "title": "Profile GET sample #21: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 32.2ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-218",
+      "module": "My Garden GET",
+      "category": "Latency Baseline",
+      "title": "My Garden GET sample #21: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 18.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-219",
+      "module": "Calendar Events GET",
+      "category": "Latency Baseline",
+      "title": "Calendar Events GET sample #21: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 43.5ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-220",
+      "module": "Recommended Crops GET",
+      "category": "Latency Baseline",
+      "title": "Recommended Crops GET sample #21: HTTP 200 & < 800ms",
+      "expected": "HTTP 200 & < 800ms",
+      "actual": "HTTP 200 in 30.1ms",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-221",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: AddPlantPage-C7kZ7195.js",
+      "expected": "<= 500 KB",
+      "actual": "4.0 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-222",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: agriaura_logo.png",
+      "expected": "<= 2560 KB",
+      "actual": "31.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-223",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: agriaura_splash.png",
+      "expected": "<= 2560 KB",
+      "actual": "2391.8 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-224",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: amaranthus.png",
+      "expected": "<= 2560 KB",
+      "actual": "57.9 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-225",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: arrow-right-CDRe32Ia.js",
+      "expected": "<= 500 KB",
+      "actual": "0.2 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-226",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: assetMap-BIXuy0a7.js",
+      "expected": "<= 500 KB",
+      "actual": "0.8 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-227",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: balcony.png",
+      "expected": "<= 2560 KB",
+      "actual": "94.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-228",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: beans.png",
+      "expected": "<= 2560 KB",
+      "actual": "119.8 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-229",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: bottle_gourd.png",
+      "expected": "<= 2560 KB",
+      "actual": "71.5 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-230",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: breathable_fabric_bed.png",
+      "expected": "<= 2560 KB",
+      "actual": "115.8 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-231",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: brinjal.png",
+      "expected": "<= 2560 KB",
+      "actual": "76.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-232",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: calendar-days-DpK9kyX0.js",
+      "expected": "<= 500 KB",
+      "actual": "0.5 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-233",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: CalendarPage-4jMurKvt.js",
+      "expected": "<= 500 KB",
+      "actual": "8.2 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-234",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: capsicum.png",
+      "expected": "<= 2560 KB",
+      "actual": "116.2 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-235",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: carrot.png",
+      "expected": "<= 2560 KB",
+      "actual": "72.4 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-236",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: cauliflower.png",
+      "expected": "<= 2560 KB",
+      "actual": "120.0 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-237",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: cedar_raised_bed.png",
+      "expected": "<= 2560 KB",
+      "actual": "97.4 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-238",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: chili.png",
+      "expected": "<= 2560 KB",
+      "actual": "88.5 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-239",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: clay_pot_trio.png",
+      "expected": "<= 2560 KB",
+      "actual": "101.7 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-240",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: ContainerSelectionPage-CRqLdrzr.js",
+      "expected": "<= 500 KB",
+      "actual": "4.7 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-241",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: coriander.png",
+      "expected": "<= 2560 KB",
+      "actual": "115.9 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-242",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_banana.png",
+      "expected": "<= 2560 KB",
+      "actual": "31.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-243",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_brinjal.png",
+      "expected": "<= 2560 KB",
+      "actual": "73.0 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-244",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_cabbage.png",
+      "expected": "<= 2560 KB",
+      "actual": "53.9 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-245",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_carrot.png",
+      "expected": "<= 2560 KB",
+      "actual": "56.5 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-246",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_garlic.png",
+      "expected": "<= 2560 KB",
+      "actual": "47.2 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-247",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_onion.png",
+      "expected": "<= 2560 KB",
+      "actual": "67.5 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-248",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_paddy.png",
+      "expected": "<= 2560 KB",
+      "actual": "65.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-249",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_potato.png",
+      "expected": "<= 2560 KB",
+      "actual": "46.4 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-250",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_raddish.png",
+      "expected": "<= 2560 KB",
+      "actual": "60.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-251",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_spinach.png",
+      "expected": "<= 2560 KB",
+      "actual": "80.7 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-252",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_sugarcane.png",
+      "expected": "<= 2560 KB",
+      "actual": "105.2 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-253",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_tomato.png",
+      "expected": "<= 2560 KB",
+      "actual": "46.8 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-254",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_turmeric.png",
+      "expected": "<= 2560 KB",
+      "actual": "73.5 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-255",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crop_wheat.png",
+      "expected": "<= 2560 KB",
+      "actual": "79.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-256",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: CropDetailPage-Iq3_smD3.js",
+      "expected": "<= 500 KB",
+      "actual": "3.4 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-257",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crops.png",
+      "expected": "<= 2560 KB",
+      "actual": "58.8 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-258",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: crops_bg.png",
+      "expected": "<= 2560 KB",
+      "actual": "96.3 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-259",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: CropsCatalogPage-BoKnP5V-.js",
+      "expected": "<= 500 KB",
+      "actual": "3.5 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-260",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: cucumber.png",
+      "expected": "<= 2560 KB",
+      "actual": "110.8 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-261",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: curry_leaves.png",
+      "expected": "<= 2560 KB",
+      "actual": "69.9 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-262",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: DashboardPage-Cq7DL26b.js",
+      "expected": "<= 500 KB",
+      "actual": "21.2 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-263",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: DeleteAccountPage-DjvPZ_Lp.js",
+      "expected": "<= 500 KB",
+      "actual": "2.4 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-264",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: DesignSystemPage-iGTslFbT.js",
+      "expected": "<= 500 KB",
+      "actual": "8.5 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-265",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: disease_detection.png",
+      "expected": "<= 2560 KB",
+      "actual": "140.3 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-266",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: DiseaseDetectionPage-B3NyqncQ.js",
+      "expected": "<= 500 KB",
+      "actual": "12.6 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-267",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: dist-BkLQSxfR.js",
+      "expected": "<= 500 KB",
+      "actual": "241.9 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-268",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: dist-BP9WKIFq.js",
+      "expected": "<= 500 KB",
+      "actual": "108.1 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-269",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: droplets-DBC3_bLm.js",
+      "expected": "<= 500 KB",
+      "actual": "0.4 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-270",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: fenugreek.png",
+      "expected": "<= 2560 KB",
+      "actual": "71.9 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-271",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: flowers.png",
+      "expected": "<= 2560 KB",
+      "actual": "106.7 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-272",
+      "module": "Bundle",
+      "category": "Bundle JS",
+      "title": "JS chunk size OK: ForgotPasswordPage-8Lc5Aj7T.js",
+      "expected": "<= 500 KB",
+      "actual": "2.6 KB",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "PERF-273",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: fruits.png",
+      "expected": "<= 2560 KB",
+      "actual": "66.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-274",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: guava.png",
+      "expected": "<= 2560 KB",
+      "actual": "80.5 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-275",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: herbs.png",
+      "expected": "<= 2560 KB",
+      "actual": "115.4 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-276",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: hibiscus.png",
+      "expected": "<= 2560 KB",
+      "actual": "65.0 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-277",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: home_bg.png",
+      "expected": "<= 2560 KB",
+      "actual": "207.0 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-278",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_add.png",
+      "expected": "<= 2560 KB",
+      "actual": "3.5 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-279",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_bright_indirect.png",
+      "expected": "<= 2560 KB",
+      "actual": "15.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-280",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_camera.png",
+      "expected": "<= 2560 KB",
+      "actual": "13.0 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-281",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_direct_sun.png",
+      "expected": "<= 2560 KB",
+      "actual": "15.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-282",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_dropdown.png",
+      "expected": "<= 2560 KB",
+      "actual": "0.3 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-283",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_edit.png",
+      "expected": "<= 2560 KB",
+      "actual": "5.7 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-284",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_event_description.png",
+      "expected": "<= 2560 KB",
+      "actual": "70.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-285",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_event_title.png",
+      "expected": "<= 2560 KB",
+      "actual": "21.0 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-286",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_fertilizer.png",
+      "expected": "<= 2560 KB",
+      "actual": "1.7 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-287",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_full_sun.png",
+      "expected": "<= 2560 KB",
+      "actual": "15.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-288",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_low_light.png",
+      "expected": "<= 2560 KB",
+      "actual": "10.7 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-289",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_new_credentials.png",
+      "expected": "<= 2560 KB",
+      "actual": "8.2 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-290",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_partial.png",
+      "expected": "<= 2560 KB",
+      "actual": "15.9 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-291",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_placeholder_plant.png",
+      "expected": "<= 2560 KB",
+      "actual": "976.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-292",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_search.png",
+      "expected": "<= 2560 KB",
+      "actual": "14.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-293",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_season.png",
+      "expected": "<= 2560 KB",
+      "actual": "1.2 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-294",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_soil.png",
+      "expected": "<= 2560 KB",
+      "actual": "1.6 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-295",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_water.png",
+      "expected": "<= 2560 KB",
+      "actual": "2.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-296",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: ic_your_events.png",
+      "expected": "<= 2560 KB",
+      "actual": "17.2 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-297",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: icon_calendar.png",
+      "expected": "<= 2560 KB",
+      "actual": "1.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-298",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: icon_chat.png",
+      "expected": "<= 2560 KB",
+      "actual": "0.7 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-299",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: icon_notification.png",
+      "expected": "<= 2560 KB",
+      "actual": "2.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "PERF-300",
+      "module": "Assets",
+      "category": "Image Size",
+      "title": "Image <= 2.5 MB: icon_profile.png",
+      "expected": "<= 2560 KB",
+      "actual": "16.1 KB",
+      "status": "Passed",
+      "severity": "Low"
+    }
+  ]
+}

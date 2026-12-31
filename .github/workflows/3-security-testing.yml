@@ -1,0 +1,68 @@
+name: "3. Security and Vulnerability Testing"
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  security-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up MariaDB (native localhost socket for backend/db.php)
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y mariadb-server mariadb-client
+          sudo systemctl start mariadb
+          sudo mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD(''); FLUSH PRIVILEGES;"
+          sudo mysql -e "CREATE DATABASE IF NOT EXISTS agriaura_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+          mysql -u root agriaura_db < testing/database/agriaura_schema.sql
+          mysql -u root agriaura_db < testing/database/agriaura_seed_catalog.sql
+          mysql -u root agriaura_db -e "INSERT IGNORE INTO users (id, name, username, email, phone, password) VALUES (16, 'CI Tester', 'ci_tester', 'ci_tester@example.com', '0000000000', '\$2y\$10\$dummyhashforci00000000000000000000000000000000000000000');"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.0'
+          extensions: mysqli, mbstring, json
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python test dependencies
+        run: pip install openpyxl requests selenium
+
+      - name: Start PHP built-in API server
+        run: |
+          php -S 127.0.0.1:8080 -t backend > /tmp/php_server.log 2>&1 &
+          for i in $(seq 1 20); do
+            curl -sf "http://127.0.0.1:8080/get_crop_details.php?crop_name=Tomato" >/dev/null && break
+            sleep 0.5
+          done
+
+      - name: Run Security test suite
+        env:
+          ANDROID_ROOT: ${{ github.workspace }}/android_frontend
+          API_ROOT: ${{ github.workspace }}/backend
+          WEB_ROOT: ${{ github.workspace }}/web_frontend
+          API_BASE_URL: http://127.0.0.1:8080
+          TEST_USER_ID: "16"
+        run: python testing/security/run_security_tests.py
+
+      - name: Generate Excel workbook
+        run: python testing/generate_excel_workbook.py
+
+      - name: Upload Security test artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-test-report
+          path: |
+            testing/security/security_test_results.json
+            testing/test-cases/Complete_Software_Testing_Suite.xlsx

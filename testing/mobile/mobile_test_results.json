@@ -1,0 +1,3011 @@
+{
+  "suite": "Mobile Application Testing",
+  "timestamp": "2026-12-31T17:17:56.395252",
+  "total": 300,
+  "summary": {
+    "Passed": 291,
+    "Failed": 9
+  },
+  "results": [
+    {
+      "id": "MOB-001",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "AndroidManifest.xml exists",
+      "expected": "File exists",
+      "actual": "Found (1822 bytes)",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-002",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "AndroidManifest.xml is valid XML",
+      "expected": "Well-formed XML",
+      "actual": "Parsed successfully",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-003",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "Permission declared: INTERNET",
+      "expected": "Declared in manifest",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-004",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "Permission declared: CAMERA",
+      "expected": "Declared in manifest",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-005",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "Permission declared: ACCESS_COARSE_LOCATION",
+      "expected": "Declared in manifest",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-006",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "Permission declared: ACCESS_FINE_LOCATION",
+      "expected": "Declared in manifest",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-007",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "Permission declared: POST_NOTIFICATIONS",
+      "expected": "Declared in manifest",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-008",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "No risky permission: MANAGE_EXTERNAL_STORAGE",
+      "expected": "Not declared",
+      "actual": "Not declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-009",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "No risky permission: READ_SMS",
+      "expected": "Not declared",
+      "actual": "Not declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-010",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "No risky permission: SEND_SMS",
+      "expected": "Not declared",
+      "actual": "Not declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-011",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "No risky permission: READ_CONTACTS",
+      "expected": "Not declared",
+      "actual": "Not declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-012",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "No risky permission: RECORD_AUDIO",
+      "expected": "Not declared",
+      "actual": "Not declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-013",
+      "module": "Manifest",
+      "category": "Permissions",
+      "title": "No risky permission: ACCESS_BACKGROUND_LOCATION",
+      "expected": "Not declared",
+      "actual": "Not declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-014",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "At least one Activity declared",
+      "expected": ">= 1 activity",
+      "actual": "1 activity(ies)",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-015",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "Activity exported valid: .ui.screens.MainActivity",
+      "expected": "Explicitly set exported attribute",
+      "actual": "exported=true, launcher=True",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-016",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "FileProvider not exported: FileProvider",
+      "expected": "exported=false",
+      "actual": "exported=false",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-017",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "Receiver exported attribute valid: CalendarAlertReceiver",
+      "expected": "exported=false",
+      "actual": "exported=false",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-018",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "App label references string resource",
+      "expected": "@string/app_name",
+      "actual": "@string/app_name",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-019",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "App icon configured",
+      "expected": "Icon set",
+      "actual": "@mipmap/ic_launcher",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-020",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "Round icon configured",
+      "expected": "Round icon set",
+      "actual": "@mipmap/ic_launcher_round",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-021",
+      "module": "Manifest",
+      "category": "Manifest",
+      "title": "supportsRtl enabled",
+      "expected": "true",
+      "actual": "true",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-022",
+      "module": "Security",
+      "category": "Manifest",
+      "title": "Global cleartext disabled or NSC present",
+      "expected": "usesCleartextTraffic=false + NSC",
+      "actual": "usesCleartextTraffic=true, NSC=False",
+      "status": "Failed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-023",
+      "module": "Security",
+      "category": "Manifest",
+      "title": "Backup disabled for sensitive prefs",
+      "expected": "allowBackup=false",
+      "actual": "allowBackup=true",
+      "status": "Failed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-024",
+      "module": "Build",
+      "category": "Build",
+      "title": "app/build.gradle.kts exists",
+      "expected": "Exists",
+      "actual": "2639 bytes",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-025",
+      "module": "Build",
+      "category": "Build",
+      "title": "Namespace is com.priya.agriaura",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-026",
+      "module": "Build",
+      "category": "Build",
+      "title": "applicationId is com.priya.agriaura",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-027",
+      "module": "Build",
+      "category": "Build",
+      "title": "minSdk >= 24 configured",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-028",
+      "module": "Build",
+      "category": "Build",
+      "title": "targetSdk 36 configured",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-029",
+      "module": "Build",
+      "category": "Build",
+      "title": "compileSdk 36 configured",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-030",
+      "module": "Build",
+      "category": "Build",
+      "title": "Jetpack Compose enabled",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-031",
+      "module": "Build",
+      "category": "Build",
+      "title": "Retrofit dependency present",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-032",
+      "module": "Build",
+      "category": "Build",
+      "title": "Gson converter dependency present",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-033",
+      "module": "Build",
+      "category": "Build",
+      "title": "Navigation Compose dependency present",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-034",
+      "module": "Build",
+      "category": "Build",
+      "title": "Coil image loader dependency present",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-035",
+      "module": "Build",
+      "category": "Build",
+      "title": "Coroutines dependency present",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-036",
+      "module": "Build",
+      "category": "Build",
+      "title": "TensorFlow Lite dependency present",
+      "expected": "Configured in build.gradle.kts",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-037",
+      "module": "Config",
+      "category": "Config",
+      "title": "No Firebase dependency/config present",
+      "expected": "No Firebase per project rules",
+      "actual": "Clean (no Firebase)",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-038",
+      "module": "Assets",
+      "category": "Assets",
+      "title": "Asset present & non-empty: labels.json",
+      "expected": ">= 100 bytes",
+      "actual": "1359 bytes",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-039",
+      "module": "Assets",
+      "category": "Assets",
+      "title": "Asset present & non-empty: plant_disease_model.tflite",
+      "expected": ">= 1000 bytes",
+      "actual": "11186664 bytes",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-040",
+      "module": "Assets",
+      "category": "Assets",
+      "title": "labels.json is valid JSON",
+      "expected": "Valid JSON",
+      "actual": "38 label entries",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-041",
+      "module": "Resources",
+      "category": "Resources",
+      "title": "Valid XML resource: res/values/strings.xml",
+      "expected": "Valid XML",
+      "actual": "Parsed OK",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-042",
+      "module": "Resources",
+      "category": "Resources",
+      "title": "Valid XML resource: res/values/colors.xml",
+      "expected": "Valid XML",
+      "actual": "Parsed OK",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-043",
+      "module": "Resources",
+      "category": "Resources",
+      "title": "Valid XML resource: res/values/themes.xml",
+      "expected": "Valid XML",
+      "actual": "Parsed OK",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-044",
+      "module": "Resources",
+      "category": "Resources",
+      "title": "Valid XML resource: res/xml/file_paths.xml",
+      "expected": "Valid XML",
+      "actual": "Parsed OK",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-045",
+      "module": "Resources",
+      "category": "Resources",
+      "title": "Valid XML resource: res/xml/backup_rules.xml",
+      "expected": "Valid XML",
+      "actual": "Parsed OK",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-046",
+      "module": "Resources",
+      "category": "Resources",
+      "title": "Valid XML resource: res/xml/data_extraction_rules.xml",
+      "expected": "Valid XML",
+      "actual": "Parsed OK",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-047",
+      "module": "Network",
+      "category": "Network",
+      "title": "RetrofitClient BASE_URL points to agriaura_api",
+      "expected": "Points to agriaura_api/",
+      "actual": "Found agriaura_api/",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-048",
+      "module": "Security",
+      "category": "Network",
+      "title": "Retrofit auth/JWT interceptor configured",
+      "expected": "Auth interceptor present",
+      "actual": "None (no JWT auth in project)",
+      "status": "Failed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-049",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares register.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-050",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares login.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-051",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares forgot_password.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-052",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares send_otp.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-053",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares verify_otp.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-054",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares reset_password.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-055",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares save_garden_space.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-056",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares save_plan_space.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-057",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares save_containers.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-058",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares save_grow_preferences.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-059",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares plant_recommendations.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-060",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares get_recommended_crops.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-061",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares get_crop_details.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-062",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares add_plant.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-063",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares get_my_garden.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-064",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares delete_plant.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-065",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares get_profile.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-066",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares update_profile.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-067",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares delete_account.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-068",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares get_calendar_events.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-069",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares save_calendar_event.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-070",
+      "module": "Network",
+      "category": "API Contract",
+      "title": "ApiService declares delete_calendar_event.php",
+      "expected": "Declared in ApiService.kt",
+      "actual": "Declared",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-071",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: splash",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-072",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: login",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-073",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: create_account",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-074",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: forgot_password",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-075",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: otp_verification/{email}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-076",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: new_credentials/{email}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-077",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: password_updated",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-078",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: home",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-079",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: calendar",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-080",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: profile",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-081",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: profile_details",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-082",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: delete_account",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-083",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: soil_analysis",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-084",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: disease_detection",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-085",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: soil_recommendation/{phValue}/{district}/{texture}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-086",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: terrace_intro",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-087",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: create_garden",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-088",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: plan_space/{spaceType}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-089",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: balcony_space",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-090",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: windows_space",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-091",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: rooftop_space",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-092",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: indoors_space",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-093",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: containerSelection/{area}/{spaceType}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-094",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: what_to_grow/{planSpace}/{selectedContainerTypes}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-095",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: plant_recommendations/{space}/{category}/{container}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-096",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: add_plant/{plantName}/{selectedArea}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-097",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: my_garden",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-098",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: recommended_crops",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-099",
+      "module": "Navigation",
+      "category": "Navigation",
+      "title": "Route registered: crop_detail/{cropName}/{imageRes}",
+      "expected": "Registered in NavHost",
+      "actual": "Registered",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "MOB-100",
+      "module": "UI",
+      "category": "HomeScreen",
+      "title": "Search bar removed from HomeScreen",
+      "expected": "Search bar removed",
+      "actual": "Removed",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-101",
+      "module": "Navigation",
+      "category": "HomeScreen",
+      "title": "Calendar icon wired to navigate('calendar')",
+      "expected": "Navigates to calendar",
+      "actual": "Wired",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-102",
+      "module": "Navigation",
+      "category": "HomeScreen",
+      "title": "Profile icon wired to navigate('profile')",
+      "expected": "Navigates to profile",
+      "actual": "Wired",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-103",
+      "module": "Weather",
+      "category": "HomeScreen",
+      "title": "Weather card uses WeatherService (live API)",
+      "expected": "Live WeatherService connected",
+      "actual": "Connected",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-104",
+      "module": "Weather",
+      "category": "HomeScreen",
+      "title": "No hardcoded temperature 30.7\u00b0C in HomeScreen",
+      "expected": "Dynamic live temperature",
+      "actual": "No static temp",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-105",
+      "module": "Profile",
+      "category": "Profile",
+      "title": "No hardcoded 'Alex' name in ProfileDetailsScreen",
+      "expected": "Real DB user data",
+      "actual": "Dynamic user data",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-106",
+      "module": "Profile",
+      "category": "Profile",
+      "title": "ProfileDetailsScreen calls getProfile API",
+      "expected": "Loads live profile",
+      "actual": "Calls getProfile",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-107",
+      "module": "Profile",
+      "category": "Profile",
+      "title": "ProfileDetailsScreen calls updateProfile API",
+      "expected": "Persists edits",
+      "actual": "Calls updateProfile",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-108",
+      "module": "Calendar",
+      "category": "Calendar",
+      "title": "CalendarScreen saves events via saveCalendarEvent",
+      "expected": "Saves to MySQL",
+      "actual": "Wired",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-109",
+      "module": "Calendar",
+      "category": "Calendar",
+      "title": "CalendarScreen loads plant reminders via getMyGarden",
+      "expected": "Real plant reminders",
+      "actual": "Wired",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-110",
+      "module": "Calendar",
+      "category": "Calendar",
+      "title": "CalendarScreen schedules AlarmManager alert",
+      "expected": "Local notifications",
+      "actual": "Wired",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-111",
+      "module": "ViewModel",
+      "category": "ViewModel",
+      "title": "addPlant validates response.body()?.success == true",
+      "expected": "Checks JSON success flag",
+      "actual": "Validated",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "MOB-112",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ai/PlantDiseaseClassifier.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-113",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: data/AppDatabase.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-114",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: data/DiseaseInfo.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-115",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: data/DiseaseInfoMap.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-116",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: data/PlantDao.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-117",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: data/PlantEntity.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-118",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: model/CropDetail.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-119",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: model/Plant.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-120",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Source file non-empty: model/RecommendedCrop.kt",
+      "expected": "Contains Kotlin code",
+      "actual": "Empty (0 bytes)",
+      "status": "Failed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-121",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Source file non-empty: model/UiPlant.kt",
+      "expected": "Contains Kotlin code",
+      "actual": "Empty (0 bytes)",
+      "status": "Failed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-122",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: navigation/NavigationUtils.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-123",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Source file non-empty: navigation/PlantNavType.kt",
+      "expected": "Contains Kotlin code",
+      "actual": "Empty (0 bytes)",
+      "status": "Failed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-124",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/AddPlantRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-125",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/AddPlantResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-126",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ApiService.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-127",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/CalendarModels.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-128",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ContainerRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-129",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ContainerResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-130",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/CropData.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-131",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/CropDetailResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-132",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/CropDetailsData.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-133",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/DeleteAccountRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-134",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/DeleteAccountResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-135",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/DeletePlantRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-136",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/DeletePlantResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-137",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ForgotPasswordRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-138",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ForgotPasswordResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-139",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/GardenSpaceRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-140",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/GardenSpaceResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-141",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/GrowPreferenceRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-142",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/GrowPreferenceResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-143",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/LoginRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-144",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/LoginResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-145",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Source file non-empty: network/Models.kt",
+      "expected": "Contains Kotlin code",
+      "actual": "Empty (0 bytes)",
+      "status": "Failed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-146",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/MyGardenResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-147",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/PlanSpaceRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-148",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/PlanSpaceResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-149",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/PlantRecommendationItem.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-150",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/PlantRecommendationRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-151",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/PlantRecommendationResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-152",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ProfileRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-153",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ProfileResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-154",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/RecommendedCropsResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-155",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/RegisterRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-156",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/RegisterResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-157",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ResetPasswordRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-158",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/ResetPasswordResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-159",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/RetrofitClient.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-160",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/SoilRecommendationResponse.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-161",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Source file non-empty: network/UpdatePasswordResponse.kt",
+      "expected": "Contains Kotlin code",
+      "actual": "Empty (0 bytes)",
+      "status": "Failed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-162",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/User.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-163",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/VerifyOtpRequest.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-164",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: network/WeatherService.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-165",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: PlantDao.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-166",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: PlantEntity.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-167",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/components/CaptureCard.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-168",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/components/DetectedZoneCard.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-169",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/components/UnitButton.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-170",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/AddPlantScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-171",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/AppDatabase.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-172",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/BalconySpaceScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-173",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/CalendarScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-174",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/Color.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-175",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/ContainerSelectionScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-176",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/CreateAccountScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-177",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/CreateGardenScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-178",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/CropDetailScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-179",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/DeleteAccountScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-180",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/DiseaseDetectionScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-181",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/ForgotPasswordScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-182",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/HomeScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-183",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/IndoorsSpaceScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-184",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/LayoutRecommendationScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-185",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/LoginScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-186",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/MainActivity.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-187",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/MyGardenDashboardScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-188",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/NewCredentialsScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-189",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/NewPasswordScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-190",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/OtpVerificationScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-191",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/PasswordUpdatedScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-192",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/PlanSpaceScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-193",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/PlantRecommendationsScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-194",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/ProfileDetailsScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-195",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/RecommendedCropsScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-196",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/RooftopSpaceScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-197",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/SoilAnalysisScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-198",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/SoilRecommendationResultScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-199",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/SoilRecommendationScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-200",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/SplashScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-201",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/TerraceGardeningIdeasScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-202",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/TerraceIntroScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-203",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/Theme.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-204",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/TipsScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-205",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/TopNavItemSelectable.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-206",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/Type.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-207",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/WhatToGrowScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-208",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/screens/WindowsSpaceScreen.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-209",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/theme/Color.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-210",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/theme/Theme.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-211",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: ui/theme/Type.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-212",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: utils/CalendarAlertHelper.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-213",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: utils/uriToBitmap.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-214",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Package declaration valid: viewmodel/AuthViewModel.kt",
+      "expected": "Valid package header",
+      "actual": "Valid",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-215",
+      "module": "Source",
+      "category": "Kotlin Source",
+      "title": "Source file non-empty: viewmodel/GardenViewModel.kt",
+      "expected": "Contains Kotlin code",
+      "actual": "Empty (0 bytes)",
+      "status": "Failed",
+      "severity": "Low"
+    },
+    {
+      "id": "MOB-216",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: agriaura_logo",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-217",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: agriaura_splash",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-218",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: amaranthus",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-219",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: balcony",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-220",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: beans",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-221",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: bottle_gourd",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-222",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: breathable_fabric_bed",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-223",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: brinjal",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-224",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: capsicum",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-225",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: carrot",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-226",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: cauliflower",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-227",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: cedar_raised_bed",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-228",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: chili",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-229",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: clay_pot_trio",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-230",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: coriander",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-231",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_banana",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-232",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_brinjal",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-233",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_cabbage",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-234",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_carrot",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-235",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_garlic",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-236",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_onion",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-237",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_paddy",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-238",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_potato",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-239",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_raddish",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-240",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_spinach",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-241",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_sugarcane",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-242",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_tomato",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-243",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_turmeric",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-244",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crop_wheat",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-245",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crops",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-246",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: crops_bg",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-247",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: cucumber",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-248",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: curry_leaves",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-249",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: disease_detection",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-250",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: fenugreek",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-251",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: flowers",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-252",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: fruits",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-253",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: guava",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-254",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: herbs",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-255",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: hibiscus",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-256",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_add",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-257",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_bright_indirect",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-258",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_camera",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-259",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_direct_sun",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-260",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_dropdown",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-261",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_edit",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-262",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_event_description",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-263",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_event_title",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-264",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_full_sun",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-265",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_low_light",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-266",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_partial",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-267",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_season",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-268",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ic_your_events",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-269",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: icon_calendar",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-270",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: icon_notification",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-271",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: icon_profile",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-272",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: icon_weather",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-273",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: indoors",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-274",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: jasmine",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-275",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: ladies_finger",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-276",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: lemon",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-277",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: lettuce",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-278",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: marigold",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-279",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: mint",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-280",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: mod_metal_box",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-281",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: mustard_greens",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-282",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: onion",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-283",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: oregano",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-284",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: papaya",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-285",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: parsley",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-286",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: petunia",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-287",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: pomegranate",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-288",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: radish",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-289",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: rail_handling_pot",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-290",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: rooftop",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-291",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: rose",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-292",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: soil_analysis",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-293",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: soil_bg",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-294",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: spinach",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-295",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: strawberry",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-296",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: sunflower",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-297",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: swiss_chard",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-298",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: terrace",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-299",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: terrace_gardening",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-300",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: terrace_intro",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    }
+  ]
+}

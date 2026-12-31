@@ -2,17 +2,11 @@
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 $user_id = $_GET['user_id'] ?? '';
 
-if (!is_numeric($user_id) || (int)$user_id <= 0) {
-    echo json_encode([
-        "success" => false,
-        "message" => "Invalid user ID",
-        "plants" => []
-    ]);
-    exit;
-}
+$user_id = require_auth_user($user_id);
 
 $sql = "SELECT id, plant_id, plant_name, category, area,
                container, planting_date, light_requirement, care_level

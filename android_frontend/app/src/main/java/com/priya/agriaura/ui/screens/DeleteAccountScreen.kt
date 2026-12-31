@@ -19,6 +19,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
+import com.priya.agriaura.network.RetrofitClient
 import com.priya.agriaura.viewmodel.AuthViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -127,6 +128,7 @@ fun DeleteAccountScreen(navController: NavController) {
                         isDeleting = false
                         if (response?.status == "success") {
                             prefs.edit().clear().apply()
+                            RetrofitClient.clearToken()
                             Toast.makeText(
                                 context,
                                 "Account deleted successfully",

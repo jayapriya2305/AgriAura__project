@@ -2,6 +2,7 @@
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 $conn->query("CREATE TABLE IF NOT EXISTS calendar_events (
     id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
@@ -20,13 +21,7 @@ $event_date  = trim($data['event_date'] ?? '');
 $title       = trim($data['title'] ?? '');
 $description = trim($data['description'] ?? '');
 
-if (!is_numeric($user_id) || (int)$user_id <= 0) {
-    echo json_encode([
-        "status" => "error",
-        "message" => "Invalid user ID"
-    ]);
-    exit;
-}
+$uid = require_auth_user($user_id);
 
 if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $event_date)) {
     echo json_encode([
@@ -43,8 +38,6 @@ if ($title === '') {
     ]);
     exit;
 }
-
-$uid = (int)$user_id;
 
 $stmt = $conn->prepare(
     "INSERT INTO calendar_events (user_id, event_date, title, description)

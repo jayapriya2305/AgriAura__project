@@ -2,6 +2,7 @@
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 $conn->query("CREATE TABLE IF NOT EXISTS calendar_events (
     id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
@@ -14,16 +15,7 @@ $conn->query("CREATE TABLE IF NOT EXISTS calendar_events (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
 
 $user_id = $_GET['user_id'] ?? '';
-if (!is_numeric($user_id) || (int)$user_id <= 0) {
-    echo json_encode([
-        "status" => "error",
-        "message" => "Invalid user ID",
-        "events" => []
-    ]);
-    exit;
-}
-
-$uid = (int)$user_id;
+$uid = require_auth_user($user_id);
 
 $stmt = $conn->prepare(
     "SELECT id, user_id, event_date, title, description

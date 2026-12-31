@@ -24,6 +24,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.priya.agriaura.R
 import com.priya.agriaura.viewmodel.AuthViewModel
 import com.priya.agriaura.network.LoginRequest
+import com.priya.agriaura.network.RetrofitClient
 import android.content.Context
 import androidx.compose.ui.platform.LocalContext
 
@@ -178,8 +179,10 @@ fun LoginScreen(navController: NavHostController) {
                                         .putString("user_username", user.username)
                                         .putString("user_email", user.email)
                                         .putString("user_phone", user.phone)
+                                        .putString("jwt_token", response.token ?: "")
                                         .apply()
 
+                                    RetrofitClient.setToken(response.token)
                                     navController.navigate("home")
                                 } else {
                                     errorMsg = "User ID not received. Please try again."

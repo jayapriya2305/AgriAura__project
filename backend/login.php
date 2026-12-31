@@ -1,17 +1,18 @@
 <?php
 error_reporting(E_ALL);
-ini_set('display_errors', 1);
+ini_set('display_errors', 0);
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 // Read JSON input
 $data = json_decode(file_get_contents("php://input"), true);
 
-$email = $data['email'] ?? '';
+$email = trim($data['email'] ?? '');
 $password = $data['password'] ?? '';
 
-if ($email == '' || $password == '') {
+if ($email === '' || $password === '') {
     echo json_encode([
         "status" => "error",
         "message" => "Missing fields"
@@ -19,22 +20,43 @@ if ($email == '' || $password == '') {
     exit;
 }
 
-// Check user exists
-$query = mysqli_query($conn, "SELECT * FROM users WHERE email='$email'");
+// Check user exists using prepared statement
+$stmt = $conn->prepare("SELECT id, name, username, email, phone, password FROM users WHERE email = ? LIMIT 1");
+if (!$stmt) {
+    echo json_encode([
+        "status" => "error",
+        "message" => "Query preparation failed"
+    ]);
+    exit;
+}
 
-if (mysqli_num_rows($query) == 0) {
+$stmt->bind_param("s", $email);
+$stmt->execute();
+$result = $stmt->get_result();
+
+if ($result->num_rows === 0) {
+    $stmt->close();
+    $conn->close();
     echo json_encode(["status" => "invalid"]);
     exit;
 }
 
-$user = mysqli_fetch_assoc($query);
+$user = $result->fetch_assoc();
+$stmt->close();
 
 // Verify password
 if (password_verify($password, $user['password'])) {
+    $uid = (int)$user['id'];
+    $token = jwt_sign([
+        "sub" => $uid,
+        "email" => $user['email']
+    ]);
+
     echo json_encode([
         "status" => "success",
+        "token" => $token,
         "user" => [
-            "id" => $user['id'],
+            "id" => $uid,
             "name" => $user['name'],
             "username" => $user['username'],
             "email" => $user['email'],
@@ -44,4 +66,6 @@ if (password_verify($password, $user['password'])) {
 } else {
     echo json_encode(["status" => "invalid"]);
 }
+
+$conn->close();
 ?>

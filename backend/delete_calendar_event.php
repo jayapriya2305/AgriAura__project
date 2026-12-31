@@ -2,6 +2,7 @@
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 $conn->query("CREATE TABLE IF NOT EXISTS calendar_events (
     id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
@@ -18,18 +19,16 @@ $data = json_decode(file_get_contents("php://input"), true);
 $user_id  = $data['user_id'] ?? 0;
 $event_id = $data['event_id'] ?? 0;
 
-if (
-    !is_numeric($user_id) || (int)$user_id <= 0 ||
-    !is_numeric($event_id) || (int)$event_id <= 0
-) {
+$uid = require_auth_user($user_id);
+
+if (!is_numeric($event_id) || (int)$event_id <= 0) {
     echo json_encode([
         "status" => "error",
-        "message" => "Invalid user or event ID"
+        "message" => "Invalid event ID"
     ]);
     exit;
 }
 
-$uid = (int)$user_id;
 $eid = (int)$event_id;
 
 $stmt = $conn->prepare("DELETE FROM calendar_events WHERE id = ? AND user_id = ?");

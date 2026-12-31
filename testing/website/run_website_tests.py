@@ -8,6 +8,7 @@ Uses Selenium + Headless Chrome (via webdriver-manager) against live Vite dev se
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 from datetime import datetime
@@ -26,6 +27,9 @@ except ImportError:
 
 WEB_ROOT = Path(os.environ.get("WEB_ROOT", r"C:\xampp\htdocs\AgriAura_web"))
 WEB_URL = os.environ.get("WEB_URL", "http://127.0.0.1:5173").rstrip("/")
+API_ROOT = Path(os.environ.get("API_ROOT", r"C:\xampp\htdocs\agriaura_api"))
+TEST_USER_ID = int(os.environ.get("TEST_USER_ID", "16"))
+PHP_BIN = os.environ.get("PHP_BIN", r"C:\xampp\php\php.exe" if os.name == "nt" else "php")
 CHROME_BINARY = os.environ.get(
     "CHROME_BINARY",
     r"C:\Users\JAYA PRIYA E\AppData\Local\Google\Chrome\Application\chrome.exe"
@@ -127,7 +131,7 @@ def run_selenium_checks():
     try:
         # 1. Public & Auth routes
         public_routes = [
-            ("/login", "login"),
+            ("/login", "log in"),
             ("/register", "account"),
             ("/forgot-password", "password"),
             ("/verify-otp", "otp"),
@@ -185,20 +189,34 @@ def run_selenium_checks():
                        f"URL={driver.current_url}", "Remains on /login", "High", "Auth",
                        (time.perf_counter() - t1) * 1000)
 
-        # 4. Seed real authenticated session (user 16 fetched from live Vite /api proxy)
+        # 4. Mint test JWT & seed authenticated session (user fetched from live Vite /api proxy)
+        jwt_tok = os.environ.get("TEST_JWT", "").strip()
+        if not jwt_tok:
+            helper = (API_ROOT / "jwt_helper.php").as_posix()
+            try:
+                jwt_tok = subprocess.check_output(
+                    [PHP_BIN, "-r", f"require '{helper}'; echo jwt_sign(['sub'=>{TEST_USER_ID},'email'=>'qa@example.com']);"],
+                    text=True, timeout=8
+                ).strip()
+            except Exception:
+                jwt_tok = ""
+        auth_headers = {"Authorization": f"Bearer {jwt_tok}"} if jwt_tok else {}
+
         t1 = time.perf_counter()
-        prof = requests.get(f"{WEB_URL}/api/get_profile.php?user_id=16", timeout=8).json()
+        prof = requests.get(f"{WEB_URL}/api/get_profile.php?user_id={TEST_USER_ID}", headers=auth_headers, timeout=8).json()
         ms = (time.perf_counter() - t1) * 1000
         if prof.get("status") == "success" and prof.get("user"):
             user_json = json.dumps(prof["user"])
             driver.execute_script(
-                "window.localStorage.setItem('agriaura_user_session', arguments[0]);", user_json
+                "window.localStorage.setItem('agriaura_user_session', arguments[0]); window.localStorage.setItem('agriaura_auth_token', arguments[1]);",
+                user_json,
+                jwt_tok
             )
-            add_result("Proxy API", "Vite /api/get_profile.php proxy returns real user 16",
-                       "Passed", f"User={prof['user'].get('username')}", "status=success", "Critical", "Proxy", ms)
+            add_result("Proxy API", f"Vite /api/get_profile.php proxy returns user {TEST_USER_ID} with JWT",
+                       "Passed", "Authenticated profile loaded", "status=success", "Critical", "Proxy", ms)
         else:
-            add_result("Proxy API", "Vite /api/get_profile.php proxy returns real user 16",
-                       "Failed", json.dumps(prof)[:180], "status=success", "Critical", "Proxy", ms)
+            add_result("Proxy API", f"Vite /api/get_profile.php proxy returns user {TEST_USER_ID} with JWT",
+                       "Failed", f"status={prof.get('status')}", "status=success", "Critical", "Proxy", ms)
 
         # 5. Authenticated app routes across Desktop (1440x900), Tablet (768x1024), Mobile (390x844)
         app_routes = [
@@ -264,12 +282,12 @@ def run_selenium_checks():
                            "No overflow" if not overflow else "Horizontal overflow detected",
                            "scrollWidth <= innerWidth", "Medium", "Responsive", 0.0)
 
-        # 6. Browser-context fetch checks through Vite /api proxy
+        # 6. Browser-context fetch checks through Vite /api proxy (with Bearer JWT)
         driver.set_window_size(1440, 900)
         proxy_endpoints = [
-            "/api/get_profile.php?user_id=16",
-            "/api/get_my_garden.php?user_id=16",
-            "/api/get_calendar_events.php?user_id=16",
+            f"/api/get_profile.php?user_id={TEST_USER_ID}",
+            f"/api/get_my_garden.php?user_id={TEST_USER_ID}",
+            f"/api/get_calendar_events.php?user_id={TEST_USER_ID}",
             "/api/get_recommended_crops.php?ph=6.5&texture=Loamy",
             "/api/get_crop_details.php?crop_name=Tomato",
         ]
@@ -278,7 +296,9 @@ def run_selenium_checks():
             res = driver.execute_async_script(
                 """
                 const done = arguments[arguments.length - 1];
-                fetch(arguments[0]).then(r => r.json().then(j => done({status: r.status, body: j})))
+                const token = window.localStorage.getItem('agriaura_auth_token') || '';
+                const headers = token ? { Authorization: 'Bearer ' + token } : {};
+                fetch(arguments[0], { headers }).then(r => r.json().then(j => done({status: r.status, body: j})))
                   .catch(e => done({status: 0, error: String(e)}));
                 """,
                 ep

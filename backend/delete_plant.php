@@ -2,19 +2,19 @@
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 $data = json_decode(file_get_contents("php://input"), true);
 
 $user_id = $data['user_id'] ?? 0;
 $plant_id = $data['plant_id'] ?? 0;
 
-if (
-    !is_numeric($user_id) || (int)$user_id <= 0 ||
-    !is_numeric($plant_id) || (int)$plant_id <= 0
-) {
+$user_id = require_auth_user($user_id);
+
+if (!is_numeric($plant_id) || (int)$plant_id <= 0) {
     echo json_encode([
         "success" => false,
-        "message" => "Invalid user or plant ID"
+        "message" => "Invalid plant ID"
     ]);
     exit;
 }

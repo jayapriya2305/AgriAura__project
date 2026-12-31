@@ -1,6 +1,6 @@
 {
   "suite": "Load and Performance Testing",
-  "timestamp": "2026-12-31T17:18:08.159792",
+  "timestamp": "2026-12-31T17:38:32.482241",
   "total": 300,
   "summary": {
     "Passed": 300
@@ -22,7 +22,7 @@
       "category": "Load 1 VUs",
       "title": "Profile GET: Avg latency < 1500ms @ 1 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=7.7ms, rps=102.3",
+      "actual": "avg=46.1ms, rps=19.7",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -32,7 +32,7 @@
       "category": "Load 1 VUs",
       "title": "Profile GET: P95 latency < 2500ms @ 1 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=7.7ms",
+      "actual": "p95=46.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -42,7 +42,7 @@
       "category": "Load 1 VUs",
       "title": "Profile GET: Throughput > 1 RPS @ 1 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "102.3 RPS",
+      "actual": "19.7 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -62,7 +62,7 @@
       "category": "Load 5 VUs",
       "title": "Profile GET: Avg latency < 1500ms @ 5 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=15.5ms, rps=179.0",
+      "actual": "avg=19.6ms, rps=177.4",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -72,7 +72,7 @@
       "category": "Load 5 VUs",
       "title": "Profile GET: P95 latency < 2500ms @ 5 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=26.5ms",
+      "actual": "p95=21.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -82,7 +82,7 @@
       "category": "Load 5 VUs",
       "title": "Profile GET: Throughput > 1 RPS @ 5 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "179.0 RPS",
+      "actual": "177.4 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -102,7 +102,7 @@
       "category": "Load 10 VUs",
       "title": "Profile GET: Avg latency < 1500ms @ 10 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=23.3ms, rps=215.0",
+      "actual": "avg=25.0ms, rps=150.7",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -112,7 +112,7 @@
       "category": "Load 10 VUs",
       "title": "Profile GET: P95 latency < 2500ms @ 10 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=42.3ms",
+      "actual": "p95=42.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -122,7 +122,7 @@
       "category": "Load 10 VUs",
       "title": "Profile GET: Throughput > 1 RPS @ 10 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "215.0 RPS",
+      "actual": "150.7 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -142,7 +142,7 @@
       "category": "Load 20 VUs",
       "title": "Profile GET: Avg latency < 1500ms @ 20 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=35.6ms, rps=253.5",
+      "actual": "avg=35.0ms, rps=241.0",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -152,7 +152,7 @@
       "category": "Load 20 VUs",
       "title": "Profile GET: P95 latency < 2500ms @ 20 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=51.5ms",
+      "actual": "p95=49.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -162,7 +162,7 @@
       "category": "Load 20 VUs",
       "title": "Profile GET: Throughput > 1 RPS @ 20 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "253.5 RPS",
+      "actual": "241.0 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -182,7 +182,7 @@
       "category": "Load 1 VUs",
       "title": "My Garden GET: Avg latency < 1500ms @ 1 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=44.6ms, rps=22.0",
+      "actual": "avg=37.7ms, rps=25.7",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -192,7 +192,7 @@
       "category": "Load 1 VUs",
       "title": "My Garden GET: P95 latency < 2500ms @ 1 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=44.6ms",
+      "actual": "p95=37.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -202,7 +202,7 @@
       "category": "Load 1 VUs",
       "title": "My Garden GET: Throughput > 1 RPS @ 1 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "22.0 RPS",
+      "actual": "25.7 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -222,7 +222,7 @@
       "category": "Load 5 VUs",
       "title": "My Garden GET: Avg latency < 1500ms @ 5 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=21.4ms, rps=106.7",
+      "actual": "avg=18.6ms, rps=179.8",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -232,7 +232,7 @@
       "category": "Load 5 VUs",
       "title": "My Garden GET: P95 latency < 2500ms @ 5 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=41.7ms",
+      "actual": "p95=21.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -242,7 +242,7 @@
       "category": "Load 5 VUs",
       "title": "My Garden GET: Throughput > 1 RPS @ 5 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "106.7 RPS",
+      "actual": "179.8 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -262,7 +262,7 @@
       "category": "Load 10 VUs",
       "title": "My Garden GET: Avg latency < 1500ms @ 10 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=25.0ms, rps=280.0",
+      "actual": "avg=27.4ms, rps=119.1",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -272,7 +272,7 @@
       "category": "Load 10 VUs",
       "title": "My Garden GET: P95 latency < 2500ms @ 10 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=30.3ms",
+      "actual": "p95=55.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -282,7 +282,7 @@
       "category": "Load 10 VUs",
       "title": "My Garden GET: Throughput > 1 RPS @ 10 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "280.0 RPS",
+      "actual": "119.1 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -302,7 +302,7 @@
       "category": "Load 20 VUs",
       "title": "My Garden GET: Avg latency < 1500ms @ 20 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=17.8ms, rps=431.3",
+      "actual": "avg=26.9ms, rps=223.9",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -312,7 +312,7 @@
       "category": "Load 20 VUs",
       "title": "My Garden GET: P95 latency < 2500ms @ 20 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=36.1ms",
+      "actual": "p95=38.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -322,7 +322,7 @@
       "category": "Load 20 VUs",
       "title": "My Garden GET: Throughput > 1 RPS @ 20 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "431.3 RPS",
+      "actual": "223.9 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -342,7 +342,7 @@
       "category": "Load 1 VUs",
       "title": "Calendar Events GET: Avg latency < 1500ms @ 1 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=58.3ms, rps=16.9",
+      "actual": "avg=30.5ms, rps=31.6",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -352,7 +352,7 @@
       "category": "Load 1 VUs",
       "title": "Calendar Events GET: P95 latency < 2500ms @ 1 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=58.3ms",
+      "actual": "p95=30.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -362,7 +362,7 @@
       "category": "Load 1 VUs",
       "title": "Calendar Events GET: Throughput > 1 RPS @ 1 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "16.9 RPS",
+      "actual": "31.6 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -382,7 +382,7 @@
       "category": "Load 5 VUs",
       "title": "Calendar Events GET: Avg latency < 1500ms @ 5 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=34.6ms, rps=80.0",
+      "actual": "avg=19.0ms, rps=149.6",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -392,7 +392,7 @@
       "category": "Load 5 VUs",
       "title": "Calendar Events GET: P95 latency < 2500ms @ 5 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=59.0ms",
+      "actual": "p95=25.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -402,7 +402,7 @@
       "category": "Load 5 VUs",
       "title": "Calendar Events GET: Throughput > 1 RPS @ 5 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "80.0 RPS",
+      "actual": "149.6 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -422,7 +422,7 @@
       "category": "Load 10 VUs",
       "title": "Calendar Events GET: Avg latency < 1500ms @ 10 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=23.5ms, rps=159.0",
+      "actual": "avg=23.3ms, rps=232.0",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -432,7 +432,7 @@
       "category": "Load 10 VUs",
       "title": "Calendar Events GET: P95 latency < 2500ms @ 10 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=47.6ms",
+      "actual": "p95=40.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -442,7 +442,7 @@
       "category": "Load 10 VUs",
       "title": "Calendar Events GET: Throughput > 1 RPS @ 10 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "159.0 RPS",
+      "actual": "232.0 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -462,7 +462,7 @@
       "category": "Load 20 VUs",
       "title": "Calendar Events GET: Avg latency < 1500ms @ 20 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=25.9ms, rps=258.9",
+      "actual": "avg=30.6ms, rps=210.5",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -472,7 +472,7 @@
       "category": "Load 20 VUs",
       "title": "Calendar Events GET: P95 latency < 2500ms @ 20 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=38.7ms",
+      "actual": "p95=58.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -482,7 +482,7 @@
       "category": "Load 20 VUs",
       "title": "Calendar Events GET: Throughput > 1 RPS @ 20 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "258.9 RPS",
+      "actual": "210.5 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -502,7 +502,7 @@
       "category": "Load 1 VUs",
       "title": "Recommended Crops GET: Avg latency < 1500ms @ 1 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=44.5ms, rps=21.8",
+      "actual": "avg=41.3ms, rps=23.5",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -512,7 +512,7 @@
       "category": "Load 1 VUs",
       "title": "Recommended Crops GET: P95 latency < 2500ms @ 1 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=44.5ms",
+      "actual": "p95=41.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -522,7 +522,7 @@
       "category": "Load 1 VUs",
       "title": "Recommended Crops GET: Throughput > 1 RPS @ 1 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "21.8 RPS",
+      "actual": "23.5 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -542,7 +542,7 @@
       "category": "Load 5 VUs",
       "title": "Recommended Crops GET: Avg latency < 1500ms @ 5 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=33.4ms, rps=108.1",
+      "actual": "avg=19.2ms, rps=138.6",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -552,7 +552,7 @@
       "category": "Load 5 VUs",
       "title": "Recommended Crops GET: P95 latency < 2500ms @ 5 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=39.6ms",
+      "actual": "p95=26.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -562,7 +562,7 @@
       "category": "Load 5 VUs",
       "title": "Recommended Crops GET: Throughput > 1 RPS @ 5 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "108.1 RPS",
+      "actual": "138.6 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -582,7 +582,7 @@
       "category": "Load 10 VUs",
       "title": "Recommended Crops GET: Avg latency < 1500ms @ 10 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=27.1ms, rps=269.7",
+      "actual": "avg=23.7ms, rps=172.4",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -592,7 +592,7 @@
       "category": "Load 10 VUs",
       "title": "Recommended Crops GET: P95 latency < 2500ms @ 10 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=36.2ms",
+      "actual": "p95=39.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -602,7 +602,7 @@
       "category": "Load 10 VUs",
       "title": "Recommended Crops GET: Throughput > 1 RPS @ 10 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "269.7 RPS",
+      "actual": "172.4 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -622,7 +622,7 @@
       "category": "Load 20 VUs",
       "title": "Recommended Crops GET: Avg latency < 1500ms @ 20 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=21.9ms, rps=344.7",
+      "actual": "avg=33.6ms, rps=177.6",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -632,7 +632,7 @@
       "category": "Load 20 VUs",
       "title": "Recommended Crops GET: P95 latency < 2500ms @ 20 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=40.9ms",
+      "actual": "p95=64.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -642,7 +642,7 @@
       "category": "Load 20 VUs",
       "title": "Recommended Crops GET: Throughput > 1 RPS @ 20 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "344.7 RPS",
+      "actual": "177.6 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -662,7 +662,7 @@
       "category": "Load 1 VUs",
       "title": "Crop Details GET: Avg latency < 1500ms @ 1 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=45.8ms, rps=21.4",
+      "actual": "avg=12.1ms, rps=75.0",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -672,7 +672,7 @@
       "category": "Load 1 VUs",
       "title": "Crop Details GET: P95 latency < 2500ms @ 1 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=45.8ms",
+      "actual": "p95=12.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -682,7 +682,7 @@
       "category": "Load 1 VUs",
       "title": "Crop Details GET: Throughput > 1 RPS @ 1 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "21.4 RPS",
+      "actual": "75.0 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -702,7 +702,7 @@
       "category": "Load 5 VUs",
       "title": "Crop Details GET: Avg latency < 1500ms @ 5 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=19.7ms, rps=157.0",
+      "actual": "avg=17.9ms, rps=186.1",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -712,7 +712,7 @@
       "category": "Load 5 VUs",
       "title": "Crop Details GET: P95 latency < 2500ms @ 5 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=30.1ms",
+      "actual": "p95=19.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -722,7 +722,7 @@
       "category": "Load 5 VUs",
       "title": "Crop Details GET: Throughput > 1 RPS @ 5 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "157.0 RPS",
+      "actual": "186.1 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -742,7 +742,7 @@
       "category": "Load 10 VUs",
       "title": "Crop Details GET: Avg latency < 1500ms @ 10 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=24.9ms, rps=166.0",
+      "actual": "avg=22.5ms, rps=160.8",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -752,7 +752,7 @@
       "category": "Load 10 VUs",
       "title": "Crop Details GET: P95 latency < 2500ms @ 10 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=44.6ms",
+      "actual": "p95=34.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -762,7 +762,7 @@
       "category": "Load 10 VUs",
       "title": "Crop Details GET: Throughput > 1 RPS @ 10 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "166.0 RPS",
+      "actual": "160.8 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -782,7 +782,7 @@
       "category": "Load 20 VUs",
       "title": "Crop Details GET: Avg latency < 1500ms @ 20 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=31.2ms, rps=254.2",
+      "actual": "avg=30.4ms, rps=250.4",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -792,7 +792,7 @@
       "category": "Load 20 VUs",
       "title": "Crop Details GET: P95 latency < 2500ms @ 20 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=46.4ms",
+      "actual": "p95=51.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -802,7 +802,7 @@
       "category": "Load 20 VUs",
       "title": "Crop Details GET: Throughput > 1 RPS @ 20 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "254.2 RPS",
+      "actual": "250.4 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -822,7 +822,7 @@
       "category": "Load 1 VUs",
       "title": "Plant Recommendations POST: Avg latency < 1500ms @ 1 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=32.9ms, rps=29.4",
+      "actual": "avg=11.7ms, rps=78.2",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -832,7 +832,7 @@
       "category": "Load 1 VUs",
       "title": "Plant Recommendations POST: P95 latency < 2500ms @ 1 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=32.9ms",
+      "actual": "p95=11.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -842,7 +842,7 @@
       "category": "Load 1 VUs",
       "title": "Plant Recommendations POST: Throughput > 1 RPS @ 1 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "29.4 RPS",
+      "actual": "78.2 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -862,7 +862,7 @@
       "category": "Load 5 VUs",
       "title": "Plant Recommendations POST: Avg latency < 1500ms @ 5 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=18.9ms, rps=168.4",
+      "actual": "avg=18.3ms, rps=143.7",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -872,7 +872,7 @@
       "category": "Load 5 VUs",
       "title": "Plant Recommendations POST: P95 latency < 2500ms @ 5 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=26.2ms",
+      "actual": "p95=28.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -882,7 +882,7 @@
       "category": "Load 5 VUs",
       "title": "Plant Recommendations POST: Throughput > 1 RPS @ 5 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "168.4 RPS",
+      "actual": "143.7 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -902,7 +902,7 @@
       "category": "Load 10 VUs",
       "title": "Plant Recommendations POST: Avg latency < 1500ms @ 10 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=31.1ms, rps=160.1",
+      "actual": "avg=25.3ms, rps=164.2",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -912,7 +912,7 @@
       "category": "Load 10 VUs",
       "title": "Plant Recommendations POST: P95 latency < 2500ms @ 10 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=43.6ms",
+      "actual": "p95=46.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -922,7 +922,7 @@
       "category": "Load 10 VUs",
       "title": "Plant Recommendations POST: Throughput > 1 RPS @ 10 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "160.1 RPS",
+      "actual": "164.2 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -942,7 +942,7 @@
       "category": "Load 20 VUs",
       "title": "Plant Recommendations POST: Avg latency < 1500ms @ 20 VUs",
       "expected": "< 1500ms",
-      "actual": "avg=23.6ms, rps=324.1",
+      "actual": "avg=31.9ms, rps=248.2",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -952,7 +952,7 @@
       "category": "Load 20 VUs",
       "title": "Plant Recommendations POST: P95 latency < 2500ms @ 20 VUs",
       "expected": "< 2500ms",
-      "actual": "p95=39.9ms",
+      "actual": "p95=54.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -962,7 +962,7 @@
       "category": "Load 20 VUs",
       "title": "Plant Recommendations POST: Throughput > 1 RPS @ 20 VUs",
       "expected": "> 1.0 RPS",
-      "actual": "324.1 RPS",
+      "actual": "248.2 RPS",
       "status": "Passed",
       "severity": "Low"
     },
@@ -972,7 +972,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #1: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 45.7ms",
+      "actual": "HTTP 200 in 24.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -982,7 +982,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #1: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.7ms",
+      "actual": "HTTP 200 in 20.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -992,7 +992,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #1: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.4ms",
+      "actual": "HTTP 200 in 43.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1002,7 +1002,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #1: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.2ms",
+      "actual": "HTTP 200 in 18.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1012,7 +1012,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #1: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 9.2ms",
+      "actual": "HTTP 200 in 43.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1022,7 +1022,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #1: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 38.3ms",
+      "actual": "HTTP 200 in 31.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1032,7 +1032,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #2: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.9ms",
+      "actual": "HTTP 200 in 31.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1042,7 +1042,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #2: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.7ms",
+      "actual": "HTTP 200 in 32.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1052,7 +1052,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #2: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 18.1ms",
+      "actual": "HTTP 200 in 8.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1062,7 +1062,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #2: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 44.1ms",
+      "actual": "HTTP 200 in 35.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1072,7 +1072,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #2: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 15.2ms",
+      "actual": "HTTP 200 in 31.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1082,7 +1082,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #2: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.9ms",
+      "actual": "HTTP 200 in 47.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1092,7 +1092,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #3: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.7ms",
+      "actual": "HTTP 200 in 47.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1102,7 +1102,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #3: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.2ms",
+      "actual": "HTTP 200 in 46.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1112,7 +1112,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #3: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.2ms",
+      "actual": "HTTP 200 in 8.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1122,7 +1122,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #3: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.0ms",
+      "actual": "HTTP 200 in 36.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1132,7 +1132,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #3: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.8ms",
+      "actual": "HTTP 200 in 30.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1142,7 +1142,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #3: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.5ms",
+      "actual": "HTTP 200 in 19.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1152,7 +1152,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #4: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 4.9ms",
+      "actual": "HTTP 200 in 45.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1162,7 +1162,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #4: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 41.4ms",
+      "actual": "HTTP 200 in 32.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1172,7 +1172,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #4: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 16.2ms",
+      "actual": "HTTP 200 in 45.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1182,7 +1182,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #4: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 19.1ms",
+      "actual": "HTTP 200 in 44.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1192,7 +1192,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #4: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 27.6ms",
+      "actual": "HTTP 200 in 7.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1202,7 +1202,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #4: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.2ms",
+      "actual": "HTTP 200 in 28.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1212,7 +1212,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #5: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 18.9ms",
+      "actual": "HTTP 200 in 29.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1222,7 +1222,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #5: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 45.3ms",
+      "actual": "HTTP 200 in 31.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1232,7 +1232,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #5: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.7ms",
+      "actual": "HTTP 200 in 33.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1242,7 +1242,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #5: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 45.8ms",
+      "actual": "HTTP 200 in 39.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1252,7 +1252,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #5: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.9ms",
+      "actual": "HTTP 200 in 19.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1262,7 +1262,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #5: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 5.0ms",
+      "actual": "HTTP 200 in 43.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1272,7 +1272,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #6: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 42.9ms",
+      "actual": "HTTP 200 in 20.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1282,7 +1282,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #6: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 45.4ms",
+      "actual": "HTTP 200 in 30.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1292,7 +1292,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #6: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 4.5ms",
+      "actual": "HTTP 200 in 41.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1302,7 +1302,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #6: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 40.8ms",
+      "actual": "HTTP 200 in 30.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1312,7 +1312,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #6: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 14.9ms",
+      "actual": "HTTP 200 in 20.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1322,7 +1322,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #6: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 19.5ms",
+      "actual": "HTTP 200 in 41.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1332,7 +1332,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #7: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.8ms",
+      "actual": "HTTP 200 in 32.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1342,7 +1342,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #7: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.5ms",
+      "actual": "HTTP 200 in 33.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1352,7 +1352,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #7: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.3ms",
+      "actual": "HTTP 200 in 31.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1362,7 +1362,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #7: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.6ms",
+      "actual": "HTTP 200 in 44.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1372,7 +1372,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #7: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 18.6ms",
+      "actual": "HTTP 200 in 29.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1382,7 +1382,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #7: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 27.5ms",
+      "actual": "HTTP 200 in 19.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1392,7 +1392,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #8: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.9ms",
+      "actual": "HTTP 200 in 31.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1402,7 +1402,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #8: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.4ms",
+      "actual": "HTTP 200 in 32.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1412,7 +1412,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #8: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 45.3ms",
+      "actual": "HTTP 200 in 44.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1422,7 +1422,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #8: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.6ms",
+      "actual": "HTTP 200 in 16.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1432,7 +1432,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #8: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 46.7ms",
+      "actual": "HTTP 200 in 43.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1442,7 +1442,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #8: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.2ms",
+      "actual": "HTTP 200 in 19.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1452,7 +1452,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #9: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.0ms",
+      "actual": "HTTP 200 in 33.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1462,7 +1462,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #9: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.5ms",
+      "actual": "HTTP 200 in 41.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1472,7 +1472,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #9: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 15.0ms",
+      "actual": "HTTP 200 in 36.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1482,7 +1482,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #9: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.7ms",
+      "actual": "HTTP 200 in 9.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1492,7 +1492,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #9: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 18.1ms",
+      "actual": "HTTP 200 in 10.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1502,7 +1502,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #9: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.6ms",
+      "actual": "HTTP 200 in 35.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1512,7 +1512,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #10: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 44.8ms",
+      "actual": "HTTP 200 in 32.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1522,7 +1522,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #10: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 18.8ms",
+      "actual": "HTTP 200 in 32.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1532,7 +1532,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #10: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.4ms",
+      "actual": "HTTP 200 in 31.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1542,7 +1542,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #10: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 35.0ms",
+      "actual": "HTTP 200 in 31.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1552,7 +1552,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #10: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 42.4ms",
+      "actual": "HTTP 200 in 26.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1562,7 +1562,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #10: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 46.5ms",
+      "actual": "HTTP 200 in 30.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1572,7 +1572,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #11: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 45.9ms",
+      "actual": "HTTP 200 in 18.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1582,7 +1582,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #11: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.9ms",
+      "actual": "HTTP 200 in 32.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1592,7 +1592,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #11: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.9ms",
+      "actual": "HTTP 200 in 44.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1602,7 +1602,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #11: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.7ms",
+      "actual": "HTTP 200 in 30.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1612,7 +1612,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #11: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 46.7ms",
+      "actual": "HTTP 200 in 7.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1622,7 +1622,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #11: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 44.2ms",
+      "actual": "HTTP 200 in 38.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1632,7 +1632,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #12: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 5.6ms",
+      "actual": "HTTP 200 in 33.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1642,7 +1642,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #12: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.0ms",
+      "actual": "HTTP 200 in 12.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1652,7 +1652,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #12: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.2ms",
+      "actual": "HTTP 200 in 35.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1662,7 +1662,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #12: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.4ms",
+      "actual": "HTTP 200 in 44.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1672,7 +1672,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #12: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.7ms",
+      "actual": "HTTP 200 in 30.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1682,7 +1682,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #12: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.3ms",
+      "actual": "HTTP 200 in 31.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1692,7 +1692,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #13: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.9ms",
+      "actual": "HTTP 200 in 18.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1702,7 +1702,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #13: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 17.4ms",
+      "actual": "HTTP 200 in 31.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1712,7 +1712,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #13: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.7ms",
+      "actual": "HTTP 200 in 27.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1722,7 +1722,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #13: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.8ms",
+      "actual": "HTTP 200 in 31.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1732,7 +1732,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #13: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 17.7ms",
+      "actual": "HTTP 200 in 17.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1742,7 +1742,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #13: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.7ms",
+      "actual": "HTTP 200 in 28.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1752,7 +1752,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #14: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.3ms",
+      "actual": "HTTP 200 in 20.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1762,7 +1762,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #14: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.4ms",
+      "actual": "HTTP 200 in 10.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1772,7 +1772,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #14: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.5ms",
+      "actual": "HTTP 200 in 38.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1782,7 +1782,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #14: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 48.2ms",
+      "actual": "HTTP 200 in 10.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1792,7 +1792,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #14: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 44.5ms",
+      "actual": "HTTP 200 in 9.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1802,7 +1802,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #14: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 15.0ms",
+      "actual": "HTTP 200 in 9.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1812,7 +1812,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #15: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.3ms",
+      "actual": "HTTP 200 in 10.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1822,7 +1822,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #15: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.6ms",
+      "actual": "HTTP 200 in 11.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1832,7 +1832,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #15: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 16.7ms",
+      "actual": "HTTP 200 in 34.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1842,7 +1842,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #15: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.6ms",
+      "actual": "HTTP 200 in 46.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1852,7 +1852,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #15: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 16.0ms",
+      "actual": "HTTP 200 in 18.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1862,7 +1862,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #15: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.4ms",
+      "actual": "HTTP 200 in 28.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1872,7 +1872,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #16: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 33.9ms",
+      "actual": "HTTP 200 in 31.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1882,7 +1882,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #16: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 34.5ms",
+      "actual": "HTTP 200 in 32.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1892,7 +1892,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #16: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.0ms",
+      "actual": "HTTP 200 in 31.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1902,7 +1902,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #16: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 8.0ms",
+      "actual": "HTTP 200 in 33.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1912,7 +1912,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #16: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 37.4ms",
+      "actual": "HTTP 200 in 27.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1922,7 +1922,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #16: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 17.7ms",
+      "actual": "HTTP 200 in 35.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1932,7 +1932,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #17: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 28.7ms",
+      "actual": "HTTP 200 in 10.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1942,7 +1942,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #17: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.4ms",
+      "actual": "HTTP 200 in 13.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1952,7 +1952,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #17: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 46.6ms",
+      "actual": "HTTP 200 in 12.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1962,7 +1962,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #17: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 33.4ms",
+      "actual": "HTTP 200 in 34.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1972,7 +1972,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #17: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 28.5ms",
+      "actual": "HTTP 200 in 11.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1982,7 +1982,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #17: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.8ms",
+      "actual": "HTTP 200 in 23.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -1992,7 +1992,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #18: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 28.9ms",
+      "actual": "HTTP 200 in 30.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2002,7 +2002,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #18: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.5ms",
+      "actual": "HTTP 200 in 46.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2012,7 +2012,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #18: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 18.3ms",
+      "actual": "HTTP 200 in 46.4ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2022,7 +2022,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #18: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.7ms",
+      "actual": "HTTP 200 in 28.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2032,7 +2032,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #18: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 42.4ms",
+      "actual": "HTTP 200 in 17.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2042,7 +2042,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #18: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 48.0ms",
+      "actual": "HTTP 200 in 11.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2052,7 +2052,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #19: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.4ms",
+      "actual": "HTTP 200 in 32.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2062,7 +2062,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #19: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 15.1ms",
+      "actual": "HTTP 200 in 34.6ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2072,7 +2072,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #19: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.7ms",
+      "actual": "HTTP 200 in 44.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2082,7 +2082,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #19: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.9ms",
+      "actual": "HTTP 200 in 43.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2092,7 +2092,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #19: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.9ms",
+      "actual": "HTTP 200 in 31.2ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2102,7 +2102,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #19: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.8ms",
+      "actual": "HTTP 200 in 30.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2112,7 +2112,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #20: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.7ms",
+      "actual": "HTTP 200 in 31.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2122,7 +2122,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #20: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 29.8ms",
+      "actual": "HTTP 200 in 22.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2132,7 +2132,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #20: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.4ms",
+      "actual": "HTTP 200 in 41.3ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2142,7 +2142,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #20: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 31.0ms",
+      "actual": "HTTP 200 in 45.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2152,7 +2152,7 @@
       "category": "Latency Baseline",
       "title": "Crop Details GET sample #20: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 15.5ms",
+      "actual": "HTTP 200 in 31.0ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2162,7 +2162,7 @@
       "category": "Latency Baseline",
       "title": "Plant Recommendations POST sample #20: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 15.0ms",
+      "actual": "HTTP 200 in 31.9ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2172,7 +2172,7 @@
       "category": "Latency Baseline",
       "title": "Profile GET sample #21: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 32.2ms",
+      "actual": "HTTP 200 in 31.5ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2182,7 +2182,7 @@
       "category": "Latency Baseline",
       "title": "My Garden GET sample #21: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 18.5ms",
+      "actual": "HTTP 200 in 31.1ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2192,7 +2192,7 @@
       "category": "Latency Baseline",
       "title": "Calendar Events GET sample #21: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 43.5ms",
+      "actual": "HTTP 200 in 31.7ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2202,7 +2202,7 @@
       "category": "Latency Baseline",
       "title": "Recommended Crops GET sample #21: HTTP 200 & < 800ms",
       "expected": "HTTP 200 & < 800ms",
-      "actual": "HTTP 200 in 30.1ms",
+      "actual": "HTTP 200 in 29.8ms",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2210,7 +2210,7 @@
       "id": "PERF-221",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: AddPlantPage-C7kZ7195.js",
+      "title": "JS chunk size OK: AddPlantPage-DWi5-Lx9.js",
       "expected": "<= 500 KB",
       "actual": "4.0 KB",
       "status": "Passed",
@@ -2250,7 +2250,7 @@
       "id": "PERF-225",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: arrow-right-CDRe32Ia.js",
+      "title": "JS chunk size OK: arrow-right-COemx04Y.js",
       "expected": "<= 500 KB",
       "actual": "0.2 KB",
       "status": "Passed",
@@ -2320,7 +2320,7 @@
       "id": "PERF-232",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: calendar-days-DpK9kyX0.js",
+      "title": "JS chunk size OK: calendar-days-DsuEoDF_.js",
       "expected": "<= 500 KB",
       "actual": "0.5 KB",
       "status": "Passed",
@@ -2330,7 +2330,7 @@
       "id": "PERF-233",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: CalendarPage-4jMurKvt.js",
+      "title": "JS chunk size OK: CalendarPage-DCdiCQDl.js",
       "expected": "<= 500 KB",
       "actual": "8.2 KB",
       "status": "Passed",
@@ -2400,7 +2400,7 @@
       "id": "PERF-240",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: ContainerSelectionPage-CRqLdrzr.js",
+      "title": "JS chunk size OK: ContainerSelectionPage-DypyqKyN.js",
       "expected": "<= 500 KB",
       "actual": "4.7 KB",
       "status": "Passed",
@@ -2560,7 +2560,7 @@
       "id": "PERF-256",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: CropDetailPage-Iq3_smD3.js",
+      "title": "JS chunk size OK: CropDetailPage-Dm9nC435.js",
       "expected": "<= 500 KB",
       "actual": "3.4 KB",
       "status": "Passed",
@@ -2590,7 +2590,7 @@
       "id": "PERF-259",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: CropsCatalogPage-BoKnP5V-.js",
+      "title": "JS chunk size OK: CropsCatalogPage-DQKQKRlX.js",
       "expected": "<= 500 KB",
       "actual": "3.5 KB",
       "status": "Passed",
@@ -2620,7 +2620,7 @@
       "id": "PERF-262",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: DashboardPage-Cq7DL26b.js",
+      "title": "JS chunk size OK: DashboardPage-5YCgC63_.js",
       "expected": "<= 500 KB",
       "actual": "21.2 KB",
       "status": "Passed",
@@ -2630,7 +2630,7 @@
       "id": "PERF-263",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: DeleteAccountPage-DjvPZ_Lp.js",
+      "title": "JS chunk size OK: DeleteAccountPage-BlR2qoPm.js",
       "expected": "<= 500 KB",
       "actual": "2.4 KB",
       "status": "Passed",
@@ -2640,7 +2640,7 @@
       "id": "PERF-264",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: DesignSystemPage-iGTslFbT.js",
+      "title": "JS chunk size OK: DesignSystemPage-C5KJkuUj.js",
       "expected": "<= 500 KB",
       "actual": "8.5 KB",
       "status": "Passed",
@@ -2660,7 +2660,7 @@
       "id": "PERF-266",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: DiseaseDetectionPage-B3NyqncQ.js",
+      "title": "JS chunk size OK: DiseaseDetectionPage-CS_hYN7W.js",
       "expected": "<= 500 KB",
       "actual": "12.6 KB",
       "status": "Passed",
@@ -2670,9 +2670,9 @@
       "id": "PERF-267",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: dist-BkLQSxfR.js",
+      "title": "JS chunk size OK: dist-CDwcE7NS.js",
       "expected": "<= 500 KB",
-      "actual": "241.9 KB",
+      "actual": "108.1 KB",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2680,9 +2680,9 @@
       "id": "PERF-268",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: dist-BP9WKIFq.js",
+      "title": "JS chunk size OK: dist-DRNlf7q8.js",
       "expected": "<= 500 KB",
-      "actual": "108.1 KB",
+      "actual": "241.9 KB",
       "status": "Passed",
       "severity": "Medium"
     },
@@ -2690,7 +2690,7 @@
       "id": "PERF-269",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: droplets-DBC3_bLm.js",
+      "title": "JS chunk size OK: droplets-hj__j1YM.js",
       "expected": "<= 500 KB",
       "actual": "0.4 KB",
       "status": "Passed",
@@ -2720,7 +2720,7 @@
       "id": "PERF-272",
       "module": "Bundle",
       "category": "Bundle JS",
-      "title": "JS chunk size OK: ForgotPasswordPage-8Lc5Aj7T.js",
+      "title": "JS chunk size OK: ForgotPasswordPage-C8Ak12op.js",
       "expected": "<= 500 KB",
       "actual": "2.6 KB",
       "status": "Passed",

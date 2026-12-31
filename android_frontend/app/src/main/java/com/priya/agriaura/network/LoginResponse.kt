@@ -2,7 +2,8 @@ package com.priya.agriaura.network
 
 data class LoginResponse(
     val status: String,
-    val user: LoginUser? = null
+    val user: LoginUser? = null,
+    val token: String? = null
 )
 
 data class LoginUser(

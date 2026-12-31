@@ -1,6 +1,7 @@
 <?php
 header("Content-Type: application/json");
 include "db.php";
+include "jwt_helper.php";
 
 $data = json_decode(file_get_contents("php://input"), true);
 
@@ -14,8 +15,9 @@ $planting_date     = trim($data['planting_date'] ?? '');
 $light_requirement = trim($data['light_requirement'] ?? '');
 $care_level        = trim($data['care_level'] ?? '');
 
+$uid = require_auth_user($user_id);
+
 if (
-    !is_numeric($user_id) || (int)$user_id <= 0 ||
     !is_numeric($plant_id) || (int)$plant_id <= 0 ||
     $plant_name === '' ||
     $category === '' ||
@@ -29,7 +31,6 @@ if (
     exit;
 }
 
-$uid = (int)$user_id;
 $pid = (int)$plant_id;
 
 $sql = "INSERT INTO user_garden

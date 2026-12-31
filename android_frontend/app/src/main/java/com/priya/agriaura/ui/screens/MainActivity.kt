@@ -19,6 +19,7 @@ import com.priya.agriaura.SoilRecommendationScreen
 import com.priya.agriaura.theme.terrace.PlantRecommendationScreen
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.priya.agriaura.ui.screens.OtpVerificationScreen
+import com.priya.agriaura.network.RetrofitClient
 import com.priya.agriaura.viewmodel.AuthViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
 
@@ -30,6 +31,7 @@ class MainActivity : ComponentActivity() {
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        RetrofitClient.init(applicationContext)
         setContent {
             AgriAuraTheme {
                 AgriAuraApp()

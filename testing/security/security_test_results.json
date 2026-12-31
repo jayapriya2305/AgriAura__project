@@ -1,16 +1,16 @@
 {
   "suite": "Security Testing",
-  "timestamp": "2026-12-31T17:18:02.676406",
+  "timestamp": "2026-12-31T17:38:26.092165",
   "total": 300,
   "summary": {
-    "Passed": 274,
-    "Failed": 26
+    "Passed": 299,
+    "Failed": 1
   },
   "failed_by_severity": {
-    "Critical": 19,
+    "Critical": 0,
     "High": 0,
-    "Medium": 6,
-    "Low": 1
+    "Medium": 1,
+    "Low": 0
   },
   "results": [
     {
@@ -79,8 +79,8 @@
       "category": "AuthZ / IDOR",
       "title": "add_plant.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -209,8 +209,8 @@
       "category": "AuthZ / IDOR",
       "title": "delete_account.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -279,8 +279,8 @@
       "category": "AuthZ / IDOR",
       "title": "delete_calendar_event.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -349,8 +349,8 @@
       "category": "AuthZ / IDOR",
       "title": "delete_plant.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -359,8 +359,8 @@
       "category": "Error Leakage",
       "title": "forgot_password.php: display_errors disabled",
       "expected": "display_errors=0 or unset",
-      "actual": "display_errors=1 enabled",
-      "status": "Failed",
+      "actual": "Not enabled",
+      "status": "Passed",
       "severity": "Medium"
     },
     {
@@ -369,8 +369,8 @@
       "category": "SQL Injection",
       "title": "forgot_password.php: No raw interpolated mysqli_query",
       "expected": "Use prepared statements",
-      "actual": "Raw $var in mysqli_query",
-      "status": "Failed",
+      "actual": "Safe / prepared statement",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -479,8 +479,8 @@
       "category": "AuthZ / IDOR",
       "title": "get_calendar_events.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -609,8 +609,8 @@
       "category": "AuthZ / IDOR",
       "title": "get_my_garden.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -679,8 +679,8 @@
       "category": "AuthZ / IDOR",
       "title": "get_profile.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
@@ -747,27 +747,27 @@
       "id": "SEC-074",
       "module": "PHP",
       "category": "Error Leakage",
-      "title": "login.php: display_errors disabled",
+      "title": "jwt_helper.php: display_errors disabled",
       "expected": "display_errors=0 or unset",
-      "actual": "display_errors=1 enabled",
-      "status": "Failed",
+      "actual": "Not enabled",
+      "status": "Passed",
       "severity": "Medium"
     },
     {
       "id": "SEC-075",
       "module": "PHP",
       "category": "SQL Injection",
-      "title": "login.php: No raw interpolated mysqli_query",
+      "title": "jwt_helper.php: No raw interpolated mysqli_query",
       "expected": "Use prepared statements",
-      "actual": "Raw $var in mysqli_query",
-      "status": "Failed",
+      "actual": "Safe / prepared statement",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
       "id": "SEC-076",
       "module": "PHP",
       "category": "RCE",
-      "title": "login.php: No dangerous command execution calls",
+      "title": "jwt_helper.php: No dangerous command execution calls",
       "expected": "No eval/shell_exec/system",
       "actual": "Clean",
       "status": "Passed",
@@ -777,7 +777,7 @@
       "id": "SEC-077",
       "module": "PHP",
       "category": "CORS",
-      "title": "login.php: No wildcard CORS header",
+      "title": "jwt_helper.php: No wildcard CORS header",
       "expected": "Restrict allowed origins",
       "actual": "No wildcard CORS",
       "status": "Passed",
@@ -787,7 +787,7 @@
       "id": "SEC-078",
       "module": "PHP",
       "category": "Secrets",
-      "title": "login.php: No hardcoded secrets/passwords",
+      "title": "jwt_helper.php: No hardcoded secrets/passwords",
       "expected": "No hardcoded secrets",
       "actual": "Clean",
       "status": "Passed",
@@ -797,7 +797,7 @@
       "id": "SEC-079",
       "module": "PHP",
       "category": "XSS",
-      "title": "login.php: No raw echoed request input",
+      "title": "jwt_helper.php: No raw echoed request input",
       "expected": "Sanitize / JSON encode",
       "actual": "Clean JSON output",
       "status": "Passed",
@@ -807,7 +807,7 @@
       "id": "SEC-080",
       "module": "PHP",
       "category": "Error Leakage",
-      "title": "mail_config.php: display_errors disabled",
+      "title": "login.php: display_errors disabled",
       "expected": "display_errors=0 or unset",
       "actual": "Not enabled",
       "status": "Passed",
@@ -817,7 +817,7 @@
       "id": "SEC-081",
       "module": "PHP",
       "category": "SQL Injection",
-      "title": "mail_config.php: No raw interpolated mysqli_query",
+      "title": "login.php: No raw interpolated mysqli_query",
       "expected": "Use prepared statements",
       "actual": "Safe / prepared statement",
       "status": "Passed",
@@ -827,7 +827,7 @@
       "id": "SEC-082",
       "module": "PHP",
       "category": "RCE",
-      "title": "mail_config.php: No dangerous command execution calls",
+      "title": "login.php: No dangerous command execution calls",
       "expected": "No eval/shell_exec/system",
       "actual": "Clean",
       "status": "Passed",
@@ -837,7 +837,7 @@
       "id": "SEC-083",
       "module": "PHP",
       "category": "CORS",
-      "title": "mail_config.php: No wildcard CORS header",
+      "title": "login.php: No wildcard CORS header",
       "expected": "Restrict allowed origins",
       "actual": "No wildcard CORS",
       "status": "Passed",
@@ -845,6 +845,66 @@
     },
     {
       "id": "SEC-084",
+      "module": "PHP",
+      "category": "Secrets",
+      "title": "login.php: No hardcoded secrets/passwords",
+      "expected": "No hardcoded secrets",
+      "actual": "Clean",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "SEC-085",
+      "module": "PHP",
+      "category": "XSS",
+      "title": "login.php: No raw echoed request input",
+      "expected": "Sanitize / JSON encode",
+      "actual": "Clean JSON output",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "SEC-086",
+      "module": "PHP",
+      "category": "Error Leakage",
+      "title": "mail_config.php: display_errors disabled",
+      "expected": "display_errors=0 or unset",
+      "actual": "Not enabled",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "SEC-087",
+      "module": "PHP",
+      "category": "SQL Injection",
+      "title": "mail_config.php: No raw interpolated mysqli_query",
+      "expected": "Use prepared statements",
+      "actual": "Safe / prepared statement",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "SEC-088",
+      "module": "PHP",
+      "category": "RCE",
+      "title": "mail_config.php: No dangerous command execution calls",
+      "expected": "No eval/shell_exec/system",
+      "actual": "Clean",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "SEC-089",
+      "module": "PHP",
+      "category": "CORS",
+      "title": "mail_config.php: No wildcard CORS header",
+      "expected": "Restrict allowed origins",
+      "actual": "No wildcard CORS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "SEC-090",
       "module": "PHP",
       "category": "XSS",
       "title": "mail_config.php: No raw echoed request input",
@@ -854,7 +914,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-085",
+      "id": "SEC-091",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "plant_recommendations.php: display_errors disabled",
@@ -864,7 +924,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-086",
+      "id": "SEC-092",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "plant_recommendations.php: No raw interpolated mysqli_query",
@@ -874,7 +934,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-087",
+      "id": "SEC-093",
       "module": "PHP",
       "category": "RCE",
       "title": "plant_recommendations.php: No dangerous command execution calls",
@@ -884,70 +944,10 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-088",
-      "module": "PHP",
-      "category": "CORS",
-      "title": "plant_recommendations.php: No wildcard CORS header",
-      "expected": "Restrict allowed origins",
-      "actual": "Wildcard * header set",
-      "status": "Failed",
-      "severity": "Low"
-    },
-    {
-      "id": "SEC-089",
-      "module": "PHP",
-      "category": "Secrets",
-      "title": "plant_recommendations.php: No hardcoded secrets/passwords",
-      "expected": "No hardcoded secrets",
-      "actual": "Clean",
-      "status": "Passed",
-      "severity": "High"
-    },
-    {
-      "id": "SEC-090",
-      "module": "PHP",
-      "category": "XSS",
-      "title": "plant_recommendations.php: No raw echoed request input",
-      "expected": "Sanitize / JSON encode",
-      "actual": "Clean JSON output",
-      "status": "Passed",
-      "severity": "High"
-    },
-    {
-      "id": "SEC-091",
-      "module": "PHP",
-      "category": "Error Leakage",
-      "title": "register.php: display_errors disabled",
-      "expected": "display_errors=0 or unset",
-      "actual": "display_errors=1 enabled",
-      "status": "Failed",
-      "severity": "Medium"
-    },
-    {
-      "id": "SEC-092",
-      "module": "PHP",
-      "category": "SQL Injection",
-      "title": "register.php: No raw interpolated mysqli_query",
-      "expected": "Use prepared statements",
-      "actual": "Raw $var in mysqli_query",
-      "status": "Failed",
-      "severity": "Critical"
-    },
-    {
-      "id": "SEC-093",
-      "module": "PHP",
-      "category": "RCE",
-      "title": "register.php: No dangerous command execution calls",
-      "expected": "No eval/shell_exec/system",
-      "actual": "Clean",
-      "status": "Passed",
-      "severity": "Critical"
-    },
-    {
       "id": "SEC-094",
       "module": "PHP",
       "category": "CORS",
-      "title": "register.php: No wildcard CORS header",
+      "title": "plant_recommendations.php: No wildcard CORS header",
       "expected": "Restrict allowed origins",
       "actual": "No wildcard CORS",
       "status": "Passed",
@@ -957,7 +957,7 @@
       "id": "SEC-095",
       "module": "PHP",
       "category": "Secrets",
-      "title": "register.php: No hardcoded secrets/passwords",
+      "title": "plant_recommendations.php: No hardcoded secrets/passwords",
       "expected": "No hardcoded secrets",
       "actual": "Clean",
       "status": "Passed",
@@ -967,7 +967,7 @@
       "id": "SEC-096",
       "module": "PHP",
       "category": "XSS",
-      "title": "register.php: No raw echoed request input",
+      "title": "plant_recommendations.php: No raw echoed request input",
       "expected": "Sanitize / JSON encode",
       "actual": "Clean JSON output",
       "status": "Passed",
@@ -977,7 +977,7 @@
       "id": "SEC-097",
       "module": "PHP",
       "category": "Error Leakage",
-      "title": "reset_password.php: display_errors disabled",
+      "title": "register.php: display_errors disabled",
       "expected": "display_errors=0 or unset",
       "actual": "Not enabled",
       "status": "Passed",
@@ -987,7 +987,7 @@
       "id": "SEC-098",
       "module": "PHP",
       "category": "SQL Injection",
-      "title": "reset_password.php: No raw interpolated mysqli_query",
+      "title": "register.php: No raw interpolated mysqli_query",
       "expected": "Use prepared statements",
       "actual": "Safe / prepared statement",
       "status": "Passed",
@@ -997,7 +997,7 @@
       "id": "SEC-099",
       "module": "PHP",
       "category": "RCE",
-      "title": "reset_password.php: No dangerous command execution calls",
+      "title": "register.php: No dangerous command execution calls",
       "expected": "No eval/shell_exec/system",
       "actual": "Clean",
       "status": "Passed",
@@ -1007,7 +1007,7 @@
       "id": "SEC-100",
       "module": "PHP",
       "category": "CORS",
-      "title": "reset_password.php: No wildcard CORS header",
+      "title": "register.php: No wildcard CORS header",
       "expected": "Restrict allowed origins",
       "actual": "No wildcard CORS",
       "status": "Passed",
@@ -1017,7 +1017,7 @@
       "id": "SEC-101",
       "module": "PHP",
       "category": "Secrets",
-      "title": "reset_password.php: No hardcoded secrets/passwords",
+      "title": "register.php: No hardcoded secrets/passwords",
       "expected": "No hardcoded secrets",
       "actual": "Clean",
       "status": "Passed",
@@ -1027,7 +1027,7 @@
       "id": "SEC-102",
       "module": "PHP",
       "category": "XSS",
-      "title": "reset_password.php: No raw echoed request input",
+      "title": "register.php: No raw echoed request input",
       "expected": "Sanitize / JSON encode",
       "actual": "Clean JSON output",
       "status": "Passed",
@@ -1037,7 +1037,7 @@
       "id": "SEC-103",
       "module": "PHP",
       "category": "Error Leakage",
-      "title": "save_calendar_event.php: display_errors disabled",
+      "title": "reset_password.php: display_errors disabled",
       "expected": "display_errors=0 or unset",
       "actual": "Not enabled",
       "status": "Passed",
@@ -1047,7 +1047,7 @@
       "id": "SEC-104",
       "module": "PHP",
       "category": "SQL Injection",
-      "title": "save_calendar_event.php: No raw interpolated mysqli_query",
+      "title": "reset_password.php: No raw interpolated mysqli_query",
       "expected": "Use prepared statements",
       "actual": "Safe / prepared statement",
       "status": "Passed",
@@ -1057,7 +1057,7 @@
       "id": "SEC-105",
       "module": "PHP",
       "category": "RCE",
-      "title": "save_calendar_event.php: No dangerous command execution calls",
+      "title": "reset_password.php: No dangerous command execution calls",
       "expected": "No eval/shell_exec/system",
       "actual": "Clean",
       "status": "Passed",
@@ -1067,7 +1067,7 @@
       "id": "SEC-106",
       "module": "PHP",
       "category": "CORS",
-      "title": "save_calendar_event.php: No wildcard CORS header",
+      "title": "reset_password.php: No wildcard CORS header",
       "expected": "Restrict allowed origins",
       "actual": "No wildcard CORS",
       "status": "Passed",
@@ -1077,7 +1077,7 @@
       "id": "SEC-107",
       "module": "PHP",
       "category": "Secrets",
-      "title": "save_calendar_event.php: No hardcoded secrets/passwords",
+      "title": "reset_password.php: No hardcoded secrets/passwords",
       "expected": "No hardcoded secrets",
       "actual": "Clean",
       "status": "Passed",
@@ -1087,7 +1087,7 @@
       "id": "SEC-108",
       "module": "PHP",
       "category": "XSS",
-      "title": "save_calendar_event.php: No raw echoed request input",
+      "title": "reset_password.php: No raw echoed request input",
       "expected": "Sanitize / JSON encode",
       "actual": "Clean JSON output",
       "status": "Passed",
@@ -1095,16 +1095,76 @@
     },
     {
       "id": "SEC-109",
+      "module": "PHP",
+      "category": "Error Leakage",
+      "title": "save_calendar_event.php: display_errors disabled",
+      "expected": "display_errors=0 or unset",
+      "actual": "Not enabled",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "SEC-110",
+      "module": "PHP",
+      "category": "SQL Injection",
+      "title": "save_calendar_event.php: No raw interpolated mysqli_query",
+      "expected": "Use prepared statements",
+      "actual": "Safe / prepared statement",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "SEC-111",
+      "module": "PHP",
+      "category": "RCE",
+      "title": "save_calendar_event.php: No dangerous command execution calls",
+      "expected": "No eval/shell_exec/system",
+      "actual": "Clean",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "SEC-112",
+      "module": "PHP",
+      "category": "CORS",
+      "title": "save_calendar_event.php: No wildcard CORS header",
+      "expected": "Restrict allowed origins",
+      "actual": "No wildcard CORS",
+      "status": "Passed",
+      "severity": "Low"
+    },
+    {
+      "id": "SEC-113",
+      "module": "PHP",
+      "category": "Secrets",
+      "title": "save_calendar_event.php: No hardcoded secrets/passwords",
+      "expected": "No hardcoded secrets",
+      "actual": "Clean",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "SEC-114",
+      "module": "PHP",
+      "category": "XSS",
+      "title": "save_calendar_event.php: No raw echoed request input",
+      "expected": "Sanitize / JSON encode",
+      "actual": "Clean JSON output",
+      "status": "Passed",
+      "severity": "High"
+    },
+    {
+      "id": "SEC-115",
       "module": "AuthZ",
       "category": "AuthZ / IDOR",
       "title": "save_calendar_event.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-110",
+      "id": "SEC-116",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "save_containers.php: display_errors disabled",
@@ -1114,7 +1174,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-111",
+      "id": "SEC-117",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "save_containers.php: No raw interpolated mysqli_query",
@@ -1124,7 +1184,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-112",
+      "id": "SEC-118",
       "module": "PHP",
       "category": "RCE",
       "title": "save_containers.php: No dangerous command execution calls",
@@ -1134,7 +1194,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-113",
+      "id": "SEC-119",
       "module": "PHP",
       "category": "CORS",
       "title": "save_containers.php: No wildcard CORS header",
@@ -1144,7 +1204,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-114",
+      "id": "SEC-120",
       "module": "PHP",
       "category": "Secrets",
       "title": "save_containers.php: No hardcoded secrets/passwords",
@@ -1154,7 +1214,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-115",
+      "id": "SEC-121",
       "module": "PHP",
       "category": "XSS",
       "title": "save_containers.php: No raw echoed request input",
@@ -1164,17 +1224,17 @@
       "severity": "High"
     },
     {
-      "id": "SEC-116",
+      "id": "SEC-122",
       "module": "AuthZ",
       "category": "AuthZ / IDOR",
       "title": "save_containers.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-117",
+      "id": "SEC-123",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "save_garden_space.php: display_errors disabled",
@@ -1184,7 +1244,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-118",
+      "id": "SEC-124",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "save_garden_space.php: No raw interpolated mysqli_query",
@@ -1194,7 +1254,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-119",
+      "id": "SEC-125",
       "module": "PHP",
       "category": "RCE",
       "title": "save_garden_space.php: No dangerous command execution calls",
@@ -1204,7 +1264,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-120",
+      "id": "SEC-126",
       "module": "PHP",
       "category": "CORS",
       "title": "save_garden_space.php: No wildcard CORS header",
@@ -1214,7 +1274,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-121",
+      "id": "SEC-127",
       "module": "PHP",
       "category": "Secrets",
       "title": "save_garden_space.php: No hardcoded secrets/passwords",
@@ -1224,7 +1284,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-122",
+      "id": "SEC-128",
       "module": "PHP",
       "category": "XSS",
       "title": "save_garden_space.php: No raw echoed request input",
@@ -1234,17 +1294,17 @@
       "severity": "High"
     },
     {
-      "id": "SEC-123",
+      "id": "SEC-129",
       "module": "AuthZ",
       "category": "AuthZ / IDOR",
       "title": "save_garden_space.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-124",
+      "id": "SEC-130",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "save_grow_preferences.php: display_errors disabled",
@@ -1254,7 +1314,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-125",
+      "id": "SEC-131",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "save_grow_preferences.php: No raw interpolated mysqli_query",
@@ -1264,7 +1324,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-126",
+      "id": "SEC-132",
       "module": "PHP",
       "category": "RCE",
       "title": "save_grow_preferences.php: No dangerous command execution calls",
@@ -1274,7 +1334,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-127",
+      "id": "SEC-133",
       "module": "PHP",
       "category": "CORS",
       "title": "save_grow_preferences.php: No wildcard CORS header",
@@ -1284,7 +1344,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-128",
+      "id": "SEC-134",
       "module": "PHP",
       "category": "Secrets",
       "title": "save_grow_preferences.php: No hardcoded secrets/passwords",
@@ -1294,7 +1354,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-129",
+      "id": "SEC-135",
       "module": "PHP",
       "category": "XSS",
       "title": "save_grow_preferences.php: No raw echoed request input",
@@ -1304,17 +1364,17 @@
       "severity": "High"
     },
     {
-      "id": "SEC-130",
+      "id": "SEC-136",
       "module": "AuthZ",
       "category": "AuthZ / IDOR",
       "title": "save_grow_preferences.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-131",
+      "id": "SEC-137",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "save_plan_space.php: display_errors disabled",
@@ -1324,7 +1384,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-132",
+      "id": "SEC-138",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "save_plan_space.php: No raw interpolated mysqli_query",
@@ -1334,7 +1394,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-133",
+      "id": "SEC-139",
       "module": "PHP",
       "category": "RCE",
       "title": "save_plan_space.php: No dangerous command execution calls",
@@ -1344,7 +1404,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-134",
+      "id": "SEC-140",
       "module": "PHP",
       "category": "CORS",
       "title": "save_plan_space.php: No wildcard CORS header",
@@ -1354,7 +1414,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-135",
+      "id": "SEC-141",
       "module": "PHP",
       "category": "Secrets",
       "title": "save_plan_space.php: No hardcoded secrets/passwords",
@@ -1364,7 +1424,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-136",
+      "id": "SEC-142",
       "module": "PHP",
       "category": "XSS",
       "title": "save_plan_space.php: No raw echoed request input",
@@ -1374,17 +1434,17 @@
       "severity": "High"
     },
     {
-      "id": "SEC-137",
+      "id": "SEC-143",
       "module": "AuthZ",
       "category": "AuthZ / IDOR",
       "title": "save_plan_space.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-138",
+      "id": "SEC-144",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "send_otp.php: display_errors disabled",
@@ -1394,7 +1454,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-139",
+      "id": "SEC-145",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "send_otp.php: No raw interpolated mysqli_query",
@@ -1404,7 +1464,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-140",
+      "id": "SEC-146",
       "module": "PHP",
       "category": "RCE",
       "title": "send_otp.php: No dangerous command execution calls",
@@ -1414,7 +1474,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-141",
+      "id": "SEC-147",
       "module": "PHP",
       "category": "CORS",
       "title": "send_otp.php: No wildcard CORS header",
@@ -1424,7 +1484,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-142",
+      "id": "SEC-148",
       "module": "PHP",
       "category": "Secrets",
       "title": "send_otp.php: No hardcoded secrets/passwords",
@@ -1434,7 +1494,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-143",
+      "id": "SEC-149",
       "module": "PHP",
       "category": "XSS",
       "title": "send_otp.php: No raw echoed request input",
@@ -1444,7 +1504,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-144",
+      "id": "SEC-150",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "update_profile.php: display_errors disabled",
@@ -1454,7 +1514,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-145",
+      "id": "SEC-151",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "update_profile.php: No raw interpolated mysqli_query",
@@ -1464,7 +1524,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-146",
+      "id": "SEC-152",
       "module": "PHP",
       "category": "RCE",
       "title": "update_profile.php: No dangerous command execution calls",
@@ -1474,7 +1534,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-147",
+      "id": "SEC-153",
       "module": "PHP",
       "category": "CORS",
       "title": "update_profile.php: No wildcard CORS header",
@@ -1484,7 +1544,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-148",
+      "id": "SEC-154",
       "module": "PHP",
       "category": "Secrets",
       "title": "update_profile.php: No hardcoded secrets/passwords",
@@ -1494,7 +1554,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-149",
+      "id": "SEC-155",
       "module": "PHP",
       "category": "XSS",
       "title": "update_profile.php: No raw echoed request input",
@@ -1504,17 +1564,17 @@
       "severity": "High"
     },
     {
-      "id": "SEC-150",
+      "id": "SEC-156",
       "module": "AuthZ",
       "category": "AuthZ / IDOR",
       "title": "update_profile.php: Token/session auth guard present",
       "expected": "Verify JWT or server session",
-      "actual": "Trusts client user_id without JWT/session",
-      "status": "Failed",
+      "actual": "JWT require_auth_user() guard present",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-151",
+      "id": "SEC-157",
       "module": "PHP",
       "category": "Error Leakage",
       "title": "verify_otp.php: display_errors disabled",
@@ -1524,7 +1584,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-152",
+      "id": "SEC-158",
       "module": "PHP",
       "category": "SQL Injection",
       "title": "verify_otp.php: No raw interpolated mysqli_query",
@@ -1534,7 +1594,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-153",
+      "id": "SEC-159",
       "module": "PHP",
       "category": "RCE",
       "title": "verify_otp.php: No dangerous command execution calls",
@@ -1544,7 +1604,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-154",
+      "id": "SEC-160",
       "module": "PHP",
       "category": "CORS",
       "title": "verify_otp.php: No wildcard CORS header",
@@ -1554,7 +1614,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-155",
+      "id": "SEC-161",
       "module": "PHP",
       "category": "Secrets",
       "title": "verify_otp.php: No hardcoded secrets/passwords",
@@ -1564,7 +1624,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-156",
+      "id": "SEC-162",
       "module": "PHP",
       "category": "XSS",
       "title": "verify_otp.php: No raw echoed request input",
@@ -1574,7 +1634,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-157",
+      "id": "SEC-163",
       "module": "Live Probe",
       "category": "SQLi Live",
       "title": "get_crop_details.php resists SQLi: ' OR '1'='1",
@@ -1584,7 +1644,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-158",
+      "id": "SEC-164",
       "module": "Live Probe",
       "category": "SQLi Live",
       "title": "get_crop_details.php resists SQLi: 1; DROP TABLE users; --",
@@ -1594,7 +1654,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-159",
+      "id": "SEC-165",
       "module": "Live Probe",
       "category": "SQLi Live",
       "title": "get_crop_details.php resists SQLi: Tomato' UNION SELECT 1,2",
@@ -1604,37 +1664,47 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-160",
+      "id": "SEC-166",
       "module": "AuthZ",
       "category": "IDOR Live",
       "title": "Unauthenticated /get_profile.php?user_id=16 rejected with 401/403",
       "expected": "HTTP 401/403 Unauthorized",
-      "actual": "HTTP 200 (no auth guard implemented yet)",
-      "status": "Failed",
+      "actual": "HTTP 401",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-161",
+      "id": "SEC-167",
       "module": "AuthZ",
       "category": "IDOR Live",
       "title": "Unauthenticated /get_my_garden.php?user_id=16 rejected with 401/403",
       "expected": "HTTP 401/403 Unauthorized",
-      "actual": "HTTP 200 (no auth guard implemented yet)",
-      "status": "Failed",
+      "actual": "HTTP 401",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-162",
+      "id": "SEC-168",
       "module": "AuthZ",
       "category": "IDOR Live",
       "title": "Unauthenticated /get_calendar_events.php?user_id=16 rejected with 401/403",
       "expected": "HTTP 401/403 Unauthorized",
-      "actual": "HTTP 200 (no auth guard implemented yet)",
-      "status": "Failed",
+      "actual": "HTTP 401",
+      "status": "Passed",
       "severity": "Critical"
     },
     {
-      "id": "SEC-163",
+      "id": "SEC-169",
+      "module": "AuthZ",
+      "category": "IDOR Live",
+      "title": "Cross-user profile read blocked with 403 Forbidden",
+      "expected": "HTTP 403 Forbidden",
+      "actual": "HTTP 403",
+      "status": "Passed",
+      "severity": "Critical"
+    },
+    {
+      "id": "SEC-170",
       "module": "Secrets",
       "category": "Secrets",
       "title": "agriaura_api .gitignore excludes mail_config.php",
@@ -1644,7 +1714,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-164",
+      "id": "SEC-171",
       "module": "Live Probe",
       "category": "Path Traversal",
       "title": "get_crop_details.php safe on ../../db.php",
@@ -1654,7 +1724,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-165",
+      "id": "SEC-172",
       "module": "Live Probe",
       "category": "Path Traversal",
       "title": "get_crop_details.php safe on ../../../windows/win.ini",
@@ -1664,7 +1734,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-166",
+      "id": "SEC-173",
       "module": "Crypto",
       "category": "Crypto",
       "title": "register.php hashes passwords with password_hash",
@@ -1674,7 +1744,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-167",
+      "id": "SEC-174",
       "module": "Crypto",
       "category": "Crypto",
       "title": "login.php verifies passwords with password_verify",
@@ -1684,7 +1754,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-168",
+      "id": "SEC-175",
       "module": "Crypto",
       "category": "Crypto",
       "title": "send_otp.php hashes OTPs with password_hash",
@@ -1694,7 +1764,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-169",
+      "id": "SEC-176",
       "module": "Crypto",
       "category": "Crypto",
       "title": "verify_otp.php verifies OTPs with password_verify",
@@ -1704,27 +1774,27 @@
       "severity": "High"
     },
     {
-      "id": "SEC-170",
+      "id": "SEC-177",
       "module": "Android",
       "category": "Android",
       "title": "usesCleartextTraffic is false (or scoped NSC)",
       "expected": "usesCleartextTraffic=false + NSC",
-      "actual": "usesCleartextTraffic=\"true\" without NSC",
-      "status": "Failed",
+      "actual": "Safe",
+      "status": "Passed",
       "severity": "Medium"
     },
     {
-      "id": "SEC-171",
+      "id": "SEC-178",
       "module": "Android",
       "category": "Android",
       "title": "allowBackup is false",
       "expected": "allowBackup=false",
-      "actual": "allowBackup=\"true\"",
-      "status": "Failed",
+      "actual": "false",
+      "status": "Passed",
       "severity": "Medium"
     },
     {
-      "id": "SEC-172",
+      "id": "SEC-179",
       "module": "PlayStore",
       "category": "Android",
       "title": "No MANAGE_EXTERNAL_STORAGE permission",
@@ -1734,7 +1804,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-173",
+      "id": "SEC-180",
       "module": "PlayStore",
       "category": "Android",
       "title": "Uses EncryptedSharedPreferences for session prefs",
@@ -1744,7 +1814,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-174",
+      "id": "SEC-181",
       "module": "Web",
       "category": "npm audit",
       "title": "Web dependencies: 0 critical vulnerabilities",
@@ -1754,7 +1824,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-175",
+      "id": "SEC-182",
       "module": "Web",
       "category": "npm audit",
       "title": "Web dependencies: 0 high vulnerabilities",
@@ -1764,7 +1834,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-176",
+      "id": "SEC-183",
       "module": "Web",
       "category": "npm audit",
       "title": "Web dependencies: 0 moderate vulnerabilities",
@@ -1774,7 +1844,7 @@
       "severity": "Medium"
     },
     {
-      "id": "SEC-177",
+      "id": "SEC-184",
       "module": "Web",
       "category": "npm audit",
       "title": "Web dependencies: 0 low vulnerabilities",
@@ -1784,7 +1854,7 @@
       "severity": "Low"
     },
     {
-      "id": "SEC-178",
+      "id": "SEC-185",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/App.tsx: No innerHTML / outerHTML sink",
@@ -1794,7 +1864,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-179",
+      "id": "SEC-186",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/App.tsx: No eval() / new Function()",
@@ -1804,7 +1874,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-180",
+      "id": "SEC-187",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/App.tsx: No exposed SMTP/DB credentials",
@@ -1814,7 +1884,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-181",
+      "id": "SEC-188",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/PageHeader.tsx: No innerHTML / outerHTML sink",
@@ -1824,7 +1894,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-182",
+      "id": "SEC-189",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/PageHeader.tsx: No eval() / new Function()",
@@ -1834,7 +1904,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-183",
+      "id": "SEC-190",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/PageHeader.tsx: No exposed SMTP/DB credentials",
@@ -1844,7 +1914,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-184",
+      "id": "SEC-191",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/PlannerStepper.tsx: No innerHTML / outerHTML sink",
@@ -1854,7 +1924,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-185",
+      "id": "SEC-192",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/PlannerStepper.tsx: No eval() / new Function()",
@@ -1864,7 +1934,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-186",
+      "id": "SEC-193",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/PlannerStepper.tsx: No exposed SMTP/DB credentials",
@@ -1874,7 +1944,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-187",
+      "id": "SEC-194",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Badge.tsx: No innerHTML / outerHTML sink",
@@ -1884,7 +1954,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-188",
+      "id": "SEC-195",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Badge.tsx: No eval() / new Function()",
@@ -1894,7 +1964,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-189",
+      "id": "SEC-196",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Badge.tsx: No exposed SMTP/DB credentials",
@@ -1904,7 +1974,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-190",
+      "id": "SEC-197",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Button.tsx: No innerHTML / outerHTML sink",
@@ -1914,7 +1984,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-191",
+      "id": "SEC-198",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Button.tsx: No eval() / new Function()",
@@ -1924,7 +1994,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-192",
+      "id": "SEC-199",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Button.tsx: No exposed SMTP/DB credentials",
@@ -1934,7 +2004,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-193",
+      "id": "SEC-200",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Card.tsx: No innerHTML / outerHTML sink",
@@ -1944,7 +2014,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-194",
+      "id": "SEC-201",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Card.tsx: No eval() / new Function()",
@@ -1954,7 +2024,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-195",
+      "id": "SEC-202",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Card.tsx: No exposed SMTP/DB credentials",
@@ -1964,7 +2034,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-196",
+      "id": "SEC-203",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/DataTable.tsx: No innerHTML / outerHTML sink",
@@ -1974,7 +2044,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-197",
+      "id": "SEC-204",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/DataTable.tsx: No eval() / new Function()",
@@ -1984,7 +2054,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-198",
+      "id": "SEC-205",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/DataTable.tsx: No exposed SMTP/DB credentials",
@@ -1994,7 +2064,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-199",
+      "id": "SEC-206",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Dialog.tsx: No innerHTML / outerHTML sink",
@@ -2004,7 +2074,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-200",
+      "id": "SEC-207",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Dialog.tsx: No eval() / new Function()",
@@ -2014,7 +2084,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-201",
+      "id": "SEC-208",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Dialog.tsx: No exposed SMTP/DB credentials",
@@ -2024,7 +2094,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-202",
+      "id": "SEC-209",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/EmptyState.tsx: No innerHTML / outerHTML sink",
@@ -2034,7 +2104,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-203",
+      "id": "SEC-210",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/EmptyState.tsx: No eval() / new Function()",
@@ -2044,7 +2114,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-204",
+      "id": "SEC-211",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/EmptyState.tsx: No exposed SMTP/DB credentials",
@@ -2054,7 +2124,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-205",
+      "id": "SEC-212",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/index.ts: No innerHTML / outerHTML sink",
@@ -2064,7 +2134,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-206",
+      "id": "SEC-213",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/index.ts: No eval() / new Function()",
@@ -2074,7 +2144,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-207",
+      "id": "SEC-214",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/index.ts: No exposed SMTP/DB credentials",
@@ -2084,7 +2154,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-208",
+      "id": "SEC-215",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Input.tsx: No innerHTML / outerHTML sink",
@@ -2094,7 +2164,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-209",
+      "id": "SEC-216",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Input.tsx: No eval() / new Function()",
@@ -2104,7 +2174,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-210",
+      "id": "SEC-217",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Input.tsx: No exposed SMTP/DB credentials",
@@ -2114,7 +2184,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-211",
+      "id": "SEC-218",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Select.tsx: No innerHTML / outerHTML sink",
@@ -2124,7 +2194,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-212",
+      "id": "SEC-219",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Select.tsx: No eval() / new Function()",
@@ -2134,7 +2204,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-213",
+      "id": "SEC-220",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Select.tsx: No exposed SMTP/DB credentials",
@@ -2144,7 +2214,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-214",
+      "id": "SEC-221",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Skeleton.tsx: No innerHTML / outerHTML sink",
@@ -2154,7 +2224,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-215",
+      "id": "SEC-222",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Skeleton.tsx: No eval() / new Function()",
@@ -2164,7 +2234,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-216",
+      "id": "SEC-223",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/components/ui/Skeleton.tsx: No exposed SMTP/DB credentials",
@@ -2174,7 +2244,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-217",
+      "id": "SEC-224",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useAuth.ts: No innerHTML / outerHTML sink",
@@ -2184,7 +2254,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-218",
+      "id": "SEC-225",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useAuth.ts: No eval() / new Function()",
@@ -2194,7 +2264,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-219",
+      "id": "SEC-226",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useAuth.ts: No exposed SMTP/DB credentials",
@@ -2204,7 +2274,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-220",
+      "id": "SEC-227",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useDebounce.ts: No innerHTML / outerHTML sink",
@@ -2214,7 +2284,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-221",
+      "id": "SEC-228",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useDebounce.ts: No eval() / new Function()",
@@ -2224,7 +2294,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-222",
+      "id": "SEC-229",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useDebounce.ts: No exposed SMTP/DB credentials",
@@ -2234,7 +2304,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-223",
+      "id": "SEC-230",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useToast.ts: No innerHTML / outerHTML sink",
@@ -2244,7 +2314,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-224",
+      "id": "SEC-231",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useToast.ts: No eval() / new Function()",
@@ -2254,7 +2324,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-225",
+      "id": "SEC-232",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/hooks/useToast.ts: No exposed SMTP/DB credentials",
@@ -2264,7 +2334,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-226",
+      "id": "SEC-233",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/layouts/AppShell.tsx: No innerHTML / outerHTML sink",
@@ -2274,7 +2344,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-227",
+      "id": "SEC-234",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/layouts/AppShell.tsx: No eval() / new Function()",
@@ -2284,7 +2354,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-228",
+      "id": "SEC-235",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/layouts/AppShell.tsx: No exposed SMTP/DB credentials",
@@ -2294,7 +2364,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-229",
+      "id": "SEC-236",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/layouts/AuthLayout.tsx: No innerHTML / outerHTML sink",
@@ -2304,7 +2374,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-230",
+      "id": "SEC-237",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/layouts/AuthLayout.tsx: No eval() / new Function()",
@@ -2314,7 +2384,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-231",
+      "id": "SEC-238",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/layouts/AuthLayout.tsx: No exposed SMTP/DB credentials",
@@ -2324,7 +2394,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-232",
+      "id": "SEC-239",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/main.tsx: No innerHTML / outerHTML sink",
@@ -2334,7 +2404,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-233",
+      "id": "SEC-240",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/main.tsx: No eval() / new Function()",
@@ -2344,7 +2414,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-234",
+      "id": "SEC-241",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/main.tsx: No exposed SMTP/DB credentials",
@@ -2354,7 +2424,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-235",
+      "id": "SEC-242",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/ForgotPasswordPage.tsx: No innerHTML / outerHTML sink",
@@ -2364,7 +2434,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-236",
+      "id": "SEC-243",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/ForgotPasswordPage.tsx: No eval() / new Function()",
@@ -2374,7 +2444,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-237",
+      "id": "SEC-244",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/ForgotPasswordPage.tsx: No exposed SMTP/DB credentials",
@@ -2384,7 +2454,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-238",
+      "id": "SEC-245",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/LoginPage.tsx: No innerHTML / outerHTML sink",
@@ -2394,7 +2464,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-239",
+      "id": "SEC-246",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/LoginPage.tsx: No eval() / new Function()",
@@ -2404,7 +2474,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-240",
+      "id": "SEC-247",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/LoginPage.tsx: No exposed SMTP/DB credentials",
@@ -2414,7 +2484,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-241",
+      "id": "SEC-248",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/OtpVerificationPage.tsx: No innerHTML / outerHTML sink",
@@ -2424,7 +2494,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-242",
+      "id": "SEC-249",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/OtpVerificationPage.tsx: No eval() / new Function()",
@@ -2434,7 +2504,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-243",
+      "id": "SEC-250",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/OtpVerificationPage.tsx: No exposed SMTP/DB credentials",
@@ -2444,7 +2514,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-244",
+      "id": "SEC-251",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/PasswordUpdatedPage.tsx: No innerHTML / outerHTML sink",
@@ -2454,7 +2524,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-245",
+      "id": "SEC-252",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/PasswordUpdatedPage.tsx: No eval() / new Function()",
@@ -2464,7 +2534,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-246",
+      "id": "SEC-253",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/PasswordUpdatedPage.tsx: No exposed SMTP/DB credentials",
@@ -2474,7 +2544,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-247",
+      "id": "SEC-254",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/RegisterPage.tsx: No innerHTML / outerHTML sink",
@@ -2484,7 +2554,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-248",
+      "id": "SEC-255",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/RegisterPage.tsx: No eval() / new Function()",
@@ -2494,7 +2564,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-249",
+      "id": "SEC-256",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/RegisterPage.tsx: No exposed SMTP/DB credentials",
@@ -2504,7 +2574,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-250",
+      "id": "SEC-257",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/ResetPasswordPage.tsx: No innerHTML / outerHTML sink",
@@ -2514,7 +2584,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-251",
+      "id": "SEC-258",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/ResetPasswordPage.tsx: No eval() / new Function()",
@@ -2524,7 +2594,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-252",
+      "id": "SEC-259",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/auth/ResetPasswordPage.tsx: No exposed SMTP/DB credentials",
@@ -2534,7 +2604,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-253",
+      "id": "SEC-260",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/CalendarPage.tsx: No innerHTML / outerHTML sink",
@@ -2544,7 +2614,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-254",
+      "id": "SEC-261",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/CalendarPage.tsx: No eval() / new Function()",
@@ -2554,7 +2624,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-255",
+      "id": "SEC-262",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/CalendarPage.tsx: No exposed SMTP/DB credentials",
@@ -2564,7 +2634,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-256",
+      "id": "SEC-263",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/crops/CropDetailPage.tsx: No innerHTML / outerHTML sink",
@@ -2574,7 +2644,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-257",
+      "id": "SEC-264",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/crops/CropDetailPage.tsx: No eval() / new Function()",
@@ -2584,7 +2654,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-258",
+      "id": "SEC-265",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/crops/CropDetailPage.tsx: No exposed SMTP/DB credentials",
@@ -2594,7 +2664,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-259",
+      "id": "SEC-266",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/crops/CropsCatalogPage.tsx: No innerHTML / outerHTML sink",
@@ -2604,7 +2674,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-260",
+      "id": "SEC-267",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/crops/CropsCatalogPage.tsx: No eval() / new Function()",
@@ -2614,7 +2684,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-261",
+      "id": "SEC-268",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/crops/CropsCatalogPage.tsx: No exposed SMTP/DB credentials",
@@ -2624,7 +2694,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-262",
+      "id": "SEC-269",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DashboardPage.tsx: No innerHTML / outerHTML sink",
@@ -2634,7 +2704,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-263",
+      "id": "SEC-270",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DashboardPage.tsx: No eval() / new Function()",
@@ -2644,7 +2714,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-264",
+      "id": "SEC-271",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DashboardPage.tsx: No exposed SMTP/DB credentials",
@@ -2654,7 +2724,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-265",
+      "id": "SEC-272",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DeleteAccountPage.tsx: No innerHTML / outerHTML sink",
@@ -2664,7 +2734,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-266",
+      "id": "SEC-273",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DeleteAccountPage.tsx: No eval() / new Function()",
@@ -2674,7 +2744,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-267",
+      "id": "SEC-274",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DeleteAccountPage.tsx: No exposed SMTP/DB credentials",
@@ -2684,7 +2754,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-268",
+      "id": "SEC-275",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DesignSystemPage.tsx: No innerHTML / outerHTML sink",
@@ -2694,7 +2764,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-269",
+      "id": "SEC-276",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DesignSystemPage.tsx: No eval() / new Function()",
@@ -2704,7 +2774,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-270",
+      "id": "SEC-277",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DesignSystemPage.tsx: No exposed SMTP/DB credentials",
@@ -2714,7 +2784,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-271",
+      "id": "SEC-278",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DiseaseDetectionPage.tsx: No innerHTML / outerHTML sink",
@@ -2724,7 +2794,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-272",
+      "id": "SEC-279",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DiseaseDetectionPage.tsx: No eval() / new Function()",
@@ -2734,7 +2804,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-273",
+      "id": "SEC-280",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/DiseaseDetectionPage.tsx: No exposed SMTP/DB credentials",
@@ -2744,7 +2814,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-274",
+      "id": "SEC-281",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/AddPlantPage.tsx: No innerHTML / outerHTML sink",
@@ -2754,7 +2824,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-275",
+      "id": "SEC-282",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/AddPlantPage.tsx: No eval() / new Function()",
@@ -2764,7 +2834,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-276",
+      "id": "SEC-283",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/AddPlantPage.tsx: No exposed SMTP/DB credentials",
@@ -2774,7 +2844,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-277",
+      "id": "SEC-284",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/ContainerSelectionPage.tsx: No innerHTML / outerHTML sink",
@@ -2784,7 +2854,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-278",
+      "id": "SEC-285",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/ContainerSelectionPage.tsx: No eval() / new Function()",
@@ -2794,7 +2864,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-279",
+      "id": "SEC-286",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/ContainerSelectionPage.tsx: No exposed SMTP/DB credentials",
@@ -2804,7 +2874,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-280",
+      "id": "SEC-287",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/MyGardenPage.tsx: No innerHTML / outerHTML sink",
@@ -2814,7 +2884,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-281",
+      "id": "SEC-288",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/MyGardenPage.tsx: No eval() / new Function()",
@@ -2824,7 +2894,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-282",
+      "id": "SEC-289",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/MyGardenPage.tsx: No exposed SMTP/DB credentials",
@@ -2834,7 +2904,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-283",
+      "id": "SEC-290",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/PlanSpacePage.tsx: No innerHTML / outerHTML sink",
@@ -2844,7 +2914,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-284",
+      "id": "SEC-291",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/PlanSpacePage.tsx: No eval() / new Function()",
@@ -2854,7 +2924,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-285",
+      "id": "SEC-292",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/PlanSpacePage.tsx: No exposed SMTP/DB credentials",
@@ -2864,7 +2934,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-286",
+      "id": "SEC-293",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/PlantRecommendationsPage.tsx: No innerHTML / outerHTML sink",
@@ -2874,7 +2944,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-287",
+      "id": "SEC-294",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/PlantRecommendationsPage.tsx: No eval() / new Function()",
@@ -2884,7 +2954,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-288",
+      "id": "SEC-295",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/PlantRecommendationsPage.tsx: No exposed SMTP/DB credentials",
@@ -2894,7 +2964,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-289",
+      "id": "SEC-296",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/SpaceSelectionPage.tsx: No innerHTML / outerHTML sink",
@@ -2904,7 +2974,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-290",
+      "id": "SEC-297",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/SpaceSelectionPage.tsx: No eval() / new Function()",
@@ -2914,7 +2984,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-291",
+      "id": "SEC-298",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/SpaceSelectionPage.tsx: No exposed SMTP/DB credentials",
@@ -2924,7 +2994,7 @@
       "severity": "Critical"
     },
     {
-      "id": "SEC-292",
+      "id": "SEC-299",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/TerraceIntroPage.tsx: No innerHTML / outerHTML sink",
@@ -2934,7 +3004,7 @@
       "severity": "High"
     },
     {
-      "id": "SEC-293",
+      "id": "SEC-300",
       "module": "Web",
       "category": "Web SAST",
       "title": "src/pages/garden/TerraceIntroPage.tsx: No eval() / new Function()",
@@ -2942,76 +3012,6 @@
       "actual": "Safe",
       "status": "Passed",
       "severity": "High"
-    },
-    {
-      "id": "SEC-294",
-      "module": "Web",
-      "category": "Web SAST",
-      "title": "src/pages/garden/TerraceIntroPage.tsx: No exposed SMTP/DB credentials",
-      "expected": "No exposed SMTP/DB credentials",
-      "actual": "Clean",
-      "status": "Passed",
-      "severity": "Critical"
-    },
-    {
-      "id": "SEC-295",
-      "module": "Web",
-      "category": "Web SAST",
-      "title": "src/pages/garden/WhatToGrowPage.tsx: No innerHTML / outerHTML sink",
-      "expected": "No innerHTML / outerHTML sink",
-      "actual": "Safe",
-      "status": "Passed",
-      "severity": "High"
-    },
-    {
-      "id": "SEC-296",
-      "module": "Web",
-      "category": "Web SAST",
-      "title": "src/pages/garden/WhatToGrowPage.tsx: No eval() / new Function()",
-      "expected": "No eval() / new Function()",
-      "actual": "Safe",
-      "status": "Passed",
-      "severity": "High"
-    },
-    {
-      "id": "SEC-297",
-      "module": "Web",
-      "category": "Web SAST",
-      "title": "src/pages/garden/WhatToGrowPage.tsx: No exposed SMTP/DB credentials",
-      "expected": "No exposed SMTP/DB credentials",
-      "actual": "Clean",
-      "status": "Passed",
-      "severity": "Critical"
-    },
-    {
-      "id": "SEC-298",
-      "module": "Web",
-      "category": "Web SAST",
-      "title": "src/pages/NotFoundPage.tsx: No innerHTML / outerHTML sink",
-      "expected": "No innerHTML / outerHTML sink",
-      "actual": "Safe",
-      "status": "Passed",
-      "severity": "High"
-    },
-    {
-      "id": "SEC-299",
-      "module": "Web",
-      "category": "Web SAST",
-      "title": "src/pages/NotFoundPage.tsx: No eval() / new Function()",
-      "expected": "No eval() / new Function()",
-      "actual": "Safe",
-      "status": "Passed",
-      "severity": "High"
-    },
-    {
-      "id": "SEC-300",
-      "module": "Web",
-      "category": "Web SAST",
-      "title": "src/pages/NotFoundPage.tsx: No exposed SMTP/DB credentials",
-      "expected": "No exposed SMTP/DB credentials",
-      "actual": "Clean",
-      "status": "Passed",
-      "severity": "Critical"
     }
   ]
 }

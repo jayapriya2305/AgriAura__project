@@ -7,3 +7,9 @@
 **/build/
 local.properties
 *.log
+
+backend/jwt_secret.key
+backend/mail_config.php
+web_frontend/node_modules/
+web_frontend/dist/
+web_frontend/.env

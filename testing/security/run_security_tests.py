@@ -79,7 +79,7 @@ def run_php_static_security():
                    "No eval/shell_exec/system", "Critical", "PHP")
 
         # 4. No wildcard Access-Control-Allow-Origin
-        has_wc = "Access-Control-Allow-Origin: *" in text
+        has_wc = bool(re.search(r"Access-Control-Allow-Origin\s*:\s*\*", text))
         add_result("CORS", f"{name}: No wildcard CORS header",
                    "Passed" if not has_wc else "Failed",
                    "Wildcard * header set" if has_wc else "No wildcard CORS",
@@ -109,10 +109,10 @@ def run_php_static_security():
             "save_grow_preferences.php",
         }
         if name in user_scoped:
-            has_auth = bool(re.search(r"HTTP_AUTHORIZATION|session_start|jwt_decode", text, re.I))
+            has_auth = bool(re.search(r"require_auth_user|HTTP_AUTHORIZATION|session_start|jwt_decode", text, re.I))
             add_result("AuthZ / IDOR", f"{name}: Token/session auth guard present",
                        "Passed" if has_auth else "Failed",
-                       "Auth guard present" if has_auth else "Trusts client user_id without JWT/session",
+                       "JWT require_auth_user() guard present" if has_auth else "Trusts client user_id without JWT/session",
                        "Verify JWT or server session", "Critical", "AuthZ")
 
 
@@ -140,14 +140,35 @@ def run_live_security_probes():
     for ep in [f"/get_profile.php?user_id={TEST_USER_ID}", f"/get_my_garden.php?user_id={TEST_USER_ID}", f"/get_calendar_events.php?user_id={TEST_USER_ID}"]:
         try:
             r = requests.get(f"{API_BASE}{ep}", timeout=6)
-            # Honest security test: should return 401/403 when called without auth token!
             protected = r.status_code in (401, 403)
             add_result("IDOR Live", f"Unauthenticated {ep} rejected with 401/403",
                        "Passed" if protected else "Failed",
-                       f"HTTP {r.status_code} (no auth guard implemented yet)",
+                       f"HTTP {r.status_code}",
                        "HTTP 401/403 Unauthorized", "Critical", "AuthZ")
         except Exception as exc:
             add_result("IDOR Live", f"Unauthenticated {ep} probe", "Failed", str(exc), "HTTP 401/403", "Critical", "AuthZ")
+
+    # 2b. Cross-user forged/mismatched IDOR probe with valid JWT for TEST_USER_ID
+    php_bin = os.environ.get("PHP_BIN", r"C:\xampp\php\php.exe" if os.name == "nt" else "php")
+    helper = (API_ROOT / "jwt_helper.php").as_posix()
+    tok = os.environ.get("TEST_JWT", "").strip()
+    if not tok:
+        try:
+            tok = subprocess.check_output(
+                [php_bin, "-r", f"require '{helper}'; echo jwt_sign(['sub'=>{TEST_USER_ID},'email'=>'qa@example.com']);"],
+                text=True, timeout=8
+            ).strip()
+        except Exception:
+            tok = ""
+    if tok:
+        try:
+            r = requests.get(f"{API_BASE}/get_profile.php?user_id=999999",
+                             headers={"Authorization": f"Bearer {tok}"}, timeout=6)
+            add_result("IDOR Live", "Cross-user profile read blocked with 403 Forbidden",
+                       "Passed" if r.status_code == 403 else "Failed",
+                       f"HTTP {r.status_code}", "HTTP 403 Forbidden", "Critical", "AuthZ")
+        except Exception as exc:
+            add_result("IDOR Live", "Cross-user profile read probe", "Failed", str(exc), "HTTP 403", "Critical", "AuthZ")
 
     # 3. Verify mail_config.php is NOT accessible / ignored by git
     git_ignore = read_text(API_ROOT / ".gitignore")

@@ -1,10 +1,9 @@
 {
   "suite": "Mobile Application Testing",
-  "timestamp": "2026-12-31T17:17:56.395252",
+  "timestamp": "2026-12-31T17:38:20.773763",
   "total": 300,
   "summary": {
-    "Passed": 291,
-    "Failed": 9
+    "Passed": 300
   },
   "results": [
     {
@@ -13,7 +12,7 @@
       "category": "Manifest",
       "title": "AndroidManifest.xml exists",
       "expected": "File exists",
-      "actual": "Found (1822 bytes)",
+      "actual": "Found (1893 bytes)",
       "status": "Passed",
       "severity": "Critical"
     },
@@ -223,8 +222,8 @@
       "category": "Manifest",
       "title": "Global cleartext disabled or NSC present",
       "expected": "usesCleartextTraffic=false + NSC",
-      "actual": "usesCleartextTraffic=true, NSC=False",
-      "status": "Failed",
+      "actual": "usesCleartextTraffic=false, NSC=True",
+      "status": "Passed",
       "severity": "Medium"
     },
     {
@@ -233,8 +232,8 @@
       "category": "Manifest",
       "title": "Backup disabled for sensitive prefs",
       "expected": "allowBackup=false",
-      "actual": "allowBackup=true",
-      "status": "Failed",
+      "actual": "allowBackup=false",
+      "status": "Passed",
       "severity": "Medium"
     },
     {
@@ -483,8 +482,8 @@
       "category": "Network",
       "title": "Retrofit auth/JWT interceptor configured",
       "expected": "Auth interceptor present",
-      "actual": "None (no JWT auth in project)",
-      "status": "Failed",
+      "actual": "Present",
+      "status": "Passed",
       "severity": "High"
     },
     {
@@ -1201,26 +1200,6 @@
       "id": "MOB-120",
       "module": "Source",
       "category": "Kotlin Source",
-      "title": "Source file non-empty: model/RecommendedCrop.kt",
-      "expected": "Contains Kotlin code",
-      "actual": "Empty (0 bytes)",
-      "status": "Failed",
-      "severity": "Low"
-    },
-    {
-      "id": "MOB-121",
-      "module": "Source",
-      "category": "Kotlin Source",
-      "title": "Source file non-empty: model/UiPlant.kt",
-      "expected": "Contains Kotlin code",
-      "actual": "Empty (0 bytes)",
-      "status": "Failed",
-      "severity": "Low"
-    },
-    {
-      "id": "MOB-122",
-      "module": "Source",
-      "category": "Kotlin Source",
       "title": "Package declaration valid: navigation/NavigationUtils.kt",
       "expected": "Valid package header",
       "actual": "Valid",
@@ -1228,17 +1207,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-123",
-      "module": "Source",
-      "category": "Kotlin Source",
-      "title": "Source file non-empty: navigation/PlantNavType.kt",
-      "expected": "Contains Kotlin code",
-      "actual": "Empty (0 bytes)",
-      "status": "Failed",
-      "severity": "Low"
-    },
-    {
-      "id": "MOB-124",
+      "id": "MOB-121",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/AddPlantRequest.kt",
@@ -1248,7 +1217,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-125",
+      "id": "MOB-122",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/AddPlantResponse.kt",
@@ -1258,7 +1227,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-126",
+      "id": "MOB-123",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ApiService.kt",
@@ -1268,7 +1237,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-127",
+      "id": "MOB-124",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/CalendarModels.kt",
@@ -1278,7 +1247,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-128",
+      "id": "MOB-125",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ContainerRequest.kt",
@@ -1288,7 +1257,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-129",
+      "id": "MOB-126",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ContainerResponse.kt",
@@ -1298,7 +1267,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-130",
+      "id": "MOB-127",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/CropData.kt",
@@ -1308,7 +1277,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-131",
+      "id": "MOB-128",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/CropDetailResponse.kt",
@@ -1318,7 +1287,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-132",
+      "id": "MOB-129",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/CropDetailsData.kt",
@@ -1328,7 +1297,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-133",
+      "id": "MOB-130",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/DeleteAccountRequest.kt",
@@ -1338,7 +1307,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-134",
+      "id": "MOB-131",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/DeleteAccountResponse.kt",
@@ -1348,7 +1317,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-135",
+      "id": "MOB-132",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/DeletePlantRequest.kt",
@@ -1358,7 +1327,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-136",
+      "id": "MOB-133",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/DeletePlantResponse.kt",
@@ -1368,7 +1337,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-137",
+      "id": "MOB-134",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ForgotPasswordRequest.kt",
@@ -1378,7 +1347,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-138",
+      "id": "MOB-135",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ForgotPasswordResponse.kt",
@@ -1388,7 +1357,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-139",
+      "id": "MOB-136",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/GardenSpaceRequest.kt",
@@ -1398,7 +1367,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-140",
+      "id": "MOB-137",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/GardenSpaceResponse.kt",
@@ -1408,7 +1377,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-141",
+      "id": "MOB-138",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/GrowPreferenceRequest.kt",
@@ -1418,7 +1387,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-142",
+      "id": "MOB-139",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/GrowPreferenceResponse.kt",
@@ -1428,7 +1397,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-143",
+      "id": "MOB-140",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/LoginRequest.kt",
@@ -1438,7 +1407,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-144",
+      "id": "MOB-141",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/LoginResponse.kt",
@@ -1448,17 +1417,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-145",
-      "module": "Source",
-      "category": "Kotlin Source",
-      "title": "Source file non-empty: network/Models.kt",
-      "expected": "Contains Kotlin code",
-      "actual": "Empty (0 bytes)",
-      "status": "Failed",
-      "severity": "Low"
-    },
-    {
-      "id": "MOB-146",
+      "id": "MOB-142",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/MyGardenResponse.kt",
@@ -1468,7 +1427,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-147",
+      "id": "MOB-143",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/PlanSpaceRequest.kt",
@@ -1478,7 +1437,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-148",
+      "id": "MOB-144",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/PlanSpaceResponse.kt",
@@ -1488,7 +1447,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-149",
+      "id": "MOB-145",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/PlantRecommendationItem.kt",
@@ -1498,7 +1457,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-150",
+      "id": "MOB-146",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/PlantRecommendationRequest.kt",
@@ -1508,7 +1467,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-151",
+      "id": "MOB-147",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/PlantRecommendationResponse.kt",
@@ -1518,7 +1477,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-152",
+      "id": "MOB-148",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ProfileRequest.kt",
@@ -1528,7 +1487,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-153",
+      "id": "MOB-149",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ProfileResponse.kt",
@@ -1538,7 +1497,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-154",
+      "id": "MOB-150",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/RecommendedCropsResponse.kt",
@@ -1548,7 +1507,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-155",
+      "id": "MOB-151",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/RegisterRequest.kt",
@@ -1558,7 +1517,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-156",
+      "id": "MOB-152",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/RegisterResponse.kt",
@@ -1568,7 +1527,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-157",
+      "id": "MOB-153",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ResetPasswordRequest.kt",
@@ -1578,7 +1537,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-158",
+      "id": "MOB-154",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/ResetPasswordResponse.kt",
@@ -1588,7 +1547,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-159",
+      "id": "MOB-155",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/RetrofitClient.kt",
@@ -1598,7 +1557,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-160",
+      "id": "MOB-156",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/SoilRecommendationResponse.kt",
@@ -1608,17 +1567,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-161",
-      "module": "Source",
-      "category": "Kotlin Source",
-      "title": "Source file non-empty: network/UpdatePasswordResponse.kt",
-      "expected": "Contains Kotlin code",
-      "actual": "Empty (0 bytes)",
-      "status": "Failed",
-      "severity": "Low"
-    },
-    {
-      "id": "MOB-162",
+      "id": "MOB-157",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/User.kt",
@@ -1628,7 +1577,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-163",
+      "id": "MOB-158",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/VerifyOtpRequest.kt",
@@ -1638,7 +1587,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-164",
+      "id": "MOB-159",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: network/WeatherService.kt",
@@ -1648,7 +1597,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-165",
+      "id": "MOB-160",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: PlantDao.kt",
@@ -1658,7 +1607,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-166",
+      "id": "MOB-161",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: PlantEntity.kt",
@@ -1668,7 +1617,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-167",
+      "id": "MOB-162",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/components/CaptureCard.kt",
@@ -1678,7 +1627,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-168",
+      "id": "MOB-163",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/components/DetectedZoneCard.kt",
@@ -1688,7 +1637,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-169",
+      "id": "MOB-164",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/components/UnitButton.kt",
@@ -1698,7 +1647,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-170",
+      "id": "MOB-165",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/AddPlantScreen.kt",
@@ -1708,7 +1657,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-171",
+      "id": "MOB-166",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/AppDatabase.kt",
@@ -1718,7 +1667,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-172",
+      "id": "MOB-167",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/BalconySpaceScreen.kt",
@@ -1728,7 +1677,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-173",
+      "id": "MOB-168",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/CalendarScreen.kt",
@@ -1738,7 +1687,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-174",
+      "id": "MOB-169",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/Color.kt",
@@ -1748,7 +1697,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-175",
+      "id": "MOB-170",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/ContainerSelectionScreen.kt",
@@ -1758,7 +1707,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-176",
+      "id": "MOB-171",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/CreateAccountScreen.kt",
@@ -1768,7 +1717,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-177",
+      "id": "MOB-172",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/CreateGardenScreen.kt",
@@ -1778,7 +1727,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-178",
+      "id": "MOB-173",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/CropDetailScreen.kt",
@@ -1788,7 +1737,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-179",
+      "id": "MOB-174",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/DeleteAccountScreen.kt",
@@ -1798,7 +1747,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-180",
+      "id": "MOB-175",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/DiseaseDetectionScreen.kt",
@@ -1808,7 +1757,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-181",
+      "id": "MOB-176",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/ForgotPasswordScreen.kt",
@@ -1818,7 +1767,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-182",
+      "id": "MOB-177",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/HomeScreen.kt",
@@ -1828,7 +1777,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-183",
+      "id": "MOB-178",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/IndoorsSpaceScreen.kt",
@@ -1838,7 +1787,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-184",
+      "id": "MOB-179",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/LayoutRecommendationScreen.kt",
@@ -1848,7 +1797,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-185",
+      "id": "MOB-180",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/LoginScreen.kt",
@@ -1858,7 +1807,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-186",
+      "id": "MOB-181",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/MainActivity.kt",
@@ -1868,7 +1817,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-187",
+      "id": "MOB-182",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/MyGardenDashboardScreen.kt",
@@ -1878,7 +1827,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-188",
+      "id": "MOB-183",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/NewCredentialsScreen.kt",
@@ -1888,7 +1837,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-189",
+      "id": "MOB-184",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/NewPasswordScreen.kt",
@@ -1898,7 +1847,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-190",
+      "id": "MOB-185",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/OtpVerificationScreen.kt",
@@ -1908,7 +1857,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-191",
+      "id": "MOB-186",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/PasswordUpdatedScreen.kt",
@@ -1918,7 +1867,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-192",
+      "id": "MOB-187",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/PlanSpaceScreen.kt",
@@ -1928,7 +1877,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-193",
+      "id": "MOB-188",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/PlantRecommendationsScreen.kt",
@@ -1938,7 +1887,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-194",
+      "id": "MOB-189",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/ProfileDetailsScreen.kt",
@@ -1948,7 +1897,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-195",
+      "id": "MOB-190",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/RecommendedCropsScreen.kt",
@@ -1958,7 +1907,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-196",
+      "id": "MOB-191",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/RooftopSpaceScreen.kt",
@@ -1968,7 +1917,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-197",
+      "id": "MOB-192",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/SoilAnalysisScreen.kt",
@@ -1978,7 +1927,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-198",
+      "id": "MOB-193",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/SoilRecommendationResultScreen.kt",
@@ -1988,7 +1937,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-199",
+      "id": "MOB-194",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/SoilRecommendationScreen.kt",
@@ -1998,7 +1947,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-200",
+      "id": "MOB-195",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/SplashScreen.kt",
@@ -2008,7 +1957,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-201",
+      "id": "MOB-196",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/TerraceGardeningIdeasScreen.kt",
@@ -2018,7 +1967,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-202",
+      "id": "MOB-197",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/TerraceIntroScreen.kt",
@@ -2028,7 +1977,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-203",
+      "id": "MOB-198",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/Theme.kt",
@@ -2038,7 +1987,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-204",
+      "id": "MOB-199",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/TipsScreen.kt",
@@ -2048,7 +1997,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-205",
+      "id": "MOB-200",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/TopNavItemSelectable.kt",
@@ -2058,7 +2007,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-206",
+      "id": "MOB-201",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/Type.kt",
@@ -2068,7 +2017,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-207",
+      "id": "MOB-202",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/WhatToGrowScreen.kt",
@@ -2078,7 +2027,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-208",
+      "id": "MOB-203",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/screens/WindowsSpaceScreen.kt",
@@ -2088,7 +2037,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-209",
+      "id": "MOB-204",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/theme/Color.kt",
@@ -2098,7 +2047,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-210",
+      "id": "MOB-205",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/theme/Theme.kt",
@@ -2108,7 +2057,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-211",
+      "id": "MOB-206",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: ui/theme/Type.kt",
@@ -2118,7 +2067,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-212",
+      "id": "MOB-207",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: utils/CalendarAlertHelper.kt",
@@ -2128,7 +2077,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-213",
+      "id": "MOB-208",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: utils/uriToBitmap.kt",
@@ -2138,7 +2087,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-214",
+      "id": "MOB-209",
       "module": "Source",
       "category": "Kotlin Source",
       "title": "Package declaration valid: viewmodel/AuthViewModel.kt",
@@ -2148,17 +2097,7 @@
       "severity": "Low"
     },
     {
-      "id": "MOB-215",
-      "module": "Source",
-      "category": "Kotlin Source",
-      "title": "Source file non-empty: viewmodel/GardenViewModel.kt",
-      "expected": "Contains Kotlin code",
-      "actual": "Empty (0 bytes)",
-      "status": "Failed",
-      "severity": "Low"
-    },
-    {
-      "id": "MOB-216",
+      "id": "MOB-210",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: agriaura_logo",
@@ -2168,7 +2107,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-217",
+      "id": "MOB-211",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: agriaura_splash",
@@ -2178,7 +2117,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-218",
+      "id": "MOB-212",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: amaranthus",
@@ -2188,7 +2127,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-219",
+      "id": "MOB-213",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: balcony",
@@ -2198,7 +2137,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-220",
+      "id": "MOB-214",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: beans",
@@ -2208,7 +2147,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-221",
+      "id": "MOB-215",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: bottle_gourd",
@@ -2218,7 +2157,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-222",
+      "id": "MOB-216",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: breathable_fabric_bed",
@@ -2228,7 +2167,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-223",
+      "id": "MOB-217",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: brinjal",
@@ -2238,7 +2177,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-224",
+      "id": "MOB-218",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: capsicum",
@@ -2248,7 +2187,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-225",
+      "id": "MOB-219",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: carrot",
@@ -2258,7 +2197,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-226",
+      "id": "MOB-220",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: cauliflower",
@@ -2268,7 +2207,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-227",
+      "id": "MOB-221",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: cedar_raised_bed",
@@ -2278,7 +2217,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-228",
+      "id": "MOB-222",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: chili",
@@ -2288,7 +2227,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-229",
+      "id": "MOB-223",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: clay_pot_trio",
@@ -2298,7 +2237,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-230",
+      "id": "MOB-224",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: coriander",
@@ -2308,7 +2247,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-231",
+      "id": "MOB-225",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_banana",
@@ -2318,7 +2257,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-232",
+      "id": "MOB-226",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_brinjal",
@@ -2328,7 +2267,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-233",
+      "id": "MOB-227",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_cabbage",
@@ -2338,7 +2277,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-234",
+      "id": "MOB-228",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_carrot",
@@ -2348,7 +2287,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-235",
+      "id": "MOB-229",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_garlic",
@@ -2358,7 +2297,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-236",
+      "id": "MOB-230",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_onion",
@@ -2368,7 +2307,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-237",
+      "id": "MOB-231",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_paddy",
@@ -2378,7 +2317,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-238",
+      "id": "MOB-232",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_potato",
@@ -2388,7 +2327,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-239",
+      "id": "MOB-233",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_raddish",
@@ -2398,7 +2337,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-240",
+      "id": "MOB-234",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_spinach",
@@ -2408,7 +2347,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-241",
+      "id": "MOB-235",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_sugarcane",
@@ -2418,7 +2357,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-242",
+      "id": "MOB-236",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_tomato",
@@ -2428,7 +2367,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-243",
+      "id": "MOB-237",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_turmeric",
@@ -2438,7 +2377,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-244",
+      "id": "MOB-238",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crop_wheat",
@@ -2448,7 +2387,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-245",
+      "id": "MOB-239",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crops",
@@ -2458,7 +2397,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-246",
+      "id": "MOB-240",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: crops_bg",
@@ -2468,7 +2407,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-247",
+      "id": "MOB-241",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: cucumber",
@@ -2478,7 +2417,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-248",
+      "id": "MOB-242",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: curry_leaves",
@@ -2488,7 +2427,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-249",
+      "id": "MOB-243",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: disease_detection",
@@ -2498,7 +2437,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-250",
+      "id": "MOB-244",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: fenugreek",
@@ -2508,7 +2447,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-251",
+      "id": "MOB-245",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: flowers",
@@ -2518,7 +2457,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-252",
+      "id": "MOB-246",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: fruits",
@@ -2528,7 +2467,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-253",
+      "id": "MOB-247",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: guava",
@@ -2538,7 +2477,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-254",
+      "id": "MOB-248",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: herbs",
@@ -2548,7 +2487,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-255",
+      "id": "MOB-249",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: hibiscus",
@@ -2558,7 +2497,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-256",
+      "id": "MOB-250",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_add",
@@ -2568,7 +2507,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-257",
+      "id": "MOB-251",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_bright_indirect",
@@ -2578,7 +2517,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-258",
+      "id": "MOB-252",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_camera",
@@ -2588,7 +2527,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-259",
+      "id": "MOB-253",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_direct_sun",
@@ -2598,7 +2537,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-260",
+      "id": "MOB-254",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_dropdown",
@@ -2608,7 +2547,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-261",
+      "id": "MOB-255",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_edit",
@@ -2618,7 +2557,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-262",
+      "id": "MOB-256",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_event_description",
@@ -2628,7 +2567,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-263",
+      "id": "MOB-257",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_event_title",
@@ -2638,7 +2577,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-264",
+      "id": "MOB-258",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_full_sun",
@@ -2648,7 +2587,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-265",
+      "id": "MOB-259",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_low_light",
@@ -2658,7 +2597,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-266",
+      "id": "MOB-260",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_partial",
@@ -2668,7 +2607,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-267",
+      "id": "MOB-261",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_season",
@@ -2678,7 +2617,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-268",
+      "id": "MOB-262",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ic_your_events",
@@ -2688,7 +2627,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-269",
+      "id": "MOB-263",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: icon_calendar",
@@ -2698,7 +2637,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-270",
+      "id": "MOB-264",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: icon_notification",
@@ -2708,7 +2647,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-271",
+      "id": "MOB-265",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: icon_profile",
@@ -2718,7 +2657,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-272",
+      "id": "MOB-266",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: icon_weather",
@@ -2728,7 +2667,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-273",
+      "id": "MOB-267",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: indoors",
@@ -2738,7 +2677,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-274",
+      "id": "MOB-268",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: jasmine",
@@ -2748,7 +2687,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-275",
+      "id": "MOB-269",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: ladies_finger",
@@ -2758,7 +2697,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-276",
+      "id": "MOB-270",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: lemon",
@@ -2768,7 +2707,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-277",
+      "id": "MOB-271",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: lettuce",
@@ -2778,7 +2717,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-278",
+      "id": "MOB-272",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: marigold",
@@ -2788,7 +2727,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-279",
+      "id": "MOB-273",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: mint",
@@ -2798,7 +2737,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-280",
+      "id": "MOB-274",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: mod_metal_box",
@@ -2808,7 +2747,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-281",
+      "id": "MOB-275",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: mustard_greens",
@@ -2818,7 +2757,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-282",
+      "id": "MOB-276",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: onion",
@@ -2828,7 +2767,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-283",
+      "id": "MOB-277",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: oregano",
@@ -2838,7 +2777,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-284",
+      "id": "MOB-278",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: papaya",
@@ -2848,7 +2787,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-285",
+      "id": "MOB-279",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: parsley",
@@ -2858,7 +2797,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-286",
+      "id": "MOB-280",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: petunia",
@@ -2868,7 +2807,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-287",
+      "id": "MOB-281",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: pomegranate",
@@ -2878,7 +2817,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-288",
+      "id": "MOB-282",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: radish",
@@ -2888,7 +2827,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-289",
+      "id": "MOB-283",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: rail_handling_pot",
@@ -2898,7 +2837,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-290",
+      "id": "MOB-284",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: rooftop",
@@ -2908,7 +2847,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-291",
+      "id": "MOB-285",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: rose",
@@ -2918,7 +2857,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-292",
+      "id": "MOB-286",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: soil_analysis",
@@ -2928,7 +2867,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-293",
+      "id": "MOB-287",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: soil_bg",
@@ -2938,7 +2877,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-294",
+      "id": "MOB-288",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: spinach",
@@ -2948,7 +2887,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-295",
+      "id": "MOB-289",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: strawberry",
@@ -2958,7 +2897,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-296",
+      "id": "MOB-290",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: sunflower",
@@ -2968,7 +2907,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-297",
+      "id": "MOB-291",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: swiss_chard",
@@ -2978,7 +2917,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-298",
+      "id": "MOB-292",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: terrace",
@@ -2988,7 +2927,7 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-299",
+      "id": "MOB-293",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: terrace_gardening",
@@ -2998,10 +2937,70 @@
       "severity": "Medium"
     },
     {
-      "id": "MOB-300",
+      "id": "MOB-294",
       "module": "Drawables",
       "category": "Drawables",
       "title": "Drawable exists: terrace_intro",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-295",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: terrace_placeholder",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-296",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: terrace_plants_bg",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-297",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: thyme",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-298",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: tips_container_gardening",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-299",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: tips_getting_started",
+      "expected": "Present in res/drawable",
+      "actual": "Found",
+      "status": "Passed",
+      "severity": "Medium"
+    },
+    {
+      "id": "MOB-300",
+      "module": "Drawables",
+      "category": "Drawables",
+      "title": "Drawable exists: tips_pest_disease",
       "expected": "Present in res/drawable",
       "actual": "Found",
       "status": "Passed",

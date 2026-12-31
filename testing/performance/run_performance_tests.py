@@ -9,6 +9,7 @@ import concurrent.futures
 import json
 import os
 import statistics
+import subprocess
 import sys
 import time
 from datetime import datetime
@@ -17,9 +18,28 @@ from pathlib import Path
 import requests
 
 API_BASE = os.environ.get("API_BASE_URL", "http://localhost/agriaura_api").rstrip("/")
+API_ROOT = Path(os.environ.get("API_ROOT", r"C:\xampp\htdocs\agriaura_api"))
 TEST_USER_ID = int(os.environ.get("TEST_USER_ID", "16"))
+PHP_BIN = os.environ.get("PHP_BIN", r"C:\xampp\php\php.exe" if os.name == "nt" else "php")
 WEB_DIST = Path(os.environ.get("WEB_DIST", r"C:\xampp\htdocs\AgriAura_web\dist"))
 OUT_JSON = Path(__file__).parent / "performance_test_results.json"
+
+
+def get_auth_headers(uid: int) -> dict:
+    tok = os.environ.get("TEST_JWT", "").strip()
+    if not tok:
+        helper = (API_ROOT / "jwt_helper.php").as_posix()
+        try:
+            tok = subprocess.check_output(
+                [PHP_BIN, "-r", f"require '{helper}'; echo jwt_sign(['sub'=>{uid},'email'=>'qa@example.com']);"],
+                text=True, timeout=8
+            ).strip()
+        except Exception:
+            tok = ""
+    return {"Authorization": f"Bearer {tok}"} if tok else {}
+
+
+AUTH_HEADERS = get_auth_headers(TEST_USER_ID)
 
 results = []
 
@@ -43,7 +63,7 @@ def hit_endpoint(method: str, path: str, body=None):
     url = f"{API_BASE}{path}"
     t0 = time.perf_counter()
     try:
-        r = requests.get(url, timeout=10) if method == "GET" else requests.post(url, json=body, timeout=10)
+        r = requests.get(url, headers=AUTH_HEADERS, timeout=10) if method == "GET" else requests.post(url, json=body, headers=AUTH_HEADERS, timeout=10)
         elapsed_ms = (time.perf_counter() - t0) * 1000.0
         return r.status_code, elapsed_ms, r.status_code == 200
     except Exception:

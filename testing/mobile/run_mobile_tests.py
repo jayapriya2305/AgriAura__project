@@ -26,7 +26,9 @@ DRAWABLE_DIR = APP_MAIN / "res" / "drawable"
 ASSETS_DIR = APP_MAIN / "assets"
 MANIFEST_PATH = APP_MAIN / "AndroidManifest.xml"
 API_BASE = os.environ.get("API_BASE_URL", "http://localhost/agriaura_api").rstrip("/")
+API_ROOT = Path(os.environ.get("API_ROOT", r"C:\xampp\htdocs\agriaura_api"))
 TEST_USER_ID = int(os.environ.get("TEST_USER_ID", "16"))
+PHP_BIN = os.environ.get("PHP_BIN", r"C:\xampp\php\php.exe" if os.name == "nt" else "php")
 ADB_PATH = os.environ.get(
     "ADB_PATH",
     r"C:\Users\JAYA PRIYA E\AppData\Local\Android\Sdk\platform-tools\adb.exe"
@@ -406,68 +408,87 @@ def sanitize_json(obj):
     return obj
 
 
+def get_test_jwt(uid: int) -> str:
+    env_tok = os.environ.get("TEST_JWT", "").strip()
+    if env_tok:
+        return env_tok
+    helper = (API_ROOT / "jwt_helper.php").as_posix()
+    try:
+        out = subprocess.check_output(
+            [PHP_BIN, "-r", f"require '{helper}'; echo jwt_sign(['sub'=>{uid},'email'=>'qa@example.com']);"],
+            text=True, timeout=8
+        ).strip()
+        return out
+    except Exception:
+        return ""
+
+
 def run_live_api_contract_checks():
     uid = TEST_USER_ID
+    jwt_tok = get_test_jwt(uid)
+    auth_headers = {"Authorization": f"Bearer {jwt_tok}"} if jwt_tok else {}
     # Real live HTTP checks against Apache + MySQL (read-only / validation / reversible CRUD)
     cases = [
-        ("GET", f"/get_profile.php?user_id={uid}", None, lambda j: j.get("status") == "success" and "user" in j, f"Valid profile fetch (user {uid})"),
-        ("GET", "/get_profile.php?user_id=0", None, lambda j: j.get("status") == "error", "Reject invalid profile user_id=0"),
-        ("GET", "/get_profile.php?user_id=999999", None, lambda j: j.get("status") == "not_found", "Missing profile returns not_found"),
-        ("GET", f"/get_my_garden.php?user_id={uid}", None, lambda j: j.get("success") is True and isinstance(j.get("plants"), list), f"Fetch real garden plants (user {uid})"),
-        ("GET", "/get_my_garden.php?user_id=-1", None, lambda j: j.get("success") is False, "Reject invalid garden user_id=-1"),
-        ("GET", f"/get_calendar_events.php?user_id={uid}", None, lambda j: j.get("status") == "success" and isinstance(j.get("events"), list), f"Fetch calendar events (user {uid})"),
-        ("GET", "/get_calendar_events.php?user_id=0", None, lambda j: j.get("status") == "error", "Reject invalid calendar user_id=0"),
-        ("GET", "/get_recommended_crops.php?ph=6.5&texture=Loamy", None, lambda j: j.get("success") is True and len(j.get("data", [])) > 0, "Recommended crops pH 6.5 Loamy"),
-        ("GET", "/get_recommended_crops.php?ph=20&texture=Loamy", None, lambda j: j.get("success") is False, "Reject out-of-range pH=20"),
-        ("GET", "/get_recommended_crops.php?ph=6.5&texture=", None, lambda j: j.get("success") is False, "Reject empty texture"),
-        ("GET", "/get_crop_details.php?crop_name=Tomato", None, lambda j: j.get("success") is True and j.get("data", {}).get("crop_name") == "Tomato", "Crop details for Tomato"),
-        ("GET", "/get_crop_details.php?crop_name=Ladies%20Finger", None, lambda j: j.get("success") is True, "Crop details with URL-encoded space"),
-        ("GET", "/get_crop_details.php?crop_name=", None, lambda j: j.get("success") is False, "Reject empty crop_name"),
-        ("GET", "/get_crop_details.php?crop_name=UnknownCropXYZ", None, lambda j: j.get("success") is False, "Unknown crop returns success=false"),
+        ("GET", f"/get_profile.php?user_id={uid}", None, lambda j: j.get("status") == "success" and "user" in j, f"Valid profile fetch (user {uid})", True),
+        ("GET", "/get_profile.php?user_id=999999", None, lambda j: j.get("status") == "forbidden", "Cross-user profile fetch returns 403 forbidden", True),
+        ("GET", "/get_profile.php?user_id=0", None, lambda j: j.get("status") == "unauthorized", "Unauthenticated profile fetch returns 401", False),
+        ("GET", f"/get_my_garden.php?user_id={uid}", None, lambda j: j.get("success") is True and isinstance(j.get("plants"), list), f"Fetch real garden plants (user {uid})", True),
+        ("GET", "/get_my_garden.php?user_id=999999", None, lambda j: j.get("success") is False, "Cross-user garden fetch blocked (403)", True),
+        ("GET", f"/get_calendar_events.php?user_id={uid}", None, lambda j: j.get("status") == "success" and isinstance(j.get("events"), list), f"Fetch calendar events (user {uid})", True),
+        ("GET", "/get_calendar_events.php?user_id=0", None, lambda j: j.get("status") == "unauthorized", "Unauthenticated calendar fetch returns 401", False),
+        ("GET", "/get_recommended_crops.php?ph=6.5&texture=Loamy", None, lambda j: j.get("success") is True and len(j.get("data", [])) > 0, "Recommended crops pH 6.5 Loamy", False),
+        ("GET", "/get_recommended_crops.php?ph=20&texture=Loamy", None, lambda j: j.get("success") is False, "Reject out-of-range pH=20", False),
+        ("GET", "/get_recommended_crops.php?ph=6.5&texture=", None, lambda j: j.get("success") is False, "Reject empty texture", False),
+        ("GET", "/get_crop_details.php?crop_name=Tomato", None, lambda j: j.get("success") is True and j.get("data", {}).get("crop_name") == "Tomato", "Crop details for Tomato", False),
+        ("GET", "/get_crop_details.php?crop_name=Ladies%20Finger", None, lambda j: j.get("success") is True, "Crop details with URL-encoded space", False),
+        ("GET", "/get_crop_details.php?crop_name=", None, lambda j: j.get("success") is False, "Reject empty crop_name", False),
+        ("GET", "/get_crop_details.php?crop_name=UnknownCropXYZ", None, lambda j: j.get("success") is False, "Unknown crop returns success=false", False),
         ("POST", "/plant_recommendations.php", {"plan_space": "Terrace", "plant_category": "Vegetables", "container_type": "Clay"},
-         lambda j: j.get("status") == "success" and len(j.get("plants", [])) > 0, "Plant recommendations for Terrace/Vegetables"),
+         lambda j: j.get("status") == "success" and len(j.get("plants", [])) > 0, "Plant recommendations for Terrace/Vegetables", False),
         ("POST", "/plant_recommendations.php", {"plan_space": "", "plant_category": "", "container_type": ""},
-         lambda j: j.get("status") == "error", "Reject empty plant recommendation request"),
-        ("POST", "/save_garden_space.php", {"user_id": 0, "space_type": "Terrace", "length": -1, "width": 5, "height": 0, "unit": "ft"},
-         lambda j: j.get("status") == "error", "Reject invalid garden space"),
-        ("POST", "/save_plan_space.php", {"user_id": 0, "space_type": "Terrace", "length": 0, "width": 5, "height": 0, "unit": "ft"},
-         lambda j: j.get("status") == "error", "Reject invalid plan space"),
-        ("POST", "/save_containers.php", {"user_id": 0, "plan_space": "Terrace", "area": -5, "container_types": ""},
-         lambda j: j.get("status") == "error", "Reject invalid container save"),
-        ("POST", "/save_grow_preferences.php", {"user_id": 0, "plan_space": "Terrace", "container_types": "Clay", "plant_categories": ""},
-         lambda j: j.get("status") == "error", "Reject invalid grow preferences"),
-        ("POST", "/add_plant.php", {"user_id": 0, "plant_id": 1},
-         lambda j: j.get("success") is False, "Reject invalid add_plant user_id=0"),
+         lambda j: j.get("status") == "error", "Reject empty plant recommendation request", False),
+        ("POST", "/save_garden_space.php", {"user_id": uid, "space_type": "Terrace", "length": -1, "width": 5, "height": 0, "unit": "ft"},
+         lambda j: j.get("status") == "error", "Reject invalid garden space", True),
+        ("POST", "/save_plan_space.php", {"user_id": uid, "space_type": "Terrace", "length": 0, "width": 5, "height": 0, "unit": "ft"},
+         lambda j: j.get("status") == "error", "Reject invalid plan space", True),
+        ("POST", "/save_containers.php", {"user_id": uid, "plan_space": "Terrace", "area": -5, "container_types": ""},
+         lambda j: j.get("status") == "error", "Reject invalid container save", True),
+        ("POST", "/save_grow_preferences.php", {"user_id": uid, "plan_space": "Terrace", "container_types": "Clay", "plant_categories": ""},
+         lambda j: j.get("status") == "error", "Reject invalid grow preferences", True),
+        ("POST", "/add_plant.php", {"user_id": uid, "plant_id": 0},
+         lambda j: j.get("success") is False, "Reject invalid add_plant plant_id=0", True),
         ("POST", "/delete_plant.php", {"user_id": uid, "plant_id": 999999},
-         lambda j: j.get("success") is False, "Reject deleting non-existent plant"),
+         lambda j: j.get("success") is False, "Reject deleting non-existent plant", True),
         ("POST", "/update_profile.php", {"user_id": uid, "name": "", "phone": ""},
-         lambda j: j.get("status") == "error", "Reject empty profile update"),
+         lambda j: j.get("status") == "error", "Reject empty profile update", True),
         ("POST", "/update_profile.php", {"user_id": uid, "name": "TestName", "phone": "12345678901234567890"},
-         lambda j: j.get("status") == "error", "Reject phone > 15 chars"),
+         lambda j: j.get("status") == "error", "Reject phone > 15 chars", True),
         ("POST", "/delete_account.php", {"user_id": 999999},
-         lambda j: j.get("status") == "not_found", "delete_account missing user returns not_found"),
+         lambda j: j.get("status") == "forbidden", "Cross-user delete_account returns 403 forbidden", True),
         ("POST", "/login.php", {"email": "", "password": ""},
-         lambda j: j.get("status") == "error", "login rejects empty credentials"),
+         lambda j: j.get("status") == "error", "login rejects empty credentials", False),
         ("POST", "/login.php", {"email": "nonexistent_qa@example.com", "password": "wrong"},
-         lambda j: j.get("status") == "invalid", "login rejects nonexistent email"),
+         lambda j: j.get("status") == "invalid", "login rejects nonexistent email", False),
         ("POST", "/register.php", {"name": "a", "username": "b", "email": "c@d.com", "phone": "1", "password": "x", "confirm_password": "y"},
-         lambda j: j.get("status") == "password_mismatch", "register rejects mismatched passwords"),
+         lambda j: j.get("status") == "password_mismatch", "register rejects mismatched passwords", False),
     ]
-    for method, path, body, check, title in cases:
+    for method, path, body, check, title, use_auth in cases:
         try:
             url = f"{API_BASE}{path}"
-            r = requests.get(url, timeout=8) if method == "GET" else requests.post(url, json=body, timeout=8)
+            hdrs = auth_headers if use_auth else {}
+            r = requests.get(url, headers=hdrs, timeout=8) if method == "GET" else requests.post(url, json=body, headers=hdrs, timeout=8)
             j = r.json()
-            ok = r.status_code == 200 and bool(check(j))
+            expected_codes = (200, 401, 403)
+            ok = r.status_code in expected_codes and bool(check(j))
             add_result("API Live", title, "Passed" if ok else "Failed",
                        f"HTTP {r.status_code} | {json.dumps(sanitize_json(j))[:180]}",
-                       "HTTP 200 with expected contract", "High", "API")
+                       "Expected status & JSON contract", "High", "API")
         except Exception as exc:
-            add_result("API Live", title, "Failed", str(exc), "HTTP 200 JSON response", "High", "API")
+            add_result("API Live", title, "Failed", str(exc), "Valid JSON response", "High", "API")
 
     # Reversible calendar CRUD round-trip
     try:
-        r_save = requests.post(f"{API_BASE}/save_calendar_event.php", json={
+        r_save = requests.post(f"{API_BASE}/save_calendar_event.php", headers=auth_headers, json={
             "user_id": uid, "event_date": "2026-12-30", "title": "QA Auto Test", "description": "Auto cleanup"
         }, timeout=8).json()
         eid = r_save.get("event", {}).get("id")
@@ -475,7 +496,7 @@ def run_live_api_contract_checks():
         add_result("API CRUD", "Calendar save_calendar_event.php inserts row",
                    "Passed" if ok_save else "Failed", json.dumps(r_save)[:180], "status=success with id", "High", "API")
         if eid:
-            r_del = requests.post(f"{API_BASE}/delete_calendar_event.php", json={"user_id": uid, "event_id": eid}, timeout=8).json()
+            r_del = requests.post(f"{API_BASE}/delete_calendar_event.php", headers=auth_headers, json={"user_id": uid, "event_id": eid}, timeout=8).json()
             add_result("API CRUD", "Calendar delete_calendar_event.php removes row",
                        "Passed" if r_del.get("status") == "success" else "Failed",
                        json.dumps(r_del)[:180], "status=success", "High", "API")

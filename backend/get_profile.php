@@ -2,6 +2,7 @@
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 $user_id = $_GET['user_id'] ?? '';
 if ($user_id === '') {
@@ -9,15 +10,7 @@ if ($user_id === '') {
     $user_id = $data['user_id'] ?? '';
 }
 
-if (!is_numeric($user_id) || (int)$user_id <= 0) {
-    echo json_encode([
-        "status" => "error",
-        "message" => "Invalid user ID"
-    ]);
-    exit;
-}
-
-$uid = (int)$user_id;
+$uid = require_auth_user($user_id);
 
 $stmt = $conn->prepare("SELECT id, name, username, email, phone FROM users WHERE id = ?");
 if (!$stmt) {

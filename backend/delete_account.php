@@ -2,20 +2,13 @@
 header("Content-Type: application/json");
 
 include "db.php";
+include "jwt_helper.php";
 
 $data = json_decode(file_get_contents("php://input"), true);
 
 $user_id = $data['user_id'] ?? 0;
 
-if (!is_numeric($user_id) || (int)$user_id <= 0) {
-    echo json_encode([
-        "status" => "error",
-        "message" => "Invalid user ID"
-    ]);
-    exit;
-}
-
-$uid = (int)$user_id;
+$uid = require_auth_user($user_id);
 
 // Clean up related records in tables that have a user_id column
 $relatedTables = [

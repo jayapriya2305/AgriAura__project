@@ -3,3 +3,5 @@ test_otp.html
 test_login.php
 test_register.php
 .idea/
+
+jwt_secret.key

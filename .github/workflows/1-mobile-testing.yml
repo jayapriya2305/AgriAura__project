@@ -2,7 +2,7 @@ name: "1. Mobile Application Automated Testing"
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, fix/security-and-ci-hardening ]
   workflow_dispatch:
 
 jobs:
@@ -40,6 +40,8 @@ jobs:
         run: pip install openpyxl requests selenium webdriver-manager
 
       - name: Start PHP built-in API server
+        env:
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
         run: |
           php -S 127.0.0.1:8080 -t backend > /tmp/php_server.log 2>&1 &
           for i in $(seq 1 20); do
@@ -50,7 +52,9 @@ jobs:
       - name: Run Mobile test suite
         env:
           ANDROID_ROOT: ${{ github.workspace }}/android_frontend
+          API_ROOT: ${{ github.workspace }}/backend
           API_BASE_URL: http://127.0.0.1:8080
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
           TEST_USER_ID: "16"
         run: python testing/mobile/run_mobile_tests.py
 

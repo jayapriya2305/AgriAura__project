@@ -1,6 +1,7 @@
 <?php
 header("Content-Type: application/json");
 include "db.php";
+include "jwt_helper.php";
 
 $data = json_decode(file_get_contents("php://input"), true);
 
@@ -11,8 +12,9 @@ $width = $data['width'] ?? '';
 $height = $data['height'] ?? 0;
 $unit = trim($data['unit'] ?? 'ft');
 
+$uid = require_auth_user($user_id);
+
 if (
-    !is_numeric($user_id) || (int)$user_id <= 0 ||
     $space_type === '' ||
     !is_numeric($length) || (float)$length <= 0 ||
     !is_numeric($width) || (float)$width <= 0 ||
@@ -25,7 +27,6 @@ if (
     exit;
 }
 
-$uid = (int)$user_id;
 $len = (float)$length;
 $wid = (float)$width;
 $hgt = (float)$height;

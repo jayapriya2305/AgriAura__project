@@ -74,3 +74,32 @@
 
 - **Website `WEB-004` real finding:** `/login` uses `"Log in"` (two words) rather than the single word `"login"`, causing a strict substring assertion to fail. All 299 other real Selenium Chrome, auth-guard, responsive (`1440x900`, `768x1024`, `390x844`), image-loading, browser-proxy `fetch()`, Profile, Calendar, and Dashboard KPI checks passed.
 - **Note on ADB runtime tests:** No Android device/emulator was attached via `adb devices` during the Mobile suite run.
+
+---
+
+## 6. Security & CI Hardening Execution Results (Branch: `fix/security-and-ci-hardening`, 2026-12-31)
+
+### Fixed Defects (35 of 36 Previously Failed Checks)
+- **JWT Authentication & IDOR Protection (`DEF-001`, 16 checks):** Added pure-PHP HS256 `backend/jwt_helper.php` (secret from `AGRIAURA_JWT_SECRET` env or gitignored `jwt_secret.key`). `login.php` issues signed JWT (`token`). All 13 user-scoped endpoints enforce `require_auth_user(...)` returning real HTTP `401` (missing/invalid token) and HTTP `403` (cross-user access). Both Android (`RetrofitClient.kt` OkHttp interceptor) and React Web (`apiClient.ts` Axios interceptor) automatically attach `Authorization: Bearer <token>`.
+- **SQL Injection & Error Leakage (`DEF-002` & `DEF-003`, 6 checks):** Converted `login.php`, `register.php`, and `forgot_password.php` to prepared statements and set `ini_set('display_errors', 0)`.
+- **Android Hardening (`DEF-004`, 4 checks):** Added `res/xml/network_security_config.xml` (HTTPS enforced by default; local HTTP allowed only for `10.0.2.2`, `127.0.0.1`, `localhost`, `192.168.1.25`), set `usesCleartextTraffic="false"` and `allowBackup="false"` in `AndroidManifest.xml`.
+- **Wildcard CORS (`DEF-008`, 1 check):** Replaced `Access-Control-Allow-Origin: *` in `plant_recommendations.php` with an explicit localhost origin allowlist.
+- **Empty Kotlin Stubs (6 checks):** Removed 6 verified 0-byte unused stubs (`RecommendedCrop.kt`, `UiPlant.kt`, `PlantNavType.kt`, `Models.kt`, `UpdatePasswordResponse.kt`, `GardenViewModel.kt`).
+- **Website Test Assertion (`WEB-004`, 1 check):** Updated `/login` keyword assertion from `"login"` to `"log in"` matching the actual UI text.
+- **Website CI Integration (`DEF-010`):** Added clean `web_frontend/` (excluding `node_modules/`, `dist/`, `.env`) and updated `2-website-testing.yml` to run `npm ci`, `npm run build`, start Vite on `127.0.0.1:5173`, and execute real Selenium browser tests.
+
+### Remaining Defect / Blocked Items
+- **`SEC-173` [Medium]:** `EncryptedSharedPreferences` (`androidx.security:security-crypto`) not added because it is not in the local offline Gradle cache and Google deprecated it in favor of DataStore + Keystore.
+- **Android Real-Device Testing:** Blocked because no phone was connected via `adb devices`.
+- **`DEF-006` [Medium]:** 9 of 14 cards in Android `RecommendedCropsScreen.kt` still lack rows in `agriaura_db.crops` (requires real agronomic data).
+- **`DEF-007` [Medium]:** `DiseaseDetectionScreen.kt` remains a demo UI (AI/ML changes excluded per project rules).
+- **`DEF-009` [Low]:** Privacy Policy URL needed before Play Store submission.
+
+### Updated Local Test Scoreboard (1,200 Real Checks)
+| Suite | Passed | Failed | Blocked | Pass % |
+| --- | :---: | :---: | :---: | :---: |
+| Mobile (`MOB-001`–`300`) | 300 | 0 | 0 | 100.0% |
+| Website (`WEB-001`–`300`) | 300 | 0 | 0 | 100.0% |
+| Security (`SEC-001`–`300`) | 299 | 1 | 0 | 99.7% (0 Critical, 0 High) |
+| Performance (`PERF-001`–`300`) | 300 | 0 | 0 | 100.0% |
+| **TOTAL** | **1,199** | **1** | **0** | **99.9%** |

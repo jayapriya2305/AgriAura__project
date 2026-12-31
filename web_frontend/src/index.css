@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+@theme {
+  /* AgriAura brand greens (extracted from Android Compose screens) */
+  --color-aura-primary: #16c25d;
+  --color-aura-primary-hover: #12a64f;
+  --color-aura-deep: #0b6a33;
+  --color-aura-forest: #004d40;
+  --color-aura-heading: #0b4f2f;
+  --color-aura-overlay: #0a3a23;
+  --color-aura-status: #2e7d32;
+
+  /* Light botanical surfaces & borders */
+  --color-aura-canvas: #f6fff5;
+  --color-aura-mint-100: #e9fbea;
+  --color-aura-mint-200: #e3f8e9;
+  --color-aura-mint-300: #bff7c9;
+  --color-aura-border: #d4e6d7;
+  --color-aura-border-strong: #5f7a65;
+
+  /* Semantic accents from Android UI */
+  --color-aura-tip-bg: #fff3c1;
+  --color-aura-tip-accent: #c77700;
+  --color-aura-info-bg: #d9f6ff;
+  --color-aura-info-ink: #1d3b53;
+  --color-aura-warn-bg: #fff3e0;
+  --color-aura-warn-ink: #b25e00;
+  --color-aura-danger: #d32f2f;
+  --color-aura-danger-bg: #fdecea;
+  --color-aura-auth-cta: #ffeb3b;
+
+  /* Neutral inks */
+  --color-aura-ink: #1b1b1b;
+  --color-aura-muted: #4e5d52;
+  --color-aura-subtle: #66756a;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Subtle elevation */
+  --shadow-card: 0 1px 2px rgba(11, 79, 47, 0.05), 0 1px 3px rgba(11, 79, 47, 0.04);
+  --shadow-overlay: 0 12px 32px rgba(10, 58, 35, 0.16), 0 2px 8px rgba(10, 58, 35, 0.08);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-aura-ink);
+    background-color: var(--color-aura-canvas);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-aura-deep);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Native <dialog> modal scroll containment & backdrop */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(10, 58, 35, 0.48);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Native popover toast animation with graceful fallback */
+.aura-toast {
+  transition:
+    opacity 180ms ease,
+    translate 180ms ease,
+    display 180ms ease,
+    overlay 180ms ease;
+  transition-behavior: allow-discrete;
+}
+
+@starting-style {
+  .aura-toast:is(:popover-open, .\:popover-open) {
+    opacity: 0;
+    translate: 0 0.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aura-toast {
+    transition: none;
+  }
+}
+
+/* Responsive data table (container query stacked mode below 600px) */
+.aura-table-wrapper {
+  container-type: inline-size;
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(560px, 75vh);
+}
+
+.aura-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  inline-size: 100%;
+}
+
+.aura-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+.aura-table tbody th[scope="row"] {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+}
+
+@container (width < 600px) {
+  .aura-table,
+  .aura-table thead,
+  .aura-table tbody,
+  .aura-table tr,
+  .aura-table th,
+  .aura-table td {
+    display: block;
+  }
+
+  .aura-table thead {
+    display: none;
+  }
+
+  .aura-table tbody tr {
+    margin-block-end: 0.75rem;
+    border: 1px solid var(--color-aura-border);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background: #ffffff;
+  }
+
+  .aura-table tbody th[scope="row"] {
+    position: static;
+    background: var(--color-aura-mint-100);
+    border-block-end: 1px solid var(--color-aura-border);
+  }
+
+  .aura-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    border-block-end: 1px solid #eef5ef;
+  }
+
+  .aura-table tbody td:last-child {
+    border-block-end: 0;
+  }
+
+  .aura-table tbody td::before {
+    content: attr(data-label);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-aura-muted);
+    flex-shrink: 0;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}

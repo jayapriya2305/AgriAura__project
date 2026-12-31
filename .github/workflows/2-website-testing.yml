@@ -2,7 +2,7 @@ name: "2. Website Automated Testing"
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, fix/security-and-ci-hardening ]
   workflow_dispatch:
 
 jobs:
@@ -49,6 +49,8 @@ jobs:
         run: pip install openpyxl requests selenium webdriver-manager
 
       - name: Start PHP built-in API server
+        env:
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
         run: |
           php -S 127.0.0.1:8080 -t backend > /tmp/php_server.log 2>&1 &
           for i in $(seq 1 20); do
@@ -56,24 +58,26 @@ jobs:
             sleep 0.5
           done
 
-      - name: Install, Start Vite, and Run Selenium Suite (when web_frontend is present)
+      - name: Install, Build, Start Vite, and Run Real Selenium Suite
         env:
           CHROME_BINARY: ${{ steps.setup-chrome.outputs.chrome-path }}
           CHROMEDRIVER_PATH: ${{ steps.setup-chrome.outputs.chromedriver-path }}
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+          TEST_USER_ID: "16"
         run: |
-          if [ -f "web_frontend/package.json" ]; then
-            cd web_frontend
-            npm ci
-            VITE_API_PROXY_TARGET=http://127.0.0.1:8080 npx vite --host 127.0.0.1 --port 5173 > /tmp/vite.log 2>&1 &
-            for i in $(seq 1 30); do
-              curl -sf http://127.0.0.1:5173 >/dev/null && break
-              sleep 1
-            done
-            cd ..
-            WEB_ROOT="${{ github.workspace }}/web_frontend" WEB_URL="http://127.0.0.1:5173" python testing/website/run_website_tests.py
-          else
-            echo "web_frontend/ is not in this repository; keeping previously recorded website_test_results.json intact."
-          fi
+          cd web_frontend
+          npm ci
+          npm run build
+          VITE_API_PROXY_TARGET=http://127.0.0.1:8080 npx vite --host 127.0.0.1 --port 5173 > /tmp/vite.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:5173 >/dev/null && break
+            sleep 1
+          done
+          cd ..
+          WEB_ROOT="${{ github.workspace }}/web_frontend" \
+          WEB_URL="http://127.0.0.1:5173" \
+          API_ROOT="${{ github.workspace }}/backend" \
+          python testing/website/run_website_tests.py
 
       - name: Generate Excel workbook
         run: python testing/generate_excel_workbook.py

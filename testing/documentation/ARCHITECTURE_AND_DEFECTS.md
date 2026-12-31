@@ -9,7 +9,7 @@
 
 | Layer | Location | Technology |
 | --- | --- | --- |
-| Mobile App | `C:\Users\JAYA PRIYA E\AndroidStudioProjects\frontend project\AgriAura` | Kotlin, Jetpack Compose, Material 3, Navigation Compose, Retrofit 2, Room (unused stubs), TFLite |
+| Mobile App | `<USER_HOME>\AndroidStudioProjects\frontend project\AgriAura` | Kotlin, Jetpack Compose, Material 3, Navigation Compose, Retrofit 2, Room (unused stubs), TFLite |
 | Web App | `C:\xampp\htdocs\AgriAura_web` | React 19, Vite 8, TypeScript, Tailwind CSS v4, React Router DOM v7, Axios, Lucide React |
 | Backend API | `C:\xampp\htdocs\agriaura_api` | PHP 8.0.30, mysqli, PHPMailer (SMTP credentials in excluded `mail_config.php`) |
 | Database | MySQL (`agriaura_db`) | 9 tables: `users`, `password_resets`, `garden_space_details`, `user_containers`, `user_grow_preferences`, `plants`, `user_garden`, `crops`, `calendar_events` |
@@ -17,7 +17,7 @@
 | GitHub Repo | `https://github.com/jayapriya2305/AgriAura__project` (`main`) | Contains `android_frontend/` and `backend/` (does **not** currently contain `web_frontend/` or `testing/`) |
 
 ### Local Clone
-- `C:\Users\JAYA PRIYA E\Desktop\AgriAura_project` tracks `origin/main` → `https://github.com/jayapriya2305/AgriAura__project.git`.
+- `<USER_HOME>\Desktop\AgriAura_project` tracks `origin/main` → `https://github.com/jayapriya2305/AgriAura__project.git`.
 
 ---
 

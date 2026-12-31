@@ -19,13 +19,22 @@ export function CropsCatalogPage() {
     setLoading(true);
     setError('');
     try {
-      // Passing empty texture matches all rows in the MySQL `crops` table via LIKE '%%'
-      const response = await cropService.getRecommendedCrops({ ph: 6.5, texture: '' });
-      if (response.success && Array.isArray(response.data)) {
-        setCrops(response.data);
-      } else {
-        setCrops([]);
+      // get_recommended_crops.php requires non-empty texture; query common textures and deduplicate
+      const textures = ['loam', 'sandy', 'clay', 'soil'];
+      const responses = await Promise.all(
+        textures.map((texture) => cropService.getRecommendedCrops({ ph: 6.5, texture }))
+      );
+      const unique = new Map<string, RecommendedCropSummary>();
+      for (const response of responses) {
+        if (response.success && Array.isArray(response.data)) {
+          for (const crop of response.data) {
+            if (!unique.has(crop.crop_name)) {
+              unique.set(crop.crop_name, crop);
+            }
+          }
+        }
       }
+      setCrops(Array.from(unique.values()));
     } catch (err) {
       setError(getApiErrorMessage(err, 'Unable to load crop catalog from backend.'));
       setCrops([]);
@@ -48,7 +57,7 @@ export function CropsCatalogPage() {
     <div className="space-y-6">
       <PageHeader
         title="Recommended Crops"
-        description={`Browse all ${crops.length || ''} crops stored in the AgriAura MySQL database.`}
+        description={`Browse ${crops.length ? `${crops.length} ` : ''}soil-matched crops stored in the AgriAura MySQL database.`}
         actions={
           <Link to="/soil-analysis">
             <Button variant="secondary">Filter by Soil</Button>

@@ -1,0 +1,44 @@
+// AgriAura Android Release Signing & BuildConfig Snippet (Example Only — NOT Applied)
+// Load signing values from an untracked root `keystore.properties` file.
+// Requires adding `buildConfig = true` inside `buildFeatures { ... }`.
+
+import java.util.Properties
+
+val keystoreProperties = Properties().apply {
+    val file = rootProject.file("keystore.properties")
+    if (file.exists()) file.inputStream().use(::load)
+}
+
+android {
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
+    signingConfigs {
+        if (keystoreProperties.isNotEmpty()) {
+            create("release") {
+                storeFile = file(keystoreProperties.getProperty("storeFile"))
+                storePassword = keystoreProperties.getProperty("storePassword")
+                keyAlias = keystoreProperties.getProperty("keyAlias")
+                keyPassword = keystoreProperties.getProperty("keyPassword")
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            buildConfigField("String", "API_BASE_URL", "\"http://10.0.2.2/agriaura_api/\"")
+        }
+        release {
+            // Replace with your verified production HTTPS API URL
+            buildConfigField("String", "API_BASE_URL", "\"https://<YOUR_API_DOMAIN>/agriaura_api/\"")
+            isMinifyEnabled = false // Enable R8 after verifying Gson/TFLite keep rules
+            if (keystoreProperties.isNotEmpty()) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+}

@@ -1,0 +1,5 @@
+# AgriAura Production React Website Env Template
+# Set in your hosting provider build environment (Netlify, Vercel, Nginx CI, etc.).
+# NEVER commit real secrets to frontend env vars (VITE_* values are public in the JS bundle).
+
+VITE_API_BASE_URL=https://<YOUR_API_DOMAIN>/agriaura_api

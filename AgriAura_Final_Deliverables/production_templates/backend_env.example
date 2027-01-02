@@ -1,0 +1,17 @@
+# AgriAura Production Backend Environment Template
+# Copy to your production server environment (Apache SetEnv / systemd / Docker env).
+# NEVER commit real values to Git.
+
+AGRIAURA_DB_HOST=<PROD_DB_HOST>
+AGRIAURA_DB_USER=<PROD_DB_USER_NON_ROOT>
+AGRIAURA_DB_PASS=<PROD_DB_PASSWORD>
+AGRIAURA_DB_NAME=agriaura_db
+
+# Generate with: openssl rand -hex 32
+AGRIAURA_JWT_SECRET=<RANDOM_64_HEX_CHAR_SECRET>
+
+# SMTP credential for OTP password-reset emails (never commit)
+AGRIAURA_SMTP_PASS=<PROD_SMTP_APP_PASSWORD>
+
+# Exact HTTPS origin of the deployed React website (no trailing slash, no wildcard *)
+AGRIAURA_ALLOWED_ORIGIN=https://<YOUR_WEB_DOMAIN>

@@ -1,0 +1,29 @@
+<?php
+/**
+ * AgriAura Production Database Connection Template (Example Only — NOT Active).
+ * Keeps local XAMPP backend/db.php untouched.
+ * Deploy this only on production after setting server environment variables.
+ */
+mysqli_report(MYSQLI_REPORT_OFF);
+
+$dbHost = getenv('AGRIAURA_DB_HOST') ?: 'localhost';
+$dbUser = getenv('AGRIAURA_DB_USER') ?: '';
+$dbPass = getenv('AGRIAURA_DB_PASS') ?: '';
+$dbName = getenv('AGRIAURA_DB_NAME') ?: 'agriaura_db';
+
+if ($dbUser === '') {
+    http_response_code(500);
+    header('Content-Type: application/json');
+    echo json_encode(['status' => 'error', 'message' => 'Server database configuration missing']);
+    exit;
+}
+
+$conn = mysqli_connect($dbHost, $dbUser, $dbPass, $dbName);
+if (!$conn) {
+    http_response_code(500);
+    header('Content-Type: application/json');
+    echo json_encode(['status' => 'error', 'message' => 'Database connection failed']);
+    exit;
+}
+mysqli_set_charset($conn, 'utf8mb4');
+?>

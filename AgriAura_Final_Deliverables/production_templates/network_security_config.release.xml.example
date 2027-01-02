@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AgriAura RELEASE Network Security Config Template.
+  Place at android_frontend/app/src/release/res/xml/network_security_config.xml
+  while keeping local dev HTTP rules strictly inside src/debug/.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

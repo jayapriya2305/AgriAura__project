@@ -1,0 +1,345 @@
+name: "AgriAura — Complete Test Suite & Summary"
+
+on:
+  push:
+    branches: [ main, fix/security-and-ci-hardening ]
+  workflow_dispatch:
+
+jobs:
+  website-tests:
+    name: "Selenium Web E2E Tests (300 cases)"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up MariaDB
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y mariadb-server mariadb-client
+          sudo systemctl start mariadb
+          sudo mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD(''); FLUSH PRIVILEGES;"
+          sudo mysql -e "CREATE DATABASE IF NOT EXISTS agriaura_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+          mysql -u root agriaura_db < testing/database/agriaura_schema.sql
+          mysql -u root agriaura_db < testing/database/agriaura_seed_catalog.sql
+          mysql -u root agriaura_db -e "INSERT IGNORE INTO users (id, name, username, email, phone, password) VALUES (16, 'CI Tester', 'ci_tester', 'ci_tester@example.com', '0000000000', '\$2y\$10\$dummyhashforci00000000000000000000000000000000000000000');"
+          mysql -u root agriaura_db -e "INSERT INTO user_garden (user_id, plant_id, plant_name, category, area, container, planting_date, light_requirement, care_level) VALUES (16, 1, 'Tomato', 'Vegetables', 'Terrace', 'Grow Bag', '29/12/2026', 'Full Sun', 'Easy');"
+
+      - name: Set up Chrome & ChromeDriver
+        id: setup-chrome
+        uses: browser-actions/setup-chrome@v1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.0'
+          extensions: mysqli, mbstring, json
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python test dependencies
+        run: pip install openpyxl requests selenium webdriver-manager
+
+      - name: Start PHP built-in API server
+        env:
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+        run: |
+          php -S 127.0.0.1:8080 -t backend > /tmp/php_server.log 2>&1 &
+          for i in $(seq 1 20); do
+            curl -sf "http://127.0.0.1:8080/get_crop_details.php?crop_name=Tomato" >/dev/null && break
+            sleep 0.5
+          done
+
+      - name: Build, Start Vite, and Run Selenium Suite
+        env:
+          CHROME_BINARY: ${{ steps.setup-chrome.outputs.chrome-path }}
+          CHROMEDRIVER_PATH: ${{ steps.setup-chrome.outputs.chromedriver-path }}
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+          TEST_USER_ID: "16"
+        run: |
+          cd web_frontend
+          npm ci
+          npm run build
+          VITE_API_PROXY_TARGET=http://127.0.0.1:8080 npx vite --host 127.0.0.1 --port 5173 > /tmp/vite.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:5173 >/dev/null && break
+            sleep 1
+          done
+          cd ..
+          WEB_ROOT="${{ github.workspace }}/web_frontend" \
+          WEB_URL="http://127.0.0.1:5173" \
+          API_ROOT="${{ github.workspace }}/backend" \
+          python testing/website/run_website_tests.py
+
+      - name: Upload website JSON result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-website-results
+          path: testing/website/website_test_results.json
+
+  mobile-tests:
+    name: "Android Mobile & API Tests (300 cases)"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up MariaDB
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y mariadb-server mariadb-client
+          sudo systemctl start mariadb
+          sudo mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD(''); FLUSH PRIVILEGES;"
+          sudo mysql -e "CREATE DATABASE IF NOT EXISTS agriaura_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+          mysql -u root agriaura_db < testing/database/agriaura_schema.sql
+          mysql -u root agriaura_db < testing/database/agriaura_seed_catalog.sql
+          mysql -u root agriaura_db -e "INSERT IGNORE INTO users (id, name, username, email, phone, password) VALUES (16, 'CI Tester', 'ci_tester', 'ci_tester@example.com', '0000000000', '\$2y\$10\$dummyhashforci00000000000000000000000000000000000000000');"
+          mysql -u root agriaura_db -e "INSERT INTO user_garden (user_id, plant_id, plant_name, category, area, container, planting_date, light_requirement, care_level) VALUES (16, 1, 'Tomato', 'Vegetables', 'Terrace', 'Grow Bag', '29/12/2026', 'Full Sun', 'Easy');"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.0'
+          extensions: mysqli, mbstring, json
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python test dependencies
+        run: pip install openpyxl requests selenium webdriver-manager
+
+      - name: Start PHP built-in API server
+        env:
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+        run: |
+          php -S 127.0.0.1:8080 -t backend > /tmp/php_server.log 2>&1 &
+          for i in $(seq 1 20); do
+            curl -sf "http://127.0.0.1:8080/get_crop_details.php?crop_name=Tomato" >/dev/null && break
+            sleep 0.5
+          done
+
+      - name: Run Mobile test suite
+        env:
+          ANDROID_ROOT: ${{ github.workspace }}/android_frontend
+          API_ROOT: ${{ github.workspace }}/backend
+          API_BASE_URL: http://127.0.0.1:8080
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+          TEST_USER_ID: "16"
+        run: python testing/mobile/run_mobile_tests.py
+
+      - name: Set up JDK 21 for Android build
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Build Android debug APK
+        working-directory: android_frontend
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Upload mobile JSON result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-mobile-results
+          path: testing/mobile/mobile_test_results.json
+
+  security-tests:
+    name: "Security & Vulnerability Scan (300 checks)"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up MariaDB
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y mariadb-server mariadb-client
+          sudo systemctl start mariadb
+          sudo mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD(''); FLUSH PRIVILEGES;"
+          sudo mysql -e "CREATE DATABASE IF NOT EXISTS agriaura_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+          mysql -u root agriaura_db < testing/database/agriaura_schema.sql
+          mysql -u root agriaura_db < testing/database/agriaura_seed_catalog.sql
+          mysql -u root agriaura_db -e "INSERT IGNORE INTO users (id, name, username, email, phone, password) VALUES (16, 'CI Tester', 'ci_tester', 'ci_tester@example.com', '0000000000', '\$2y\$10\$dummyhashforci00000000000000000000000000000000000000000');"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.0'
+          extensions: mysqli, mbstring, json
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python test dependencies
+        run: pip install openpyxl requests selenium
+
+      - name: Start PHP built-in API server
+        env:
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+        run: |
+          php -S 127.0.0.1:8080 -t backend > /tmp/php_server.log 2>&1 &
+          for i in $(seq 1 20); do
+            curl -sf "http://127.0.0.1:8080/get_crop_details.php?crop_name=Tomato" >/dev/null && break
+            sleep 0.5
+          done
+
+      - name: Run Security test suite
+        env:
+          ANDROID_ROOT: ${{ github.workspace }}/android_frontend
+          API_ROOT: ${{ github.workspace }}/backend
+          WEB_ROOT: ${{ github.workspace }}/web_frontend
+          API_BASE_URL: http://127.0.0.1:8080
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+          TEST_USER_ID: "16"
+        run: python testing/security/run_security_tests.py
+
+      - name: Upload security JSON result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-security-results
+          path: testing/security/security_test_results.json
+
+  performance-tests:
+    name: "API & Load Performance Tests (300 cases)"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up MariaDB
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y mariadb-server mariadb-client
+          sudo systemctl start mariadb
+          sudo mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD(''); FLUSH PRIVILEGES;"
+          sudo mysql -e "CREATE DATABASE IF NOT EXISTS agriaura_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+          mysql -u root agriaura_db < testing/database/agriaura_schema.sql
+          mysql -u root agriaura_db < testing/database/agriaura_seed_catalog.sql
+          mysql -u root agriaura_db -e "INSERT IGNORE INTO users (id, name, username, email, phone, password) VALUES (16, 'CI Tester', 'ci_tester', 'ci_tester@example.com', '0000000000', '\$2y\$10\$dummyhashforci00000000000000000000000000000000000000000');"
+          mysql -u root agriaura_db -e "INSERT INTO user_garden (user_id, plant_id, plant_name, category, area, container, planting_date, light_requirement, care_level) VALUES (16, 1, 'Tomato', 'Vegetables', 'Terrace', 'Grow Bag', '29/12/2026', 'Full Sun', 'Easy');"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.0'
+          extensions: mysqli, mbstring, json
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python test dependencies
+        run: pip install openpyxl requests selenium
+
+      - name: Start PHP built-in API server
+        env:
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+        run: |
+          php -S 127.0.0.1:8080 -t backend > /tmp/php_server.log 2>&1 &
+          for i in $(seq 1 20); do
+            curl -sf "http://127.0.0.1:8080/get_crop_details.php?crop_name=Tomato" >/dev/null && break
+            sleep 0.5
+          done
+
+      - name: Build web frontend for bundle audit
+        run: |
+          cd web_frontend
+          npm ci
+          npm run build
+
+      - name: Run Load and Performance test suite
+        env:
+          API_BASE_URL: http://127.0.0.1:8080
+          API_ROOT: ${{ github.workspace }}/backend
+          AGRIAURA_JWT_SECRET: "ci-ephemeral-jwt-secret-key-for-testing-only-32bytes"
+          TEST_USER_ID: "16"
+          WEB_DIST: ${{ github.workspace }}/web_frontend/dist
+        run: python testing/performance/run_performance_tests.py
+
+      - name: Upload performance JSON result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-performance-results
+          path: testing/performance/performance_test_results.json
+
+  combined-summary:
+    name: "Combined Report & Summary"
+    needs: [website-tests, mobile-tests, security-tests, performance-tests]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Excel dependency
+        run: pip install openpyxl
+
+      - name: Download Website test results
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: raw-website-results
+          path: testing/website
+
+      - name: Download Mobile test results
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: raw-mobile-results
+          path: testing/mobile
+
+      - name: Download Security test results
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: raw-security-results
+          path: testing/security
+
+      - name: Download Performance test results
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: raw-performance-results
+          path: testing/performance
+
+      - name: Generate combined Excel workbook
+        run: python testing/generate_excel_workbook.py
+
+      - name: Publish AgriAura Automated Test Summary
+        run: python testing/generate_ci_summary.py
+
+      - name: Upload combined test suite artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agriaura-full-test-suite-report
+          path: |
+            testing/test-cases/Complete_Software_Testing_Suite.xlsx
+            testing/website/website_test_results.json
+            testing/mobile/mobile_test_results.json
+            testing/security/security_test_results.json
+            testing/performance/performance_test_results.json
